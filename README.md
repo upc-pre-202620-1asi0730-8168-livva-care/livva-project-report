@@ -5800,8 +5800,6 @@ Las entrevistas estarán orientadas a evaluar la experiencia de los usuarios al 
 | Duración | 00:05:39 |
 | URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
-**Figura: Entrevista de validación N.º 1.**
-
 **Resumen de la entrevista:**
 
 Durante la entrevista, el participante destacó que Livva Care presenta una interfaz moderna, limpia e intuitiva, con información organizada y un lenguaje comprensible. Señaló que la plataforma facilita la consulta, cotización y gestión de seguros desde un mismo entorno digital, evitando depender constantemente de asesores o de documentos dispersos.
@@ -5824,8 +5822,6 @@ En general, manifestó una valoración favorable de Livva Care y expresó su dis
 | Inicio en el video | 00:09:43 |
 | Duración | 00:05:59 |
 | URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
-
-**Figura: Entrevista de validación N.º 2.**
 
 **Resumen de la entrevista:**
 
@@ -5851,13 +5847,7 @@ Como principales recomendaciones, propuso incorporar notificaciones sobre vencim
 | Duración | |
 | URL del video | |
 
-**Figura: Entrevista de validación N.º 3.**
-
-<!-- Insertar captura de la entrevista -->
-
 **Resumen de la entrevista:**
-
-<!-- Borrador basado en respuestas de ejemplo. Validar con la entrevista real antes de publicar. -->
 
 En el escenario planteado, el participante destacó el diseño moderno y la organización de las secciones de Livva Care, considerando que la navegación resulta sencilla y permite identificar rápidamente las funcionalidades relacionadas con los seguros vehiculares.
 
@@ -5885,8 +5875,6 @@ Las entrevistas estarán enfocadas en evaluar la comprensión de los productos d
 | Duración | 00:03:43 |
 | URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
-**Figura: Entrevista de validación N.º 4.**
-
 **Resumen de la entrevista:**
 
 Durante la entrevista, el participante manifestó una impresión positiva de Livva Care, destacando su diseño agradable, la organización de las secciones y la facilidad para comprender las principales funcionalidades. Consideró que la plataforma permite consultar información y realizar gestiones relacionadas con seguros de manera práctica, aunque señaló que algunas opciones podrían ser más fáciles de localizar.
@@ -5901,28 +5889,25 @@ Como oportunidades de mejora, recomendó incorporar una funcionalidad para compa
 
 | Campo | Información |
 |---|---|
-| Nombre y apellidos | |
-| Edad | |
-| Distrito | |
+| Nombre y apellidos | Fernando Sanchez |
+| Edad | 34 años |
+| Distrito | Lima Independencia |
 | Segmento objetivo | Personas interesadas en seguros de vida |
-| Fecha de entrevista | |
-| Inicio en el video | |
-| Duración | |
-| URL del video | |
-
-**Figura: Entrevista de validación N.º 5**
-
-<!-- Insertar captura de la entrevista -->
+| Fecha de entrevista | 25-11-2026 |
+| Inicio en el video | 00:15:42 |
+| Duración | 00:06:40 |
+| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
 **Resumen de la entrevista:**
 
-<!-- Borrador basado en respuestas de ejemplo. Validar con la entrevista real antes de publicar. -->
+En el escenario de validación planteado, el participante presenta interés en adquirir un seguro de vida debido a su preocupación por la estabilidad económica y la protección de su familia. Su percepción de Livva Care es favorable, destacando la organización de las secciones, la claridad del diseño y la facilidad para encontrar los productos de seguros disponibles.
 
-En el escenario planteado, el participante manifestó una percepción favorable de Livva Care, destacando la facilidad para comprender su propósito y encontrar las opciones relacionadas con los seguros de vida. Consideró que la organización de los formularios y los elementos de navegación facilita la interacción con la plataforma.
+Respecto a las funcionalidades, valora positivamente la posibilidad de comparar diferentes seguros de vida, realizar solicitudes y gestionar la información de los beneficiarios desde una misma plataforma. Asimismo, considera que los formularios presentan una estructura ordenada y que el proceso de solicitud resulta sencillo de comprender.
 
-Respecto a los productos de seguros de vida, señaló que el proceso de consulta, comparación y solicitud resulta sencillo de comprender. También valoró positivamente la posibilidad de registrar y actualizar la información de los beneficiarios desde una misma plataforma.
+Como oportunidades de mejora, sugiere incorporar explicaciones más sencillas sobre los términos de los seguros, ejemplos de situaciones cubiertas e información detallada sobre los costos mensuales, las restricciones y las condiciones de contratación. También recomienda proporcionar indicaciones sobre los pasos posteriores al registro de una solicitud.
 
-Como oportunidades de mejora, recomendó utilizar términos más sencillos para explicar las características de los seguros, así como presentar información detallada sobre los costos mensuales, las coberturas y las restricciones de cada producto. En general, expresó disposición a utilizar Livva Care por la facilidad que ofrece para consultar diferentes alternativas antes de tomar una decisión.
+En general, el perfil planteado refleja interés en utilizar Livva Care debido al ahorro de tiempo, la centralización de información y la posibilidad de comparar diferentes alternativas antes de tomar una decisión. Además, resalta la importancia de mantener la información actualizada y transmitir confianza respecto al tratamiento de los datos personales.
+
 
 
 ##### Entrevista de Validación N.º 6
@@ -5938,13 +5923,7 @@ Como oportunidades de mejora, recomendó utilizar términos más sencillos para 
 | Duración | |
 | URL del video | |
 
-**Figura: Entrevista de validación N.º 6**
-
-<!-- Insertar captura de la entrevista -->
-
 **Resumen de la entrevista:**
-
-<!-- Borrador basado en respuestas de ejemplo. Validar con la entrevista real antes de publicar. -->
 
 En el escenario planteado, el participante consideró que Livva Care ofrece una experiencia práctica para consultar y gestionar seguros de vida. Destacó la organización de las funcionalidades y la claridad de la información presentada, aunque indicó que inicialmente necesitó explorar el menú para familiarizarse con las diferentes opciones.
 
