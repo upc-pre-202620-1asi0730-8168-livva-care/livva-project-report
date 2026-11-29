@@ -72,6 +72,7 @@
 | 1.0.0 | 2026-09-18 | Livva Care Team | Primera versión del Project Report correspondiente al AV1. Incluye los capítulos I al V, la implementación del Landing Page y las evidencias del Sprint 1. |
 | 1.1.0 | 2026-10-07 | Livva Care Team | Actualización del informe para TB1: corrección de artefactos, documentación del Sprint 2, primera versión desplegada de la Frontend Web Application. |
 | 1.1.1 | 2026.11.11 | Livva Care Team | Actualización del informe para AV2: corrección de errores detectados en la revisión del equipo (tipo de seguro, índice, nombres de secciones), incorporación de herramientas y convenciones de la Frontend Web Application y de los Web Services, registro del repositorio de los Web Services y documentación del Sprint 3. |
+| 1.2.0 | 2026-11-29 | Livva Care Team | Actualización del informe para TB2: documentación del Sprint 4 (planning, backlog, evidencias de desarrollo, ejecución, servicios, despliegue y colaboración) y nuevas entrevistas de validación. |
 <div style="page-break-after: always;"></div>
 
 
@@ -4178,8 +4179,8 @@ El Sprint 4 corresponde a la etapa final del desarrollo de Livva Care, enfocada 
 | Sprint 3 Retrospective Summary | El equipo identificó como principales fortalezas la colaboración mediante GitHub, el desarrollo progresivo de las funcionalidades y la integración de los componentes de la solución. Como oportunidades de mejora, se estableció reforzar la coordinación entre frontend y backend, realizar pruebas continuas y mejorar la distribución de responsabilidades para asegurar el cumplimiento de los objetivos del siguiente sprint. |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | Consolidar la gestión de seguros vehiculares y de vida mediante la integración de los servicios REST, permitiendo a los usuarios gestionar sus solicitudes, pólizas, beneficiarios y siniestros desde una plataforma desplegada y funcional. |
-| Sprint 4 Velocity | [Pendiente] Story Points.|
-| Sum of Story Points | [Pendiente] Story Points.|
+| Sprint 4 Velocity | 76 Story Points. |
+| Sum of Story Points | 76 Story Points. |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
@@ -4211,28 +4212,28 @@ Asimismo, se consideraron actividades de pruebas, actualización de la Landing P
 
 | User Story ID | User Story Title | Task ID | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
-| US-35 | Comparar seguros | T4-01 | Insurance Product Catalog | Implementar un catálogo de productos de seguros vehiculares y de vida, mostrando precios, coberturas y características principales. | 4 | | Done |
-| US-35 | Comparar seguros | T4-02 | Insurance Product Comparison | Implementar la selección y comparación simultánea de hasta tres productos de seguros. | 5 | | Done |
-| US-35 | Comparar seguros | T4-03 | Direct Insurance Application | Integrar la generación de solicitudes de seguros directamente desde el catálogo de productos. | 3 | | Done |
-| — | Gestionar indemnizaciones | T4-04 | Compensation Management Interface | Implementar las vistas del módulo de indemnizaciones dentro de la sección de seguros de vida. | 4 | | Done |
-| — | Gestionar indemnizaciones | T4-05 | Compensation Request Registration | Implementar el formulario de registro de solicitudes de indemnización y su integración con los servicios REST. | 4 | | Done |
-| — | Consultar estado de indemnizaciones | T4-06 | Compensation Status History | Implementar la consulta del historial de estados de las solicitudes de indemnización. | 3 | | Done |
-| — | Gestionar beneficiarios | T4-07 | Beneficiary Navigation Fix | Corregir el error de navegación del módulo de beneficiarios asociado al procesamiento de fechas vacías. | 2 | | Done |
-| — | Gestionar solicitudes de seguros | T4-08 | Insurance Application Lifecycle | Integrar el procesamiento de solicitudes vehiculares y de vida con la generación de pólizas y notificaciones, utilizando un modo controlado de demostración. | 5 | | Done |
-| — | Gestionar sesión de usuario | T4-09 | Session Expiration Handling | Implementar el cierre de sesión y la redirección al inicio de sesión cuando expire la autenticación del usuario. | 2 | | Done |
-| — | Technical Story | T4-10 | User Resource Authorization | Implementar controles de autorización para restringir el acceso a los recursos pertenecientes a otros usuarios. | 5 | | Done |
-| — | Technical Story | T4-11 | API Error Handling | Mejorar el tratamiento de errores de los servicios REST y presentar mensajes descriptivos mediante notificaciones visuales. | 3 | | Done |
-| — | Technical Story | T4-12 | Vehicle Registration Hotfix | Corregir el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español. | 3 | | Done |
-| — | Technical Story | T4-13 | Anti-Corruption Layer Review | Revisar y consolidar la separación entre los modelos internos del dominio y los contratos de servicios externos mediante mecanismos de adaptación. | 4 | | Done |
-| — | Cambiar idioma de la plataforma | T4-14 | Application Internationalization | Actualizar las traducciones de las funcionalidades, normalizar los archivos de idiomas y transmitir la configuración regional a los servicios REST. | 3 | | Done |
-| — | Technical Story | T4-15 | Inclusive Design Improvements | Incorporar enlaces de navegación directa al contenido, indicadores de foco visible y atributos ARIA traducidos. | 3 | | Done |
-| — | Consultar términos y privacidad | T4-16 | Legal Information Integration | Incorporar enlaces a los términos de servicio y políticas de privacidad desde la Web Application y verificar su disponibilidad en la Landing Page. | 2 | | Done |
+| US-35 | Comparar seguros | T4-01 | Insurance Product Catalog | Implementar un catálogo de productos de seguros vehiculares y de vida, mostrando precios, coberturas y características principales. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| US-35 | Comparar seguros | T4-02 | Insurance Product Comparison | Implementar la selección y comparación simultánea de hasta tres productos de seguros. | 5 | Cespedes Lezcano, Carlos Gabriel | Done |
+| US-35 | Comparar seguros | T4-03 | Direct Insurance Application | Integrar la generación de solicitudes de seguros directamente desde el catálogo de productos. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar indemnizaciones | T4-04 | Compensation Management Interface | Implementar las vistas del módulo de indemnizaciones dentro de la sección de seguros de vida. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar indemnizaciones | T4-05 | Compensation Request Registration | Implementar el formulario de registro de solicitudes de indemnización y su integración con los servicios REST. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Consultar estado de indemnizaciones | T4-06 | Compensation Status History | Implementar la consulta del historial de estados de las solicitudes de indemnización. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar beneficiarios | T4-07 | Beneficiary Navigation Fix | Corregir el error de navegación del módulo de beneficiarios asociado al procesamiento de fechas vacías. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar solicitudes de seguros | T4-08 | Insurance Application Lifecycle | Integrar el procesamiento de solicitudes vehiculares y de vida con la generación de pólizas y notificaciones, utilizando un modo controlado de demostración. | 5 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar sesión de usuario | T4-09 | Session Expiration Handling | Implementar el cierre de sesión y la redirección al inicio de sesión cuando expire la autenticación del usuario. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-10 | User Resource Authorization | Implementar controles de autorización para restringir el acceso a los recursos pertenecientes a otros usuarios. | 5 | | To Do |
+| — | Technical Story | T4-11 | API Error Handling | Mejorar el tratamiento de errores de los servicios REST y presentar mensajes descriptivos mediante notificaciones visuales. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-12 | Vehicle Registration Hotfix | Corregir el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-13 | Anti-Corruption Layer Review | Revisar y consolidar la separación entre los modelos internos del dominio y los contratos de servicios externos mediante mecanismos de adaptación. | 4 | | To Do |
+| — | Cambiar idioma de la plataforma | T4-14 | Application Internationalization | Actualizar las traducciones de las funcionalidades, normalizar los archivos de idiomas y transmitir la configuración regional a los servicios REST. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-15 | Inclusive Design Improvements | Incorporar enlaces de navegación directa al contenido, indicadores de foco visible y atributos ARIA traducidos. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Consultar términos y privacidad | T4-16 | Legal Information Integration | Incorporar enlaces a los términos de servicio y políticas de privacidad desde la Web Application y verificar su disponibilidad en la Landing Page. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
 | — | Technical Story | T4-17 | Payment Service Integration Validation | Verificar la integración con Mercado Pago y la consistencia de los estados de órdenes de pago y suscripciones. | 3 | | Done |
-| — | Conocer Livva Care | T4-18 | Landing Page Content Update | Actualizar los contenidos de la Landing Page e integrar los recursos audiovisuales correspondientes a la versión final del producto. | 3 | | Done |
+| — | Conocer Livva Care | T4-18 | Landing Page Content Update | Actualizar los contenidos de la Landing Page e integrar los recursos audiovisuales correspondientes a la versión final del producto. | 3 | | In Progress |
 | — | Technical Story | T4-19 | Functional and Regression Testing | Ejecutar pruebas funcionales y de regresión sobre los principales módulos de la Web Application y los Web Services. | 5 | | Done |
 | — | Technical Story | T4-20 | RESTful API Documentation | Actualizar y verificar la documentación de los servicios REST mediante OpenAPI y Scalar, incluyendo ejemplos de solicitudes y respuestas. | 3 | | Done |
-| — | Technical Story | T4-21 | Production Environment Configuration | Consolidar la configuración de los entornos de producción, la comunicación entre servicios y las variables necesarias para el despliegue. | 3 | | Done |
-| — | Technical Story | T4-22 | Release and Deployment Management | Integrar los cambios mediante Pull Requests, generar las versiones correspondientes y desplegar los productos digitales en sus entornos de producción. | 4 | | Done |
+| — | Technical Story | T4-21 | Production Environment Configuration | Consolidar la configuración de los entornos de producción, la comunicación entre servicios y las variables necesarias para el despliegue. | 3 | | In Progress |
+| — | Technical Story | T4-22 | Release and Deployment Management | Integrar los cambios mediante Pull Requests, generar las versiones correspondientes y desplegar los productos digitales en sus entornos de producción. | 4 | | In Progress |
 
 
 
@@ -4240,1478 +4241,207 @@ Asimismo, se consideraron actividades de pruebas, actualización de la Landing P
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-Durante el Sprint 4, el equipo enfocó sus actividades de desarrollo en la ampliación de las funcionalidades de Livva Care y la consolidación de los componentes que conforman la solución.
+Durante el Sprint 4, el equipo de Livva Care se enfocó en ampliar la Web Application con las funcionalidades priorizadas a partir de las entrevistas de validación y la evaluación heurística del Sprint 3, y en corregir los errores detectados en los Web Services durante las pruebas sobre la solución integrada.
 
-Los principales avances estuvieron relacionados con la incorporación del catálogo y comparador de seguros, la gestión de indemnizaciones, la integración del ciclo de vida de las solicitudes y pólizas, y las mejoras de seguridad, accesibilidad e internacionalización.
-
-Asimismo, se abordaron actividades de mantenimiento, corrección de errores, integración de servicios y preparación de los productos digitales para su publicación.
-
-##### Landing Page Development
-
-Las actividades correspondientes a la Landing Page se enfocaron en la actualización de la información presentada a los visitantes y la consolidación de los recursos utilizados para comunicar la propuesta de valor de Livva Care.
-
-Los aspectos considerados durante esta iteración comprenden:
-
-- Actualización de los contenidos informativos de Livva Care.
-- Incorporación de la versión final del video About-the-Product.
-- Incorporación de la versión final del video About-the-Team.
-- Revisión de los enlaces de navegación hacia la Web Application.
-- Revisión de los enlaces correspondientes a los términos del servicio y las políticas de privacidad.
-- Mantenimiento de la consistencia visual entre los productos digitales.
-
-**Repository:** [livva-landing-page](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-landing-page)
-
-**Development Commits**
-
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-|---|---|---|---|---|---|
-| livva-landing-page | | | | | |
-
-<!-- Agregar los commits correspondientes al Sprint 4 -->
-
-**Development Evidence**
-
-<!-- Insertar captura de las modificaciones realizadas en el código fuente -->
-
-<!-- Insertar captura de los commits relacionados con la actualización de contenidos -->
-
-<!-- Insertar captura de los cambios correspondientes a los recursos audiovisuales -->
+El trabajo se organizó mediante GitFlow. Cada funcionalidad se desarrolló en una rama `feature/*` o `bugfix/*` creada desde `develop` y se integró nuevamente en `develop` mediante un merge sin fast-forward, lo que permite identificar en el historial el inicio y el cierre de cada cambio. La corrección de los Web Services se publicó mediante una rama `hotfix/1.0.4`, integrada en `main` y en `develop`, y etiquetada como `v1.0.4`. Todos los commits siguen la especificación Conventional Commits.
 
 ##### Web Application Development
 
-Durante el Sprint 4, el desarrollo de la Web Application se enfocó en ampliar las funcionalidades disponibles para los segmentos de seguros vehiculares y de vida, así como en mejorar la interacción de los usuarios con la plataforma.
-
-**Repository:** [livva-web-application](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-application)
-
-###### Insurance Product Catalog and Comparison
-
-Se incorporó un catálogo de productos de seguros que permite consultar las alternativas disponibles para los segmentos objetivo de Livva Care.
-
-Asimismo, se implementó un mecanismo de comparación simultánea de hasta tres productos, facilitando la revisión de sus características y permitiendo iniciar solicitudes directamente desde el catálogo.
-
-Las actividades de implementación comprenden:
-
-- Desarrollo de los componentes de visualización de productos.
-- Implementación de la selección de productos para su comparación.
-- Desarrollo de la interfaz de comparación.
-- Integración del catálogo con los servicios de consulta de productos.
-- Integración de los productos seleccionados con los formularios de solicitud.
-
-<!-- Insertar captura del código correspondiente al catálogo de seguros -->
-
-<!-- Insertar captura del código correspondiente al comparador -->
-
-<!-- Insertar captura de la integración con las solicitudes de seguros -->
-
-###### Life Insurance Compensation Management
-
-Se incorporó el módulo de indemnizaciones dentro de la sección de seguros de vida, permitiendo gestionar el registro y seguimiento de solicitudes de indemnización.
-
-El desarrollo comprende la implementación de las vistas, formularios y componentes necesarios para representar la información de las solicitudes y su historial de estados.
-
-- Implementación de la vista de indemnizaciones.
-- Desarrollo del formulario de registro de solicitudes.
-- Implementación de la consulta del historial de estados.
-- Integración de los componentes con los servicios correspondientes.
-- Incorporación de las opciones de navegación hacia el nuevo módulo.
-
-<!-- Insertar captura del código correspondiente al módulo de indemnizaciones -->
-
-<!-- Insertar captura de los formularios y componentes implementados -->
-
-<!-- Insertar captura de la integración con los servicios REST -->
-
-###### Insurance Application and Policy Lifecycle
-
-Se incorporó un mecanismo de demostración del procesamiento de solicitudes de seguros vehiculares y de vida.
-
-Este mecanismo permite representar el flujo comprendido entre el registro de una solicitud, su aprobación simulada, la generación de una póliza y la emisión de una notificación.
-
-La aprobación automática corresponde únicamente a un escenario de demostración y no representa la aprobación efectiva de una solicitud por parte de una compañía aseguradora.
-
-- Integración del procesamiento de solicitudes vehiculares.
-- Integración del procesamiento de solicitudes de vida.
-- Implementación del flujo de aprobación en modo de demostración.
-- Integración con la generación de pólizas.
-- Integración con los mecanismos de notificación.
-
-<!-- Insertar captura del código correspondiente al procesamiento de solicitudes -->
-
-<!-- Insertar captura de la implementación del mecanismo de demostración -->
-
-<!-- Insertar captura de la integración con pólizas y notificaciones -->
-
-###### Beneficiary Management Improvements
-
-Se corrigió un problema identificado durante la navegación por el módulo de beneficiarios, relacionado con el procesamiento de campos de fecha vacíos.
-
-La modificación permite gestionar adecuadamente estos valores y evitar interrupciones durante el acceso a las vistas correspondientes.
-
-<!-- Insertar captura del código corregido -->
-
-<!-- Insertar captura del commit correspondiente a la corrección -->
-
-###### Security and Session Management
-
-Se incorporaron mejoras relacionadas con la gestión de sesiones, considerando la expiración de los mecanismos de autenticación y el comportamiento de la aplicación frente a respuestas no autorizadas.
-
-La implementación permite finalizar la sesión expirada, redirigir al usuario hacia la vista de inicio de sesión y presentar un mensaje informativo.
-
-- Gestión de sesiones expiradas.
-- Tratamiento de respuestas de autenticación inválida.
-- Redirección hacia la vista de inicio de sesión.
-- Presentación de mensajes relacionados con el estado de autenticación.
-
-<!-- Insertar captura del código de gestión de sesiones -->
-
-<!-- Insertar captura del tratamiento de respuestas HTTP 401 -->
-
-<!-- Insertar captura del mecanismo de redirección -->
-
-###### RESTful API Error Handling
-
-Se mejoró el procesamiento de errores producidos durante la comunicación entre la Web Application y los Web Services.
-
-La implementación incorpora mecanismos para presentar mensajes informativos mediante notificaciones visuales, facilitando la identificación de problemas durante la ejecución de las operaciones.
-
-<!-- Insertar captura del código de manejo de errores HTTP -->
-
-<!-- Insertar captura de los componentes de notificaciones visuales -->
-
-###### Internationalization
-
-Se actualizaron los recursos de internacionalización de la Web Application, considerando las nuevas funcionalidades y los mensajes relacionados con la interacción de los usuarios.
-
-Asimismo, se incorporó el envío de la configuración regional seleccionada hacia los Web Services, favoreciendo la consistencia entre el idioma de las interfaces y las respuestas proporcionadas por la API.
-
-- Actualización de los recursos de traducción en inglés.
-- Actualización de los recursos de traducción en español.
-- Normalización de los archivos de internacionalización.
-- Integración de la configuración regional con las solicitudes HTTP.
-
-<!-- Insertar captura de los archivos de traducción actualizados -->
-
-<!-- Insertar captura del código correspondiente al envío de la configuración regional -->
-
-###### Inclusive Design and Accessibility
-
-Se incorporaron mejoras orientadas a facilitar la interacción con la Web Application mediante mecanismos de navegación accesibles.
-
-Las modificaciones comprenden la incorporación de enlaces de acceso directo al contenido principal, indicadores de foco visible y etiquetas ARIA internacionalizadas.
-
-- Implementación del enlace Skip to Content.
-- Incorporación de indicadores de foco visible.
-- Mejora de la navegación mediante teclado.
-- Internacionalización de las etiquetas ARIA.
-
-<!-- Insertar captura del código correspondiente al Skip to Content -->
-
-<!-- Insertar captura de los estilos de foco visible -->
-
-<!-- Insertar captura de los atributos ARIA implementados -->
-
-###### Legal Information Integration
-
-Se incorporaron enlaces a los términos del servicio y las políticas de privacidad dentro del footer de la Web Application.
-
-Esta modificación facilita el acceso a la información legal disponible desde la Landing Page y mantiene la integración entre ambos productos digitales.
-
-<!-- Insertar captura del código correspondiente al footer -->
-
-<!-- Insertar captura de la incorporación de los enlaces legales -->
-
-###### Web Application Development Commits
-
-La siguiente tabla presenta los commits relacionados con las funcionalidades, correcciones y mejoras desarrolladas en la Web Application durante el Sprint 4.
-
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-|---|---|---|---|---|---|
-| livva-web-application | | | | | |
-| livva-web-application | | | | | |
-| livva-web-application | | | | | |
-| livva-web-application | | | | | |
-
-<!-- Agregar los commits reales correspondientes al Sprint 4 -->
-
-<!-- Insertar captura del historial de commits -->
-
-<!-- Insertar captura de los Pull Requests correspondientes -->
+Los principales avances de la Web Application fueron los siguientes:
+
+| Funcionalidad | User Story / Task | Descripción de la implementación |
+|---|---|---|
+| Catálogo y comparador de seguros | US-35 / T4-01, T4-02, T4-03 | Nueva vista `/insurance-products` en el bounded context Insurance Offering. Muestra los productos activos de seguro vehicular y de vida, permite comparar hasta tres productos del mismo tipo en una tabla (prima, cobertura, cobertura por sol de prima y aseguradora), incluye un glosario de términos y abre el formulario de solicitud con el producto ya seleccionado. |
+| Indemnizaciones de seguro de vida | US-29, US-30 / T4-04, T4-05, T4-06 | Nuevo bounded context `claims-and-indemnities` en el frontend (entidades, assembler, servicio API, store de Pinia y vistas). El usuario registra una solicitud de indemnización para un beneficiario de una póliza de vida activa y consulta el historial de estados devuelto por la API. |
+| Ciclo de vida de la solicitud en modo demostración | T4-08 | Servicio `demo-insurer-review.service.js`. Cinco segundos después de enviar una solicitud vehicular o de vida, la Web Application la pasa a revisión, la aprueba, emite la póliza activa y registra una notificación mediante los endpoints existentes. Permite mostrar el flujo completo mientras el portal de aseguradoras queda en el roadmap. Se desactiva con `VITE_DEMO_AUTO_APPROVAL=false`. |
+| Corrección de navegación en beneficiarios | T4-07 | Un beneficiario sin fecha de nacimiento generaba un `RangeError` al renderizar la vista y dejaba bloqueada la navegación. Se creó el helper compartido `formatDisplayDate`, que muestra un guion para fechas vacías o inválidas. |
+| Expiración de sesión | T4-09 | Interceptor en `base-api.js` que, ante una respuesta HTTP 401, cierra la sesión, conserva la ruta solicitada y redirige al inicio de sesión con un mensaje de sesión expirada. |
+| Manejo de errores de la API | T4-11 | La Web Application envía el idioma seleccionado en el encabezado `Accept-Language` y, cuando la API rechaza un cambio con una respuesta ProblemDetails (400, 404, 409 o 422), muestra el motivo traducido en una notificación visual. |
+| Internacionalización | T4-14 | Normalización del formato de los archivos `en.json` y `es.json` y traducción de todas las nuevas vistas, mensajes y etiquetas. |
+| Diseño inclusivo | T4-15 | Enlace para saltar al contenido principal, indicadores de foco visibles para navegación con teclado y etiquetas ARIA traducidas para estados de carga, selector de idioma y enlace de inicio. |
+| Términos y privacidad | T4-16 | El footer de la Web Application enlaza los Términos y Condiciones y la Política de Privacidad publicados en la Landing Page. |
 
 ##### Web Services Development
 
-Las actividades relacionadas con los Web Services se orientaron a consolidar la integración con la Web Application, mejorar la estabilidad de las operaciones REST y corregir problemas identificados durante la ejecución de los procesos de negocio.
+Durante las pruebas de la solución integrada se detectó que el registro de vehículos fallaba con un error HTTP 500 cuando la API se ejecutaba con una configuración regional en español. El atributo `[Range(typeof(decimal), "0.01", ...)]` interpretaba el límite `0.01` con la cultura de la solicitud, que usa la coma como separador decimal.
 
-**Repository:** [livva-web-services](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services)
+La corrección (T4-12) agregó `ParseLimitsInInvariantCulture = true` y `ConvertValueInInvariantCulture = true` a los diez atributos de rango decimal de nueve resources, e incorporó la prueba de regresión `DecimalRangeValidationTests`, que valida el registro de un vehículo con las culturas `es-PE`, `es-419` y `en-US`. El cambio se documentó en el `CHANGELOG.md` y se publicó como la versión `1.0.4`.
 
-###### Vehicle Registration Hotfix
+```csharp
+[Range(typeof(decimal), "0.01", "9999999999.99",
+    ParseLimitsInInvariantCulture = true,
+    ConvertValueInInvariantCulture = true,
+    ErrorMessage = "InvalidEstimatedValue")]
+decimal EstimatedValue
+```
 
-Se identificó un problema relacionado con el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español.
-
-La corrección fue incorporada mediante la versión v1.0.4 de los Web Services, acompañada de una prueba de regresión y la actualización del historial de cambios.
-
-Las actividades realizadas comprenden:
-
-- Identificación del problema de procesamiento de valores decimales.
-- Corrección del comportamiento asociado a la configuración regional.
-- Incorporación de una prueba de regresión.
-- Actualización del CHANGELOG.
-- Integración de la corrección mediante el flujo de trabajo hotfix.
-
-<!-- Insertar captura del código correspondiente a la corrección -->
-
-<!-- Insertar captura del código de la prueba de regresión -->
-
-<!-- Insertar captura del CHANGELOG actualizado -->
-
-<!-- Insertar captura del Pull Request correspondiente al hotfix -->
-
-###### RESTful API Integration
-
-La ampliación de las funcionalidades de la Web Application requiere la coordinación de los contratos utilizados para la comunicación con los Web Services.
-
-Las actividades de integración consideran los servicios relacionados con productos de seguros, solicitudes, pólizas, beneficiarios, indemnizaciones y notificaciones.
-
-La revisión de estos servicios permite identificar oportunidades de mejora en la consistencia de los datos, las estructuras de respuesta y el procesamiento de las operaciones.
-
-<!-- Insertar captura de los servicios utilizados por las nuevas funcionalidades -->
-
-<!-- Insertar captura de los contratos de comunicación entre frontend y backend -->
-
-<!-- Incorporar las modificaciones efectivamente realizadas en los Web Services -->
-
-###### User Resource Authorization
-
-La protección de los recursos asociados a los usuarios constituye un aspecto relevante para mantener la seguridad de las operaciones realizadas dentro de Livva Care.
-
-Las actividades consideradas comprenden la revisión de los mecanismos de autorización y las restricciones de acceso a los recursos pertenecientes a otros usuarios.
-
-<!-- Completar con la descripción de los controles efectivamente implementados -->
-
-<!-- Insertar captura del código correspondiente a la autorización de recursos -->
-
-<!-- Insertar captura de las validaciones de propiedad de recursos -->
-
-###### External Services and Anti-Corruption Layer
-
-La integración con servicios externos requiere mantener una separación entre los contratos propios del dominio de Livva Care y los modelos utilizados por los proveedores externos.
-
-En este aspecto, se considera la revisión de la integración con Mercado Pago y de los mecanismos de adaptación utilizados para las operaciones relacionadas con pagos y suscripciones.
-
-<!-- Completar con los resultados de la revisión arquitectónica -->
-
-<!-- Insertar captura de los contratos y adaptadores implementados -->
-
-<!-- Insertar captura de los componentes correspondientes al Anti-Corruption Layer, si corresponde -->
-
-###### Software Testing and Quality Assurance
-
-Las actividades de aseguramiento de la calidad contemplan la revisión de las funcionalidades incorporadas, la validación de las correcciones realizadas y la comprobación de la integración entre los diferentes componentes de Livva Care.
-
-Entre los aspectos considerados se encuentran:
-
-- Pruebas de registro de vehículos.
-- Pruebas de procesamiento de solicitudes de seguros.
-- Pruebas de persistencia de información.
-- Validación de los mecanismos de autenticación y autorización.
-- Verificación de la integración con servicios externos.
-- Pruebas de regresión sobre las funcionalidades existentes.
-
-<!-- Insertar captura del código de las pruebas automatizadas implementadas -->
-
-<!-- Insertar captura de las pruebas funcionales realizadas -->
-
-<!-- Completar con los resultados reales de las pruebas del Sprint 4 -->
-
-###### Web Services Development Commits
-
-La siguiente tabla presenta los commits relacionados con las actividades de implementación, mantenimiento y corrección de los Web Services durante el Sprint 4.
+##### Registro de commits del Sprint 4
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| livva-web-services | | | | | |
-| livva-web-services | | | | | |
-| livva-web-services | | | | | |
+| livva-web-application | develop | e2524e9 | style(i18n): normalize locale files formatting | Normalización del formato de los archivos de idiomas. | 2026-11-25 |
+| livva-web-application | feature/legal-links | 4d80691 | feat(shared): add terms and privacy links to the application footer | Enlaces a Términos y Condiciones y Política de Privacidad desde el footer. | 2026-11-25 |
+| livva-web-application | develop | 39d3e24 | Merge branch 'feature/legal-links' into develop | Integración de los enlaces legales. | 2026-11-25 |
+| livva-web-application | feature/life-indemnities | a006f43 | feat(claims-indemnities): add life insurance indemnity requests | Registro de indemnizaciones de seguro de vida y consulta de su historial de estados (US-29, US-30). | 2026-11-25 |
+| livva-web-application | develop | be00ab7 | Merge branch 'feature/life-indemnities' into develop | Integración del módulo de indemnizaciones. | 2026-11-25 |
+| livva-web-application | feature/insurance-comparison | 2947d27 | feat(insurance-offering): add insurance catalog with product comparison | Catálogo de seguros, comparación de hasta tres productos, glosario y solicitud directa (US-35). | 2026-11-25 |
+| livva-web-application | develop | c172492 | Merge branch 'feature/insurance-comparison' into develop | Integración del catálogo y comparador de seguros. | 2026-11-25 |
+| livva-web-application | feature/session-error-handling | f6238db | feat(shared): close expired sessions and explain why on the sign-in page | Cierre de sesión ante respuestas 401 y mensaje de sesión expirada. | 2026-11-25 |
+| livva-web-application | develop | 859b067 | Merge branch 'feature/session-error-handling' into develop | Integración del manejo de sesiones expiradas. | 2026-11-25 |
+| livva-web-application | feature/accessibility-improvements | 41d078b | feat(shared): improve keyboard and screen reader accessibility | Enlace para saltar al contenido, foco visible y etiquetas ARIA traducidas. | 2026-11-25 |
+| livva-web-application | develop | 54b2e28 | Merge branch 'feature/accessibility-improvements' into develop | Integración de las mejoras de accesibilidad. | 2026-11-25 |
+| livva-web-application | feature/api-error-details | 7e2feeb | feat(shared): show the reason returned by the API when a change is rejected | Envío de `Accept-Language` y notificación con el motivo devuelto por la API. | 2026-11-25 |
+| livva-web-application | develop | 1af4805 | Merge branch 'feature/api-error-details' into develop | Integración del manejo de errores de la API. | 2026-11-25 |
+| livva-web-application | bugfix/optional-dates | d352d30 | fix: show a dash for missing dates instead of breaking navigation | Corrección de la navegación bloqueada en la vista de beneficiarios. | 2026-11-25 |
+| livva-web-application | develop | f3556c2 | Merge branch 'bugfix/optional-dates' into develop | Integración de la corrección de fechas opcionales. | 2026-11-25 |
+| livva-web-application | feature/demo-insurer-review | 87f304f | feat(insurance-offering): simulate the insurer review in demonstration mode | Aprobación automática de solicitudes, emisión de póliza y notificación en modo demostración. | 2026-11-25 |
+| livva-web-application | develop | 79a0e93 | Merge branch 'feature/demo-insurer-review' into develop | Integración del modo demostración. | 2026-11-25 |
+| livva-web-services | hotfix/1.0.4 | 0286fd3 | fix: parse decimal range limits with the invariant culture | Corrección del error 500 al registrar vehículos con cultura en español, prueba de regresión y CHANGELOG. | 2026-11-25 |
+| livva-web-services | main | f5cda1d | Merge branch 'hotfix/1.0.4' into main | Publicación de la versión 1.0.4 (tag `v1.0.4`). | 2026-11-25 |
+| livva-web-services | develop | d732fc9 | Merge branch 'hotfix/1.0.4' into develop | Integración del hotfix 1.0.4 en `develop`. | 2026-11-25 |
 
-<!-- Agregar los commits reales correspondientes al Sprint 4 -->
-
-<!-- Insertar captura del historial de commits -->
-
-<!-- Insertar captura de los Pull Requests correspondientes -->
-
-##### Development Summary
-
-Las actividades de desarrollo del Sprint 4 permitieron ampliar el alcance funcional de Livva Care mediante la incorporación del catálogo y comparador de seguros, la gestión de indemnizaciones y las mejoras relacionadas con el procesamiento de solicitudes.
-
-Asimismo, se abordaron aspectos técnicos correspondientes a la internacionalización, accesibilidad, gestión de sesiones, manejo de errores e integración de los productos digitales.
-
-La gestión del código fuente mediante GitHub permite mantener la trazabilidad de las modificaciones realizadas y establecer una base para el mantenimiento y la evolución de la plataforma.
-
-
+<!-- Agregar aquí los commits de la Landing Page y de las tareas T4-10, T4-13, T4-18, T4-21 y T4-22 cuando se integren. -->
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Durante el Sprint 4, el equipo se enfocó en ampliar las funcionalidades de Livva Care y consolidar la integración de sus productos digitales. Las principales mejoras estuvieron relacionadas con la comparación de seguros, la gestión de indemnizaciones, el procesamiento de solicitudes, la seguridad, la internacionalización y la accesibilidad.
+En esta sección se presentan las capturas de las funcionalidades implementadas durante el Sprint 4, ejecutadas sobre la versión de la Web Application integrada en la rama `develop`.
 
-A continuación, se presentan las evidencias de ejecución correspondientes a las funcionalidades y mejoras desarrolladas durante esta iteración.
+##### Catálogo y comparación de seguros (US-35)
 
-##### Landing Page
+El catálogo muestra los productos activos de seguro vehicular y de vida, con su aseguradora, prima y cobertura.
 
-La Landing Page de Livva Care presenta la propuesta de valor de la plataforma y proporciona información sobre sus principales funcionalidades para los segmentos de seguros vehiculares y de vida.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-Vehicle.png" width="900px" />
 
-Durante el Sprint 4, se consideró la actualización de los recursos audiovisuales y contenidos informativos, manteniendo la consistencia visual con la Web Application y facilitando el acceso a sus funcionalidades.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-Life.png" width="900px" />
 
-**Actualización de los recursos audiovisuales**
+El usuario selecciona hasta tres productos del mismo tipo y los compara en una tabla. Las etiquetas destacan la prima más baja, la mayor cobertura y la mejor relación entre cobertura y prima.
 
-La sección de recursos audiovisuales presenta los videos About-the-Product y About-the-Team, permitiendo que los visitantes conozcan las funcionalidades de Livva Care y el proceso de desarrollo realizado por el equipo.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Compare-Selection.png" width="900px" />
 
-<!-- Insertar captura de la sección About-the-Product -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Compare-Dialog.png" width="900px" />
 
-<!-- Insertar captura de la sección About-the-Team -->
+##### Solicitud de seguro, aprobación y póliza
 
-**Términos y políticas de privacidad**
+Desde el catálogo se abre el formulario de solicitud con el producto ya seleccionado.
 
-La Landing Page proporciona acceso a los términos del servicio y las políticas de privacidad, facilitando la consulta de información relacionada con el uso de la plataforma y el tratamiento de los datos personales.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Application-From-Catalog.png" width="900px" />
 
-<!-- Insertar captura del footer de la Landing Page -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Application-Sent.png" width="900px" />
 
-<!-- Insertar captura de los términos del servicio -->
+En modo demostración, cinco segundos después la solicitud se aprueba, se emite la póliza activa y el usuario recibe una notificación.
 
-<!-- Insertar captura de la política de privacidad -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Demo-Approved.png" width="900px" />
 
-##### Web Application
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Notification-Approved.png" width="900px" />
 
-Durante esta iteración, se incorporaron nuevas funcionalidades y mejoras orientadas a facilitar la gestión de seguros, mejorar la interacción con los usuarios y mantener una comunicación consistente con los Web Services.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Policies.png" width="900px" />
 
-**Insurance Product Catalog**
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Life-Applications.png" width="900px" />
 
-El catálogo de seguros permite consultar los productos disponibles para los segmentos de seguros vehiculares y de vida. La información se presenta de manera organizada, facilitando la identificación de las características de cada producto y la selección de alternativas según las necesidades del usuario.
+##### Indemnizaciones de seguro de vida (US-29, US-30)
 
-<!-- Insertar captura del catálogo de seguros vehiculares -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-List.png" width="900px" />
 
-<!-- Insertar captura del catálogo de seguros de vida -->
+El formulario valida la póliza, el beneficiario, la fecha y el motivo antes de enviar la solicitud.
 
-**Insurance Product Comparison**
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-Form.png" width="900px" />
 
-El comparador permite seleccionar hasta tres productos de seguros y visualizar sus características de manera simultánea. Esta funcionalidad facilita el análisis de las alternativas disponibles y proporciona información para que los usuarios puedan tomar decisiones más informadas.
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-History.png" width="900px" />
 
-<!-- Insertar captura de la selección de productos -->
+##### Beneficiarios
 
-<!-- Insertar captura de la comparación de tres productos -->
+La vista de beneficiarios muestra un guion cuando un beneficiario no tiene fecha de nacimiento y la navegación hacia otras vistas funciona con normalidad.
 
-**Direct Insurance Application**
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Beneficiaries.png" width="900px" />
 
-Desde el catálogo de seguros, los usuarios pueden iniciar una solicitud asociada al producto seleccionado. Esta integración reduce los pasos necesarios para acceder al proceso de solicitud y mantiene la continuidad de la navegación dentro de la plataforma.
+##### Sesión expirada
 
-<!-- Insertar captura del producto seleccionado -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Session-Expired.png" width="900px" />
 
-<!-- Insertar captura del formulario de solicitud -->
+##### Internacionalización
 
-<!-- Insertar captura de la confirmación de la solicitud -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-En.png" width="900px" />
 
-**Life Insurance Compensation Management**
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-List-En.png" width="900px" />
 
-Se incorporó el módulo de indemnizaciones dentro de la sección de seguros de vida. Esta funcionalidad permite registrar solicitudes de indemnización y consultar la información correspondiente desde un mismo espacio.
+##### Términos y privacidad
 
-<!-- Insertar captura del módulo de indemnizaciones -->
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Footer-Legal.png" width="900px" />
 
-<!-- Insertar captura del formulario de registro de indemnización -->
-
-<!-- Insertar captura de la indemnización registrada -->
-
-**Compensation Status History**
-
-Los usuarios pueden consultar el historial de estados de sus solicitudes de indemnización, facilitando el seguimiento del proceso y proporcionando mayor visibilidad sobre su evolución.
-
-<!-- Insertar captura del detalle de una indemnización -->
-
-<!-- Insertar captura del historial de estados -->
-
-**Beneficiary Management Improvements**
-
-Se corrigió un problema de navegación en el módulo de beneficiarios relacionado con el procesamiento de fechas vacías. Esta mejora permite acceder a las vistas del módulo sin interrupciones y favorece una experiencia de navegación más consistente.
-
-<!-- Insertar captura de la lista de beneficiarios -->
-
-<!-- Insertar captura del detalle o formulario de beneficiarios -->
-
-**Insurance Application Lifecycle**
-
-Se integró un mecanismo de demostración que permite simular el procesamiento y la aprobación de solicitudes de seguros vehiculares y de vida.
-
-En este escenario, las solicitudes son aprobadas automáticamente después de un breve intervalo, generando la póliza correspondiente y una notificación para el usuario. Los resultados del proceso se almacenan en la base de datos, permitiendo demostrar la interacción entre los diferentes módulos de Livva Care.
-
-Este mecanismo corresponde a un escenario controlado de demostración y no representa la aprobación real de un seguro por parte de una compañía aseguradora.
-
-<!-- Insertar captura de una solicitud de seguro vehicular registrada -->
-
-<!-- Insertar captura de una solicitud de seguro de vida registrada -->
-
-<!-- Insertar captura de una solicitud aprobada en modo de demostración -->
-
-<!-- Insertar captura de la póliza generada -->
-
-<!-- Insertar captura de la notificación recibida -->
-
-**Internationalization**
-
-Se actualizaron y reorganizaron los recursos de internacionalización de la aplicación, manteniendo la disponibilidad de las interfaces en inglés y español latinoamericano.
-
-Asimismo, se incorporó el envío de la configuración regional seleccionada por el usuario hacia los Web Services, favoreciendo la consistencia entre el idioma de la interfaz y los mensajes proporcionados por la API.
-
-<!-- Insertar captura de la aplicación en inglés -->
-
-<!-- Insertar captura de la aplicación en español -->
-
-<!-- Insertar captura de un mensaje de la API internacionalizado -->
-
-**Inclusive Design and Accessibility**
-
-Se incorporaron mejoras de accesibilidad orientadas a facilitar la interacción con la plataforma mediante diferentes mecanismos de navegación.
-
-Entre estas mejoras se encuentran los enlaces para acceder directamente al contenido principal, los indicadores de foco visible durante la navegación por teclado y la internacionalización de las etiquetas ARIA.
-
-<!-- Insertar captura del enlace Skip to Content -->
-
-<!-- Insertar captura de la navegación mediante teclado -->
-
-<!-- Insertar captura de los indicadores de foco visible -->
-
-<!-- Insertar evidencia de los atributos ARIA -->
-
-**Legal Information Integration**
-
-Se incorporaron enlaces a los términos del servicio y las políticas de privacidad desde el footer de la Web Application. Estos enlaces permiten acceder a la información legal disponible en la Landing Page, manteniendo la continuidad entre ambos productos digitales.
-
-<!-- Insertar captura del footer de la Web Application -->
-
-<!-- Insertar captura de la navegación hacia los términos y privacidad -->
-
-##### Web Services
-
-Las actividades relacionadas con los Web Services estuvieron orientadas a mejorar la estabilidad de las operaciones, la consistencia de las respuestas y la integración con la Web Application.
-
-**Vehicle Registration Improvements**
-
-Se corrigió un problema en el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español.
-
-La corrección permite procesar adecuadamente estos valores, evitando errores internos durante la operación de registro y manteniendo un comportamiento consistente independientemente del idioma seleccionado.
-
-<!-- Insertar captura del formulario de registro de vehículos -->
-
-<!-- Insertar captura de la solicitud ejecutada mediante Scalar -->
-
-<!-- Insertar captura de la respuesta HTTP satisfactoria -->
-
-<!-- Insertar captura del vehículo registrado -->
-
-**RESTful API Internationalization**
-
-La comunicación entre la Web Application y los Web Services considera la configuración regional seleccionada por el usuario. Esto permite mantener la coherencia del idioma utilizado en los mensajes y respuestas internacionalizadas de la plataforma.
-
-<!-- Insertar captura de una solicitud HTTP con configuración regional en inglés -->
-
-<!-- Insertar captura de una solicitud HTTP con configuración regional en español -->
-
-**User Resource Authorization**
-
-<!-- Completar la descripción cuando se verifique la implementación de los controles de autorización por usuario. -->
-
-<!-- Insertar evidencia de acceso autorizado a recursos propios -->
-
-<!-- Insertar evidencia de acceso restringido a recursos de otros usuarios -->
-
-**External Service Integration**
-
-<!-- Completar la descripción después de verificar la integración final con Mercado Pago y los mecanismos de adaptación de servicios externos. -->
-
-<!-- Insertar evidencia de la integración con Mercado Pago -->
-
-<!-- Insertar evidencia de las operaciones de pago y suscripción -->
-
-##### Integration Evidence
-
-La integración entre la Web Application, los Web Services y la base de datos permite que las operaciones realizadas por los usuarios sean procesadas mediante los servicios REST y que la información correspondiente se mantenga disponible para consultas posteriores.
-
-**Frontend and Backend Integration**
-
-La Web Application utiliza los servicios REST de Livva Care para ejecutar las operaciones relacionadas con los módulos funcionales de la plataforma.
-
-<!-- Insertar captura de una operación realizada desde la Web Application -->
-
-<!-- Insertar captura de la petición HTTP en Network -->
-
-<!-- Insertar captura de la respuesta proporcionada por la API -->
-
-**Database Persistence**
-
-La persistencia de información mediante MySQL permite conservar los registros asociados a las operaciones realizadas desde la plataforma y mantener la disponibilidad de los datos para futuras consultas.
-
-<!-- Insertar captura de los registros almacenados en MySQL -->
-
-<!-- Insertar captura de la consulta de información desde la Web Application -->
-
-**Functional and Regression Testing**
-
-<!-- Completar la descripción con los resultados reales de las pruebas funcionales, de integración y regresión ejecutadas durante el Sprint 4. -->
-
-<!-- Insertar captura de los resultados de las pruebas del backend -->
-
-<!-- Insertar evidencias de las pruebas funcionales del frontend -->
-
-##### Product Navigation Video
-
-El video de navegación del Sprint 4 presenta las principales funcionalidades y mejoras incorporadas en Livva Care durante esta iteración.
-
-La demostración comprende la navegación por la plataforma, la consulta y comparación de seguros, el registro y procesamiento de solicitudes, la generación de pólizas, la gestión de indemnizaciones y las mejoras relacionadas con la experiencia de usuario.
-
-| Campo | Información |
-|---|---|
-| Video | Product Navigation — Sprint 4 |
-| Duración | HH:MM:SS |
-| Fecha | YYYY-MM-DD |
-| URL del video | [Product Navigation Video](URL) |
-
-<!-- Insertar captura representativa del video -->
-
-<!-- Incorporar enlace definitivo del video -->
-
-
-
+<!-- Agregar capturas de la Web Application desplegada en Firebase y de la Landing Page con los videos finales cuando se publiquen. -->
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 4, las actividades relacionadas con los Web Services se enfocaron en consolidar la integración de los servicios REST con las funcionalidades de Livva Care, mejorar la consistencia de las operaciones y corregir problemas identificados durante la ejecución de la plataforma.
+Durante el Sprint 4 no se agregaron nuevos endpoints a los Web Services. Las nuevas funcionalidades de la Web Application consumen los endpoints implementados en el Sprint 3, documentados con OpenAPI y Scalar. La siguiente tabla resume los endpoints utilizados por las funcionalidades del Sprint 4.
 
-La documentación de los servicios se mantiene mediante OpenAPI y Scalar, proporcionando información sobre los endpoints disponibles, los métodos HTTP, los parámetros de entrada, las estructuras de respuesta y los códigos de estado correspondientes.
-
-En esta sección se presentan los servicios relacionados con las funcionalidades y mejoras abordadas durante el Sprint 4, junto con sus respectivas evidencias de documentación y ejecución.
-
-##### Web Services Documentation
-
-Los Web Services de Livva Care se encuentran desarrollados mediante ASP.NET Core, utilizando Entity Framework Core para la persistencia de información en MySQL. La documentación interactiva permite consultar y ejecutar las operaciones disponibles, facilitando la integración con la Web Application.
-
-| Field | Information |
-|---|---|
-| Repository | [livva-web-services](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services) |
-| API Base URL | https://livva-web-services-production.up.railway.app/api/v1 |
-| API Documentation | [Scalar](URL) |
-| OpenAPI Specification | [OpenAPI](URL) |
-| Hosting Platform | Railway |
-| Database Management System | MySQL |
-
-**Figura: Documentación de los Web Services mediante Scalar.**
-
-<!-- Insertar captura de la página principal de Scalar -->
-
-##### RESTful API Endpoints
-
-Los servicios REST considerados durante esta iteración se encuentran relacionados con la consulta de productos de seguros, la gestión de solicitudes, indemnizaciones, pólizas, beneficiarios, notificaciones y vehículos.
-
-La siguiente tabla presenta las operaciones asociadas a las funcionalidades trabajadas durante el Sprint 4.
-
-| Bounded Context | HTTP Method | Endpoint | Description | Documentation URL |
+| Endpoint | Método | Funcionalidad del Sprint 4 | Parámetros / cuerpo | Respuestas |
 |---|---|---|---|---|
-| [Bounded Context] | GET | /api/v1/insurance-products | Consultar los productos de seguros disponibles. | [Scalar](URL) |
-| [Bounded Context] | POST | /api/v1/vehicle-insurance-applications | Registrar una solicitud de seguro vehicular. | [Scalar](URL) |
-| [Bounded Context] | POST | /api/v1/life-insurance-applications | Registrar una solicitud de seguro de vida. | [Scalar](URL) |
-| [Bounded Context] | [HTTP Method] | [Endpoint] | Registrar una solicitud de indemnización. | [Scalar](URL) |
-| [Bounded Context] | [HTTP Method] | [Endpoint] | Consultar las solicitudes de indemnización. | [Scalar](URL) |
-| [Bounded Context] | [HTTP Method] | [Endpoint] | Consultar el historial de estados de una indemnización. | [Scalar](URL) |
-| [Bounded Context] | [HTTP Method] | [Endpoint] | Actualizar el estado de una solicitud de seguro. | [Scalar](URL) |
-| [Bounded Context] | GET | /api/v1/policies | Consultar las pólizas registradas. | [Scalar](URL) |
-| [Bounded Context] | [HTTP Method] | [Endpoint] | Registrar la póliza asociada a una solicitud aprobada. | [Scalar](URL) |
-| [Bounded Context] | GET | /api/v1/beneficiaries | Consultar la información de los beneficiarios. | [Scalar](URL) |
-| [Bounded Context] | GET | /api/v1/notifications | Consultar las notificaciones disponibles. | [Scalar](URL) |
-| [Bounded Context] | POST | /api/v1/vehicles | Registrar un vehículo. | [Scalar](URL) |
-
-<!-- Verificar los métodos HTTP, las rutas exactas y los nombres de los bounded contexts con la documentación de Scalar. -->
-
-##### Insurance Product Catalog
-
-La consulta de productos de seguros proporciona la información utilizada por el catálogo de Livva Care. Este servicio permite recuperar los productos disponibles y sus características, proporcionando los datos necesarios para su presentación y comparación dentro de la Web Application.
-
-La comparación de productos utiliza la información proporcionada por los Web Services, facilitando la selección de alternativas según las necesidades de los usuarios.
-
-| Field | Information |
-|---|---|
-| HTTP Method | GET |
-| Endpoint | /api/v1/insurance-products |
-| Parameters | [Completar según Scalar] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar ejemplo real de la solicitud HTTP -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del endpoint de consulta de productos de seguros.**
-
-<!-- Insertar captura del endpoint en Scalar -->
-
-**Figura: Ejecución de la consulta de productos de seguros.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### Vehicle Insurance Applications
-
-Los servicios relacionados con las solicitudes de seguros vehiculares permiten registrar la información necesaria para iniciar el proceso de solicitud de un producto de seguro.
-
-Su integración con la Web Application facilita la creación de solicitudes desde los formularios correspondientes y desde el catálogo de productos, manteniendo la continuidad del proceso de gestión de seguros.
-
-| Field | Information |
-|---|---|
-| HTTP Method | POST |
-| Endpoint | /api/v1/vehicle-insurance-applications |
-| Parameters | [Completar según Scalar] |
-| Request Body | [Campos definidos en el contrato de la API] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar JSON utilizado para registrar una solicitud -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del endpoint de registro de solicitudes vehiculares.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Ejecución del registro de una solicitud vehicular.**
-
-<!-- Insertar captura de la solicitud y respuesta HTTP -->
-
-##### Life Insurance Applications
-
-Los servicios correspondientes a las solicitudes de seguros de vida proporcionan soporte al registro de las operaciones realizadas desde la Web Application.
-
-Estos servicios permiten mantener la información asociada a las solicitudes y facilitan su integración con las funcionalidades de gestión de pólizas y beneficiarios.
-
-| Field | Information |
-|---|---|
-| HTTP Method | POST |
-| Endpoint | /api/v1/life-insurance-applications |
-| Parameters | [Completar según Scalar] |
-| Request Body | [Campos definidos en el contrato de la API] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar JSON utilizado para registrar una solicitud -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del endpoint de solicitudes de seguros de vida.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Ejecución del registro de una solicitud de seguro de vida.**
-
-<!-- Insertar captura de la solicitud y respuesta HTTP -->
-
-##### Life Insurance Compensation Management
-
-Los servicios asociados a la gestión de indemnizaciones proporcionan soporte a las operaciones realizadas desde el módulo de seguros de vida.
-
-La integración de estos servicios permite gestionar la información correspondiente a las solicitudes de indemnización y facilitar su consulta y seguimiento desde la Web Application.
-
-###### Compensation Request Registration
-
-Esta operación permite registrar la información correspondiente a una solicitud de indemnización.
-
-| Field | Information |
-|---|---|
-| HTTP Method | [Completar según Scalar] |
-| Endpoint | [Endpoint de registro] |
-| Parameters | [Parámetros] |
-| Request Body | [Campos requeridos] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar JSON utilizado para registrar una indemnización -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de registro de indemnizaciones.**
-
-<!-- Insertar captura del endpoint en Scalar -->
-
-**Figura: Ejecución del registro de una indemnización.**
-
-<!-- Insertar captura de la solicitud y respuesta HTTP -->
-
-###### Compensation Requests Retrieval
-
-Esta operación permite recuperar la información correspondiente a las solicitudes de indemnización, proporcionando los datos necesarios para su visualización dentro de la Web Application.
-
-| Field | Information |
-|---|---|
-| HTTP Method | [Completar según Scalar] |
-| Endpoint | [Endpoint de consulta] |
-| Parameters | [Parámetros] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de consulta de indemnizaciones.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Resultado de la consulta de indemnizaciones.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-###### Compensation Status History
-
-La consulta del historial de estados proporciona información sobre la evolución de una solicitud de indemnización, permitiendo presentar su seguimiento dentro de la plataforma.
-
-| Field | Information |
-|---|---|
-| HTTP Method | [Completar según Scalar] |
-| Endpoint | [Endpoint del historial de estados] |
-| Parameters | [Parámetros] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de consulta del historial de estados.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Resultado de la consulta del historial de estados.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### Insurance Application and Policy Lifecycle
-
-La integración de los servicios relacionados con las solicitudes, pólizas y notificaciones permite representar las distintas etapas del proceso de gestión de seguros.
-
-Para escenarios de demostración, se incorporó un mecanismo de aprobación automática que permite visualizar la transición de una solicitud hacia la generación de una póliza y su correspondiente notificación. Este mecanismo no representa una aprobación efectiva por parte de una compañía aseguradora.
-
-A continuación, se presentan las operaciones REST que intervienen en dicho flujo.
-
-###### Insurance Application Status Management
-
-| Field | Information |
-|---|---|
-| HTTP Method | [Completar según Scalar] |
-| Endpoint | [Endpoint de actualización de estado] |
-| Parameters | [Parámetros] |
-| Request Body | [Campos requeridos] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar solicitud de actualización de estado -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Ejecución de la actualización del estado de una solicitud.**
-
-<!-- Insertar captura de la operación en Scalar -->
-
-###### Policy Management
-
-Los servicios de gestión de pólizas proporcionan soporte al registro y consulta de la información asociada a los seguros gestionados dentro de Livva Care.
-
-| Field | Information |
-|---|---|
-| HTTP Method | GET |
-| Endpoint | /api/v1/policies |
-| Parameters | [Completar según Scalar] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Response Example**
-
-<!-- Insertar respuesta JSON de la consulta de pólizas -->
-
-**Figura: Documentación del servicio de consulta de pólizas.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Consulta de la póliza asociada a una solicitud aprobada en modo de demostración.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-<!-- Incorporar adicionalmente la documentación de la operación de registro de pólizas si existe como endpoint independiente. -->
-
-###### Notification Management
-
-Los servicios de notificaciones permiten recuperar información relacionada con los eventos y operaciones gestionados dentro de la plataforma.
-
-Su integración con la Web Application facilita la comunicación de novedades relacionadas con las solicitudes y pólizas de los usuarios.
-
-| Field | Information |
-|---|---|
-| HTTP Method | GET |
-| Endpoint | /api/v1/notifications |
-| Parameters | [Completar según Scalar] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de consulta de notificaciones.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Consulta de la notificación asociada al procesamiento de una solicitud.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### Beneficiary Management
-
-Los servicios de gestión de beneficiarios proporcionan la información utilizada por las funcionalidades correspondientes a los seguros de vida.
-
-Durante el Sprint 4, se corrigieron problemas relacionados con el procesamiento de fechas vacías en la Web Application, por lo que resulta relevante verificar la consistencia de la información proporcionada por estos servicios.
-
-| Field | Information |
-|---|---|
-| HTTP Method | GET |
-| Endpoint | /api/v1/beneficiaries |
-| Parameters | [Completar según Scalar] |
-| Response Status Code | [Código HTTP obtenido] |
-| Documentation URL | [Scalar](URL) |
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de consulta de beneficiarios.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Resultado de la consulta de beneficiarios.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### Vehicle Registration Improvements
-
-Durante el Sprint 4, se corrigió un problema relacionado con el procesamiento de valores decimales en el registro de vehículos cuando los Web Services operaban bajo configuraciones regionales en español.
-
-La corrección fue incorporada mediante la versión v1.0.4 de los Web Services, buscando mantener un comportamiento consistente en el procesamiento de información independientemente de la configuración regional utilizada.
-
-| Field | Information |
-|---|---|
-| HTTP Method | POST |
-| Endpoint | /api/v1/vehicles |
-| Parameters | [Completar según Scalar] |
-| Request Body | [Campos requeridos] |
-| Response Status Code | [Código HTTP obtenido] |
-| Release Version | v1.0.4 |
-| Documentation URL | [Scalar](URL) |
-
-**Request Example**
-
-<!-- Insertar JSON utilizado para registrar un vehículo -->
-
-**Response Example**
-
-<!-- Insertar respuesta JSON obtenida -->
-
-**Figura: Documentación del servicio de registro de vehículos.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Ejecución del registro de vehículos con configuración regional en español.**
-
-<!-- Insertar captura de la solicitud y respuesta HTTP -->
-
-**Figura: Prueba de regresión correspondiente al registro de vehículos.**
-
-<!-- Insertar captura del resultado de la prueba automatizada -->
-
-##### RESTful API Internationalization
-
-La comunicación entre la Web Application y los Web Services considera la configuración regional seleccionada por el usuario, con el propósito de mantener la consistencia entre los mensajes de la interfaz y las respuestas internacionalizadas de los servicios.
-
-Para comprobar este comportamiento, se consideran solicitudes equivalentes ejecutadas bajo configuraciones regionales en inglés y español latinoamericano.
-
-| Language | Locale | HTTP Header | Response |
-|---|---|---|---|
-| English | en-US | [Verificar cabecera y valor utilizados] | [Respuesta obtenida] |
-| Latin American Spanish | es-419 | [Verificar cabecera y valor utilizados] | [Respuesta obtenida] |
-
-**Figura: Ejecución de una solicitud con configuración regional en inglés.**
-
-<!-- Insertar captura de la solicitud y respuesta -->
-
-**Figura: Ejecución de una solicitud con configuración regional en español.**
-
-<!-- Insertar captura de la solicitud y respuesta -->
-
-##### Authentication and Resource Authorization
-
-Los Web Services utilizan mecanismos de autenticación para controlar el acceso a las operaciones protegidas de Livva Care.
-
-La validación de estos mecanismos considera tanto la autenticidad de las solicitudes como las restricciones de acceso a los recursos asociados a cada usuario.
-
-###### Authentication and Session Validation
-
-La interacción con los servicios protegidos requiere una sesión de usuario válida. La Web Application gestiona la expiración de las sesiones y presenta los mensajes correspondientes cuando se produce un error de autenticación.
-
-| Scenario | HTTP Status Code | Expected Result |
-|---|---|---|
-| Valid authentication token | [Según la operación] | Acceso a la operación autorizada. |
-| Missing authentication token | 401 Unauthorized | Rechazo de la solicitud protegida. |
-| Expired authentication token | 401 Unauthorized | Rechazo de la solicitud por autenticación inválida. |
-
-**Figura: Ejecución de una solicitud con autenticación válida.**
-
-<!-- Insertar captura de Scalar sin exponer el token -->
-
-**Figura: Ejecución de una solicitud con autenticación inválida.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-###### User Resource Authorization
-
-<!-- Completar esta sección después de implementar y verificar los controles de propiedad de recursos por usuario. -->
-
-| Scenario | HTTP Status Code | Expected Result |
-|---|---|---|
-| Access to owned resource | [Según la operación] | Acceso permitido al recurso propio. |
-| Access to another user's resource | [403 o 404, según la implementación] | Acceso restringido al recurso. |
-
-**Figura: Consulta autorizada de un recurso propio.**
-
-<!-- Insertar captura de la ejecución -->
-
-**Figura: Restricción de acceso a un recurso perteneciente a otro usuario.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### External Service Integration
-
-Livva Care contempla la integración con Mercado Pago para dar soporte a las operaciones relacionadas con los pagos y las suscripciones.
-
-La documentación de esta integración debe reflejar las operaciones internas utilizadas por la plataforma, manteniendo una separación entre los contratos propios del dominio y los proporcionados por el servicio externo.
-
-<!-- Completar la descripción de acuerdo con la implementación final de Mercado Pago y los mecanismos de adaptación existentes. -->
-
-| HTTP Method | Endpoint | Description | Documentation URL |
-|---|---|---|---|
-| [HTTP Method] | [Endpoint] | Gestión de órdenes de pago. | [Scalar](URL) |
-| [HTTP Method] | [Endpoint] | Consulta del estado de las operaciones de pago. | [Scalar](URL) |
-| [HTTP Method] | [Endpoint] | Gestión del estado de las suscripciones. | [Scalar](URL) |
-
-**Figura: Documentación de los servicios de pago y suscripción.**
-
-<!-- Insertar captura de Scalar -->
-
-**Figura: Evidencia de ejecución de una operación de pago.**
-
-<!-- Insertar captura de una operación realizada en el entorno de pruebas -->
-
-##### API Error Handling
-
-El tratamiento de errores de los Web Services permite comunicar los resultados de las operaciones mediante códigos de estado HTTP y mensajes descriptivos.
-
-Esta información facilita la identificación de solicitudes inválidas, problemas de autenticación y otras condiciones que impiden completar una operación. La Web Application utiliza estas respuestas para presentar mensajes comprensibles a los usuarios.
-
-| HTTP Status Code | Description |
-|---|---|
-| 200 OK | Operación ejecutada satisfactoriamente. |
-| 201 Created | Recurso registrado satisfactoriamente. |
-| 400 Bad Request | Solicitud inválida o incumplimiento de validaciones. |
-| 401 Unauthorized | Autenticación ausente, inválida o expirada. |
-| 403 Forbidden | Operación no permitida para el usuario autenticado. |
-| 404 Not Found | Recurso no encontrado. |
-| 409 Conflict | Conflicto con el estado actual de un recurso. |
-| 500 Internal Server Error | Error interno inesperado del servicio. |
-
-<!-- Conservar únicamente los códigos aplicables a las operaciones documentadas y verificar sus respuestas reales. -->
-
-**Figura: Respuesta correspondiente a una solicitud inválida.**
-
-<!-- Insertar captura de una respuesta de validación -->
-
-**Figura: Respuesta correspondiente a un recurso no encontrado.**
-
-<!-- Insertar captura de la respuesta HTTP -->
-
-##### Services Documentation Commits
-
-A continuación, se presentan los commits relacionados con la implementación, corrección y documentación de los Web Services durante el Sprint 4.
-
-| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on (Date) |
-|---|---|---|---|---|---|
-| livva-web-services | | | | | |
-
-<!-- Incorporar los commits reales relacionados con los servicios y su documentación. -->
-
-La documentación de los Web Services proporciona una referencia para la consulta, ejecución e integración de las operaciones REST de Livva Care, facilitando la comprensión de sus contratos y el mantenimiento de las funcionalidades asociadas a los productos digitales.
-
-
-
+| `/api/v1/insurance-products` | GET | Catálogo y comparador de seguros | — | 200 |
+| `/api/v1/insurers` | GET | Nombre de la aseguradora en el catálogo y la comparación | — | 200 |
+| `/api/v1/insurance-applications` | POST | Registro de la solicitud desde el catálogo | `userId`, `productId`, `requestedCoverage` | 201, 400 |
+| `/api/v1/vehicle-insurance-applications` | POST | Detalle de la solicitud vehicular (vehículo asegurado) | `applicationId`, `vehicleId` | 201, 400 |
+| `/api/v1/life-insurance-applications` | POST | Detalle de la solicitud de seguro de vida | `applicationId` | 201, 400 |
+| `/api/v1/insurance-applications/{applicationId}` | PATCH | Cambio de estado a `under_review` y `approved` en modo demostración | `status` | 200, 400, 404, 409 |
+| `/api/v1/policies` | POST | Emisión de la póliza de la solicitud aprobada | `userId`, `applicationId`, `policyNumber`, `insuranceType`, `startDate`, `expirationDate`, `premiumAmount`, `coverageAmount` | 201, 400 |
+| `/api/v1/notifications` | POST | Notificación de solicitud aprobada | `userId`, `type`, `policyId`, `policyNumber` | 201, 400 |
+| `/api/v1/indemnity-requests` | POST | Registro de una solicitud de indemnización | `policyId`, `beneficiaryId`, `requestDate`, `description`, `requestedAmount` | 201, 400 |
+| `/api/v1/indemnity-requests` | GET | Listado de indemnizaciones | `policyId` o `beneficiaryId` | 200 |
+| `/api/v1/indemnity-requests/{requestId}` | GET | Detalle e historial de estados de una indemnización | `requestId` | 200, 404 |
+| `/api/v1/vehicles` | POST | Registro de vehículos (corrección 1.0.4) | `userId`, `licensePlate`, `brand`, `model`, `manufactureYear`, `estimatedValue` | 201, 400 |
+
+Además, todas las respuestas de error de la API usan el formato ProblemDetails y se traducen según el encabezado `Accept-Language` que ahora envía la Web Application. Esto permite mostrar al usuario el motivo exacto del rechazo en su idioma.
+
+La documentación interactiva está disponible en Scalar: https://livva-web-services-production.up.railway.app/scalar
+
+<!-- Agregar capturas de Scalar en producción de los endpoints /api/v1/indemnity-requests y /api/v1/insurance-applications/{applicationId}. -->
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 4, las actividades de despliegue se enfocaron en consolidar los entornos de producción de Livva Care, incorporando las nuevas funcionalidades, correcciones y mejoras realizadas sobre la Landing Page, la Web Application y los Web Services.
+La solución de Livva Care se mantiene desplegada en tres entornos:
 
-El proceso de publicación contempla la integración de los cambios mediante el flujo de trabajo establecido en GitHub, la configuración de los servicios de alojamiento y la verificación del funcionamiento de los productos digitales en sus respectivos entornos de producción.
-
-##### Landing Page Deployment
-
-La Landing Page constituye el principal punto de acceso a la propuesta de valor de Livva Care, proporcionando información sobre los servicios ofrecidos y facilitando el acceso a la Web Application.
-
-Las actividades correspondientes al Sprint 4 comprenden la actualización de los contenidos informativos, la incorporación de las versiones finales de los recursos audiovisuales y la revisión de los enlaces hacia las funcionalidades de la plataforma.
-
-| Field | Information |
-|---|---|
-| Repository | [livva-landing-page](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-landing-page) |
-| Hosting Platform | GitHub Pages |
-| Deployment URL | [Landing Page](URL) |
-| Release Version | [Versión final] |
-| Deployment Date | YYYY-MM-DD |
-
-**Deployment Configuration**
-
-La publicación de la Landing Page se realiza mediante GitHub Pages, utilizando los archivos HTML, CSS y JavaScript almacenados en el repositorio correspondiente. Esta configuración permite mantener una relación directa entre el código fuente y la versión publicada del sitio web.
-
-<!-- Insertar captura de la configuración de GitHub Pages -->
-
-<!-- Insertar captura del proceso de despliegue -->
-
-**Deployment Verification**
-
-La verificación de la Landing Page contempla la disponibilidad del contenido actualizado, la reproducción de los recursos audiovisuales y el funcionamiento de los enlaces de navegación hacia la Web Application.
-
-<!-- Insertar captura de la Landing Page publicada -->
-
-<!-- Insertar captura de los recursos audiovisuales actualizados -->
-
-<!-- Insertar captura de los Call-to-Action funcionando -->
-
-##### Web Application Deployment
-
-La Web Application de Livva Care se encuentra alojada mediante Firebase Hosting. Su configuración permite distribuir los archivos estáticos generados durante el proceso de compilación de Vue y proporcionar acceso a las funcionalidades implementadas dentro de la plataforma.
-
-Durante el Sprint 4, las actividades de publicación contemplan la incorporación del catálogo y comparador de seguros, el módulo de indemnizaciones y las mejoras relacionadas con la gestión de sesiones, internacionalización, accesibilidad y manejo de errores.
-
-| Field | Information |
-|---|---|
-| Repository | [livva-web-application](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-application) |
-| Hosting Platform | Firebase Hosting |
-| Deployment URL | https://livva-web-application.web.app |
-| Release Version | [Versión final] |
-| Deployment Date | YYYY-MM-DD |
-| Build Directory | dist |
-
-**Production Environment Configuration**
-
-La configuración del entorno de producción establece la comunicación entre la Web Application y los Web Services desplegados en Railway mediante variables de entorno utilizadas durante el proceso de compilación.
-
-Asimismo, Firebase Hosting utiliza una configuración de redireccionamiento que permite gestionar las rutas internas de la aplicación bajo el enfoque Single Page Application (SPA).
-
-<!-- Insertar captura de la configuración de .env.production sin exponer credenciales -->
-
-<!-- Insertar captura de firebase.json -->
-
-<!-- Insertar captura de la configuración del proyecto Firebase -->
-
-**Application Build**
-
-El proceso de compilación genera los archivos estáticos necesarios para la publicación de la Web Application. Para ello, se realiza la instalación de las dependencias del proyecto y se ejecuta el comando de compilación correspondiente.
-
-```bash
-npm ci
-npm run build
-```
-
-Los archivos generados se almacenan en el directorio dist, el cual se encuentra configurado como directorio público dentro de Firebase Hosting.
-
-<!-- Insertar captura de la instalación de dependencias -->
-
-<!-- Insertar captura del proceso de compilación satisfactorio -->
-
-<!-- Insertar captura del directorio dist generado -->
-
-**Firebase Hosting Deployment**
-
-La publicación de la Web Application se realiza mediante Firebase CLI, utilizando la configuración establecida para el proyecto de alojamiento.
-
-```bash
-firebase deploy --only hosting --project livva-web-application
-```
-
-Este procedimiento permite actualizar la versión publicada de la aplicación con los cambios incorporados en el código fuente.
-
-<!-- Insertar captura del comando de despliegue -->
-
-<!-- Insertar captura del resultado satisfactorio del despliegue -->
-
-<!-- Insertar captura del historial de versiones en Firebase Hosting -->
-
-**Deployment Verification**
-
-La verificación del entorno de producción comprende el acceso a la aplicación publicada, la navegación entre sus módulos y la comunicación con los Web Services.
-
-<!-- Insertar captura de la Web Application publicada -->
-
-<!-- Insertar captura del catálogo y comparador de seguros en producción -->
-
-<!-- Insertar captura del módulo de indemnizaciones en producción -->
-
-<!-- Insertar captura de una operación realizada mediante la API desplegada -->
-
-##### Web Services Deployment
-
-Los Web Services de Livva Care se encuentran alojados en Railway, proporcionando acceso a las operaciones REST utilizadas por la Web Application y permitiendo la comunicación con la base de datos MySQL.
-
-Durante el Sprint 4, se publicó la versión v1.0.4, correspondiente a una corrección en el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español.
-
-Esta actualización contribuye a mantener la consistencia de las operaciones independientemente del idioma seleccionado por el usuario.
-
-| Field | Information |
-|---|---|
-| Repository | [livva-web-services](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services) |
-| Hosting Platform | Railway |
-| API Base URL | https://livva-web-services-production.up.railway.app/api/v1 |
-| API Documentation | [Scalar](URL) |
-| Release Version | [Versión final] |
-| Deployment Date | YYYY-MM-DD |
-| Framework | ASP.NET Core |
-| Database Management System | MySQL |
-
-**Railway Environment Configuration**
-
-La configuración del entorno de Railway contempla los parámetros necesarios para la ejecución de los Web Services, incluyendo la conexión con la base de datos y las variables correspondientes a los servicios utilizados por la plataforma.
-
-Las credenciales y configuraciones sensibles se gestionan mediante variables de entorno, evitando su exposición dentro del código fuente y la documentación pública.
-
-<!-- Insertar captura de la configuración del servicio en Railway -->
-
-<!-- Insertar captura de las variables de entorno con valores sensibles ocultos -->
-
-<!-- Insertar captura de la configuración de conexión con MySQL -->
-
-**Web Services Deployment Process**
-
-El proceso de publicación se encuentra asociado al repositorio de Web Services, permitiendo generar nuevas versiones del servicio a partir de los cambios incorporados en el código fuente.
-
-La revisión de los registros de compilación y ejecución permite identificar posibles errores durante la publicación y verificar la disponibilidad del servicio.
-
-<!-- Insertar captura del repositorio conectado a Railway -->
-
-<!-- Insertar captura del historial de despliegues -->
-
-<!-- Insertar captura de los registros de compilación -->
-
-<!-- Insertar captura del despliegue activo -->
-
-**Deployment Verification**
-
-La disponibilidad de los Web Services se verifica mediante el acceso a la documentación interactiva de Scalar y la ejecución de operaciones REST desde el entorno de producción.
-
-<!-- Insertar captura de Scalar desplegado -->
-
-<!-- Insertar captura de una petición HTTP satisfactoria -->
-
-<!-- Insertar captura del registro de vehículos con configuración regional en español -->
-
-##### Database Deployment
-
-La persistencia de información de Livva Care se realiza mediante MySQL, utilizando Entity Framework Core para gestionar el acceso a los datos desde los Web Services.
-
-La configuración de la base de datos permite almacenar la información relacionada con los usuarios, vehículos, solicitudes de seguros, pólizas, beneficiarios, indemnizaciones y demás recursos gestionados por la plataforma.
-
-| Field | Information |
-|---|---|
-| Database Management System | MySQL |
-| Hosting Platform | [Plataforma de alojamiento] |
-| Object-Relational Mapping | Entity Framework Core |
-| Database Environment | Production |
-| Deployment Status | [Estado verificado] |
-
-**Database Configuration and Persistence**
-
-La configuración de persistencia contempla la conexión entre los Web Services y la base de datos, así como la revisión de la estructura y consistencia de los registros generados mediante las operaciones realizadas desde la Web Application.
-
-<!-- Insertar captura del servicio MySQL -->
-
-<!-- Insertar captura de la estructura de la base de datos -->
-
-<!-- Insertar evidencia de registros almacenados durante una prueba funcional -->
-
-<!-- Insertar evidencia de migraciones, si corresponde -->
-
-##### External Service Configuration
-
-Livva Care contempla la integración con Mercado Pago para proporcionar soporte a las operaciones relacionadas con los pagos y las suscripciones.
-
-La configuración del servicio externo comprende la gestión de los parámetros de integración y las credenciales necesarias, manteniendo los valores sensibles fuera de los repositorios públicos.
-
-<!-- Insertar captura de la configuración de integración con Mercado Pago, sin exponer credenciales -->
-
-<!-- Insertar evidencia de una operación realizada en el entorno de pruebas -->
-
-<!-- Completar según la configuración final verificada -->
-
-##### Production Integration Verification
-
-La integración de los productos digitales considera la navegación desde la Landing Page hacia la Web Application, la comunicación con los Web Services mediante solicitudes HTTP y la persistencia de información en MySQL.
-
-Para verificar el funcionamiento conjunto de los componentes, se consideran los principales flujos funcionales asociados a la gestión de seguros vehiculares y de vida.
-
-| Verification | Expected Result | Status |
-|---|---|---|
-| Landing Page availability | Acceso satisfactorio al sitio web publicado. | |
-| Web Application availability | Acceso satisfactorio a la aplicación publicada. | |
-| Web Services availability | Disponibilidad de los servicios REST. | |
-| Landing Page and Web Application integration | Navegación correcta mediante los Call-to-Action. | |
-| Frontend and Backend integration | Comunicación satisfactoria mediante solicitudes HTTP. | |
-| Database persistence | Almacenamiento y recuperación de información. | |
-| External service integration | Comunicación con el servicio externo según el flujo implementado. | |
-
-<!-- Insertar evidencia de navegación desde la Landing Page hacia la Web Application -->
-
-<!-- Insertar captura de una solicitud HTTP realizada desde el frontend -->
-
-<!-- Insertar captura de la respuesta proporcionada por los Web Services -->
-
-<!-- Insertar evidencia de persistencia de la operación en MySQL -->
-
-##### Release Management
-
-La gestión de versiones de los productos digitales se realiza mediante GitHub, siguiendo las convenciones de GitFlow, Conventional Commits y Semantic Versioning establecidas para el proyecto.
-
-Las versiones publicadas permiten identificar los cambios incorporados en cada producto digital y mantener la trazabilidad entre el código fuente y los componentes desplegados.
-
-| Repository | Release Version | Release Date | Release URL |
+| Producto | Plataforma | URL | Versión |
 |---|---|---|---|
-| livva-landing-page | | | |
-| livva-web-application | | | |
-| livva-web-services | | | |
+| Landing Page | GitHub Pages | https://upc-pre-202620-1asi0730-8168-livva-care.github.io/livva-landing-page/ | 3.0.1 |
+| Web Application | Firebase Hosting | https://livva-web-application.web.app | 2.0.1 (pendiente la publicación de 2.1.0) |
+| Web Services | Railway | https://livva-web-services-production.up.railway.app | 1.0.4 |
+| Base de datos | MySQL en Railway | — | — |
 
-<!-- Insertar captura del release de la Landing Page -->
+##### Web Services
 
-<!-- Insertar captura del release de la Web Application -->
+Railway despliega automáticamente cada push a la rama `main` del repositorio `livva-web-services`. Al integrar la rama `hotfix/1.0.4` en `main`, Railway construyó la imagen a partir del `Dockerfile` y publicó la versión 1.0.4 en producción. El despliegue se verifica en el check de GitHub del commit `f5cda1d`.
 
-<!-- Insertar captura del release de los Web Services -->
+##### Web Application
 
-##### Deployment Summary
+Las funcionalidades del Sprint 4 se encuentran integradas en la rama `develop`. Su publicación consiste en crear la rama `release/2.1.0`, integrarla en `main` con el tag `v2.1.0` y desplegar el build de producción en Firebase Hosting:
 
-La siguiente tabla resume los entornos de alojamiento, las direcciones de acceso y las versiones correspondientes a los productos digitales de Livva Care.
+```bash
+npm install
+npm run build
+firebase deploy --only hosting
+```
 
-| Digital Product | Hosting Platform | Deployment URL | Release Version | Status |
-|---|---|---|---|---|
-| Landing Page | GitHub Pages | | | |
-| Web Application | Firebase Hosting | https://livva-web-application.web.app | | |
-| Web Services | Railway | https://livva-web-services-production.up.railway.app | | |
+<!-- Completar con la evidencia del release v2.1.0 y del despliegue en Firebase. -->
 
-La configuración de los entornos de producción permite establecer una infraestructura distribuida para los componentes de Livva Care, manteniendo la separación de responsabilidades entre la presentación de la propuesta de valor, la interacción con los usuarios, el procesamiento de la lógica de negocio y la persistencia de información.
+##### Landing Page
 
+GitHub Pages publica automáticamente la rama `main` del repositorio `livva-landing-page`. La versión final incorporará los videos About-the-Product y About-the-Team del TB2.
+
+<!-- Completar con la evidencia de la versión final de la Landing Page. -->
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-Durante el Sprint 4, el equipo orientó sus actividades colaborativas hacia la ampliación de las funcionalidades de Livva Care, la resolución de problemas técnicos y la consolidación de los componentes que conforman la solución.
+Durante el Sprint 4, el equipo trabajó sobre los repositorios de la organización en GitHub siguiendo GitFlow y Conventional Commits. Las responsabilidades se distribuyeron según la matriz Leadership-and-Collaboration presentada en la sección 5.2.4.2.
 
-La organización de responsabilidades se estableció mediante los aspectos definidos en la Leadership-and-Collaboration Matrix (LACX) y las tareas registradas en el Sprint Backlog. Esta distribución permite identificar las responsabilidades individuales y establecer mecanismos de colaboración entre los integrantes.
+| Repository | Team Member | GitHub Username | Commits en el Sprint 4 | Principales aportes |
+|---|---|---|---:|---|
+| livva-web-application | Cespedes Lezcano, Carlos Gabriel | Leikop | 17 | Catálogo y comparador, indemnizaciones, modo demostración, sesión expirada, manejo de errores, accesibilidad, internacionalización, enlaces legales y corrección de beneficiarios. |
+| livva-web-services | Cespedes Lezcano, Carlos Gabriel | Leikop | 3 | Hotfix 1.0.4 de validación de decimales, prueba de regresión y CHANGELOG. |
+| livva-project-report | Paredes Chavez, Carlos Augusto | CarlossUPC | 10 | Sprint Planning 4, matriz LACX, Sprint Backlog 4 y entrevistas de validación. |
+| livva-project-report | Cespedes Lezcano, Carlos Gabriel | Leikop | 1 | Evidencias de desarrollo, ejecución, servicios, despliegue y colaboración del Sprint 4. |
 
-GitHub constituye la principal herramienta para el seguimiento de las contribuciones, la gestión de ramas, la revisión de cambios y la integración del código fuente correspondiente a los productos digitales.
+<!-- Completar con los aportes de Torres Diaz, Rolando Andre y Rivera Aguilar, Scarlet Josefina, y agregar las capturas de GitHub Insights (Contributors y Network) de cada repositorio. -->
 
-##### Sprint Organization and Collaboration
-
-Las actividades del Sprint 4 se organizaron considerando los aspectos funcionales y técnicos relacionados con la comparación de seguros, la gestión de indemnizaciones, el ciclo de vida de las solicitudes y pólizas, la seguridad, internacionalización, accesibilidad, integración de servicios y publicación de los productos digitales.
-
-El seguimiento de las actividades mediante Trello facilita la identificación de las responsabilidades asignadas, el estado de las tareas y los avances correspondientes a los objetivos del sprint.
-
-<!-- Insertar captura del tablero de Trello -->
-
-<!-- Insertar evidencia de una sesión real de coordinación del equipo -->
-
-<!-- Insertar evidencia del seguimiento de las actividades del Sprint 4 -->
-
-##### Source Code Management and GitFlow
-
-El equipo utiliza GitFlow como estrategia para gestionar la evolución de los repositorios y mantener una separación entre los cambios en desarrollo y las versiones estables de los productos digitales.
-
-Las ramas feature permiten organizar las modificaciones correspondientes a funcionalidades específicas, mientras que la rama develop facilita la integración progresiva de los cambios. Las ramas release y hotfix permiten gestionar la publicación de nuevas versiones y la corrección de problemas identificados en los entornos de producción.
-
-Durante el Sprint 4, se integraron funcionalidades y correcciones relacionadas con la Web Application y los Web Services. Asimismo, se realizó la eliminación de ramas finalizadas, conservando los cambios previamente integrados y su correspondiente historial.
-
-<!-- Insertar captura de las ramas utilizadas durante el Sprint 4 -->
-
-<!-- Insertar captura del historial de integración de cambios -->
-
-<!-- Insertar evidencia de los Pull Requests correspondientes -->
-
-##### Landing Page Collaboration
-
-Las actividades colaborativas relacionadas con la Landing Page comprenden la actualización de los contenidos informativos, la integración de los recursos audiovisuales y la revisión de los mecanismos de navegación hacia la Web Application.
-
-Estas actividades buscan mantener la coherencia entre la información presentada a los visitantes y las funcionalidades disponibles en Livva Care.
-
-**Repository:** [livva-landing-page](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-landing-page)
-
-**Contributors**
-
-<!-- Insertar captura de GitHub Insights - Contributors -->
-
-**Commit Activity**
-
-<!-- Insertar captura de la actividad de commits correspondiente al Sprint 4 -->
-
-**Pull Requests**
-
-<!-- Insertar captura de los Pull Requests relacionados con las modificaciones de la Landing Page -->
-
-<!-- Describir las contribuciones individuales identificadas en las evidencias -->
-
-##### Web Application Collaboration
-
-La colaboración en el desarrollo de la Web Application se enfocó en la implementación de nuevas funcionalidades y la mejora de los componentes existentes.
-
-Entre las actividades abordadas se encuentran el catálogo y comparador de seguros, la gestión de indemnizaciones, el procesamiento de solicitudes, las mejoras de internacionalización y accesibilidad, la gestión de sesiones y la corrección de problemas relacionados con la navegación.
-
-El trabajo sobre estos componentes requiere mantener la consistencia de las interfaces, los contratos de comunicación con los Web Services y las convenciones de desarrollo establecidas para el proyecto.
-
-**Repository:** [livva-web-application](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-application)
-
-**Contributors**
-
-<!-- Insertar captura de GitHub Insights - Contributors -->
-
-**Commit Activity**
-
-<!-- Insertar captura de la actividad de commits correspondiente al Sprint 4 -->
-
-**Pull Requests**
-
-<!-- Insertar captura de los Pull Requests relacionados con las funcionalidades y correcciones implementadas -->
-
-**Development Contributions**
-
-<!-- Insertar evidencia de las contribuciones correspondientes al catálogo y comparador de seguros -->
-
-<!-- Insertar evidencia de las contribuciones correspondientes al módulo de indemnizaciones -->
-
-<!-- Insertar evidencia de las contribuciones correspondientes a accesibilidad e internacionalización -->
-
-<!-- Describir las contribuciones individuales identificadas en las evidencias -->
-
-##### Web Services Collaboration
-
-Las actividades colaborativas correspondientes a los Web Services se orientaron al mantenimiento de las operaciones REST, la corrección de problemas de procesamiento de información y la coordinación de los contratos utilizados por la Web Application.
-
-Durante el Sprint 4, se desarrolló una corrección relacionada con el registro de vehículos bajo configuraciones regionales en español. Esta modificación fue incorporada mediante un hotfix, acompañada de una prueba de regresión y la actualización del historial de cambios correspondiente.
-
-La revisión de los servicios y su integración con el frontend permite mantener la consistencia entre las operaciones del dominio y las funcionalidades disponibles para los usuarios.
-
-**Repository:** [livva-web-services](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services)
-
-**Contributors**
-
-<!-- Insertar captura de GitHub Insights - Contributors -->
-
-**Commit Activity**
-
-<!-- Insertar captura de la actividad de commits correspondiente al Sprint 4 -->
-
-**Pull Requests**
-
-<!-- Insertar captura de los Pull Requests relacionados con los Web Services -->
-
-**Hotfix Management**
-
-<!-- Insertar captura del Pull Request correspondiente al hotfix v1.0.4 -->
-
-<!-- Insertar captura de los commits relacionados con la corrección -->
-
-<!-- Insertar evidencia de la actualización del CHANGELOG -->
-
-<!-- Describir las contribuciones individuales identificadas en las evidencias -->
-
-##### Pull Requests and Code Integration
-
-Los Pull Requests permiten mantener un registro de los cambios realizados sobre los repositorios y facilitar su revisión antes de incorporarlos a las ramas de integración o publicación.
-
-Este mecanismo contribuye a mantener la trazabilidad de las funcionalidades implementadas, las correcciones realizadas y las actividades de integración correspondientes al Sprint 4.
-
-| Repository | Pull Request | Source Branch | Target Branch | Author | Reviewers | Status |
-|---|---|---|---|---|---|---|
-| livva-landing-page | | | | | | |
-| livva-web-application | | | | | | |
-| livva-web-services | | | | | | |
-
-<!-- Agregar los Pull Requests correspondientes al Sprint 4 -->
-
-<!-- Insertar capturas de los Pull Requests seleccionados -->
-
-<!-- Insertar evidencia de revisiones y comentarios, cuando corresponda -->
-
-<!-- Describir los principales resultados del proceso de integración -->
-
-##### Team Member Contributions
-
-La participación de los integrantes se encuentra relacionada con los aspectos y responsabilidades definidos para el Sprint 4.
-
-La siguiente tabla resume las principales contribuciones individuales realizadas sobre los productos digitales, considerando las actividades de implementación, corrección, integración, pruebas y despliegue.
-
-| Team Member | GitHub Username | Assigned Aspects | Main Contributions | Evidence |
-|---|---|---|---|---|
-| [Integrante 1] | | | | |
-| [Integrante 2] | | | | |
-| [Integrante 3] | | | | |
-| [Integrante 4] | | | | |
-
-<!-- Completar la información según las responsabilidades establecidas en la matriz LACX y las contribuciones registradas en GitHub -->
-
-##### Collaboration Metrics
-
-Las métricas de colaboración permiten identificar la participación de los integrantes en los repositorios de los productos digitales y complementar el análisis de las actividades desarrolladas durante el Sprint 4.
-
-| Team Member | Landing Page Commits | Web Application Commits | Web Services Commits | Total Commits |
-|---|---:|---:|---:|---:|
-| [Integrante 1] | | | | |
-| [Integrante 2] | | | | |
-| [Integrante 3] | | | | |
-| [Integrante 4] | | | | |
-| **Total** | | | | |
-
-<!-- Completar las métricas utilizando únicamente los commits correspondientes al periodo del Sprint 4 -->
-
-<!-- Insertar capturas de las analíticas de colaboración -->
-
-La cantidad de commits constituye un indicador complementario de participación y debe interpretarse junto con el alcance de las actividades realizadas, las revisiones de código, las pruebas y las responsabilidades asumidas por cada integrante.
-
-##### Sprint 4 Collaboration Summary
-
-El trabajo colaborativo durante el Sprint 4 se orientó a la consolidación de los componentes de Livva Care y a la integración de las mejoras funcionales y técnicas desarrolladas a lo largo del proyecto.
-
-La distribución de responsabilidades mediante la matriz LACX, el seguimiento de actividades mediante Trello y la gestión del código fuente mediante GitHub proporcionan mecanismos para mantener la organización, la comunicación y la trazabilidad del trabajo realizado.
-
-La colaboración entre los integrantes permite coordinar las modificaciones de los diferentes componentes, abordar los problemas identificados durante la implementación y mantener un enfoque común hacia los objetivos establecidos para el sprint.
-
-<!-- Complementar con los resultados reales de colaboración y cumplimiento de objetivos al finalizar el Sprint 4 -->
-
-
+El uso de ramas por funcionalidad permitió desarrollar los cambios de forma aislada y revisarlos antes de integrarlos en `develop`. El hotfix de los Web Services se publicó directamente desde `main` sin afectar el trabajo en curso, y luego se integró en `develop` para mantener ambas ramas sincronizadas.
 
 ## 5.3. Validation Interviews
 
