@@ -4502,7 +4502,9 @@ Asimismo, conocer la facilidad de navegación, comprensión de la información y
 | Propietarios de vehículos | Explorar la plataforma y consultar alternativas de seguros. | Landing Page, catálogo y comparador de seguros vehiculares. |
 | Propietarios de vehículos | Registrar un vehículo y consultar su información. | Registro y gestión de vehículos. |
 | Propietarios de vehículos | Revisar pólizas y opciones relacionadas con siniestros. | Gestión de pólizas y siniestros. |
-
+| Personas interesadas en seguros de vida | Explorar la plataforma y consultar alternativas disponibles. | Landing Page, catálogo y comparador de seguros de vida. |
+| Personas interesadas en seguros de vida | Revisar el proceso de solicitud y la información de beneficiarios. | Solicitudes y gestión de beneficiarios. |
+| Personas interesadas en seguros de vida | Consultar pólizas y opciones de indemnizaciones. | Gestión de pólizas e indemnizaciones. |
 
 
 
