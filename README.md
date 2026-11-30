@@ -4607,6 +4607,19 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Screenshot | ![Entrevista Fernando](assets/md-images-interviews/Fernando.PNG) |
 | **Resumen** | **Lo más valorado:** La facilidad para encontrar seguros de vida, revisar alternativas y gestionar información de beneficiarios. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse de manera más sencilla. **Comentarios sobre la experiencia:** Consideró que el proceso de solicitud es directo y señaló que necesitaría conocer los precios mensuales, las coberturas y las restricciones antes de elegir un seguro. |
 
+#### Entrevista 2: Ricardo Salazar
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Ricardo Salazar |
+| Edad | 23 años |
+| Distrito | Los Olivos |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 25:29 |
+| Duración | 05:29 |
+| URL | |
+| Screenshot | ![Entrevista Ricardo](assets/md-images-interviews/Ricardo.PNG) |
+| **Resumen** | **Lo más valorado:** La consulta de pólizas y la posibilidad de revisar el estado de las indemnizaciones. **Lo menos valorado:** Al inicio necesitó explorar el menú para familiarizarse con las opciones y tuvo dudas sobre la información que debía ingresar en una solicitud de indemnización. **Comentarios sobre la experiencia:** Sugirió incorporar instrucciones en los formularios y una sección de ayuda con respuestas a preguntas frecuentes. |
 
 
 
