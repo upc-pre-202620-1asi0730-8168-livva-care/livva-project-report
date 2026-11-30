@@ -4475,7 +4475,7 @@ El uso de ramas por funcionalidad permitió desarrollar los cambios de forma ais
 ## 5.3.1. Diseño de Entrevistas
 
 **Objetivo.** Validar que las funcionalidades implementadas en Livva Care permiten a los usuarios consultar, comparar y gestionar seguros vehiculares y de vida.
-
+Asimismo, conocer la facilidad de navegación, comprensión de la información y utilidad de las funcionalidades, identificando dificultades y oportunidades de mejora durante la interacción con la plataforma.
 
 
 
