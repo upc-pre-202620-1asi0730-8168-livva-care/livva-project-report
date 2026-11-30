@@ -4478,7 +4478,10 @@ El uso de ramas por funcionalidad permitió desarrollar los cambios de forma ais
 **Objetivo.** Validar que las funcionalidades implementadas en Livva Care permiten a los usuarios consultar, comparar y gestionar seguros vehiculares y de vida.
 Asimismo, conocer la facilidad de navegación, comprensión de la información y utilidad de las funcionalidades, identificando dificultades y oportunidades de mejora durante la interacción con la plataforma.
 
+**Participantes.** Se consideran dos segmentos objetivo, con tres participantes registrados por cada uno:
 
+- **Segmento 1 – Propietarios de vehículos:** personas que cuentan con un vehículo y tienen interés en consultar o gestionar seguros vehiculares.
+- **Segmento 2 – Personas interesadas en seguros de vida:** personas que cuentan con un seguro de vida o que han considerado adquirir uno.
 
 
 
