@@ -4675,7 +4675,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 1. Las entrevistas permitieron identificar una percepción favorable sobre la organización y navegación de Livva Care, especialmente por la posibilidad de consultar información de seguros desde una misma plataforma.
 2. En el segmento de propietarios de vehículos, se destacó la utilidad de comparar alternativas, consultar información del vehículo y mantener las pólizas centralizadas. También se identificó la oportunidad de mejorar el detalle de las coberturas y agregar notificaciones sobre vencimientos.
 3. En el segmento de personas interesadas en seguros de vida, se valoró la consulta de alternativas y la gestión de información de beneficiarios. Asimismo, se identificó la necesidad de brindar mayor orientación durante las solicitudes y consultas de indemnizaciones.
-
+4. Como oportunidad de mejora general, se considera conveniente reforzar las explicaciones de los términos relacionados con seguros, presentar información más detallada sobre precios y coberturas e incorporar ayudas dentro de los formularios y secciones de la plataforma.
 
 
 
