@@ -4622,7 +4622,19 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | **Resumen** | **Lo más valorado:** La consulta de pólizas y la posibilidad de revisar el estado de las indemnizaciones. **Lo menos valorado:** Al inicio necesitó explorar el menú para familiarizarse con las opciones y tuvo dudas sobre la información que debía ingresar en una solicitud de indemnización. **Comentarios sobre la experiencia:** Sugirió incorporar instrucciones en los formularios y una sección de ayuda con respuestas a preguntas frecuentes. |
 
 
+#### Entrevista 3: Azul Delgado
 
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Azul Delgado |
+| Edad | 23 años |
+| Distrito | Santiago de Surco |
+| Ocupación | Estudiante universitaria |
+| Timing de inicio | 30:58 |
+| Duración | 03:50 |
+| URL | |
+| Screenshot | ![Entrevista Azul](assets/md-images-interviews/Azul.PNG) |
+| **Resumen** | **Lo más valorado:** El diseño ordenado, la facilidad de navegación y la posibilidad de comparar diferentes seguros de vida. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre las alternativas disponibles. **Comentarios sobre la experiencia:** Indicó que el proceso de solicitud le pareció sencillo y que sería útil conocer los precios, las coberturas y los beneficios de cada seguro antes de tomar una decisión. |
 
 
 
