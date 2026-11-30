@@ -4591,7 +4591,21 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Screenshot | ![Entrevista Carlos](assets/md-images-interviews/Carlos.PNG) |
 | **Resumen** | **Lo más valorado:** La posibilidad de comparar seguros, consultar información del vehículo y mantener las pólizas centralizadas. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre precios y coberturas. **Comentarios sobre la experiencia:** Indicó que el registro del vehículo le pareció sencillo y que sería útil realizar el seguimiento de los siniestros desde la plataforma. |
 
+### Segmento 2: Personas interesadas en seguros de vida
 
+#### Entrevista 1: Fernando Sánchez
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Fernando Sánchez |
+| Edad | 22 años |
+| Distrito | Independencia |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 18:18 |
+| Duración | 07:11 |
+| URL | |
+| Screenshot | ![Entrevista Fernando](assets/md-images-interviews/Fernando.PNG) |
+| **Resumen** | **Lo más valorado:** La facilidad para encontrar seguros de vida, revisar alternativas y gestionar información de beneficiarios. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse de manera más sencilla. **Comentarios sobre la experiencia:** Consideró que el proceso de solicitud es directo y señaló que necesitaría conocer los precios mensuales, las coberturas y las restricciones antes de elegir un seguro. |
 
 
 
