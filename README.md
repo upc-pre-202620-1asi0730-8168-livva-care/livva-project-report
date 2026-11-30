@@ -4468,223 +4468,71 @@ Durante el Sprint 4, el equipo trabajó sobre los repositorios de la organizaci�
 
 El uso de ramas por funcionalidad permitió desarrollar los cambios de forma aislada y revisarlos antes de integrarlos en `develop`. El hotfix de los Web Services se publicó directamente desde `main` sin afectar el trabajo en curso, y luego se integró en `develop` para mantener ambas ramas sincronizadas.
 
-## 5.3. Validation Interviews
 
-### 5.3.1. Diseño de Entrevistas
 
-Durante el Sprint 3, el equipo de Livva Care plantea la realización de entrevistas de validación dirigidas a los segmentos objetivo de la plataforma, con la finalidad de evaluar la experiencia de usuario, identificar dificultades de interacción y recopilar opiniones sobre las funcionalidades implementadas.
+# 5.3. Validation Interviews
 
-El diseño de las entrevistas se enfoca en analizar aspectos relacionados con la usabilidad, navegación, claridad de la información, accesibilidad y utilidad de las funcionalidades disponibles en la Landing Page y la Web Application.
+## 5.3.1. Diseño de Entrevistas
 
-Para desarrollar este proceso, se consideran dos segmentos objetivo: propietarios de vehículos y personas interesadas en adquirir seguros de vida. Cada participante deberá interactuar previamente con las funcionalidades disponibles de Livva para posteriormente responder las preguntas correspondientes.
+**Objetivo.** Validar que las funcionalidades implementadas en Livva Care permiten a los usuarios consultar, comparar y gestionar seguros vehiculares y de vida.
 
-Las entrevistas estarán organizadas en dos grupos de preguntas: generales sobre la experiencia con la plataforma y específicas relacionadas con las necesidades de cada segmento.
 
-#### Preguntas generales sobre el producto
 
-Estas preguntas están dirigidas a todos los participantes y buscan conocer su percepción general después de interactuar con Livva.
 
-1. Luego de utilizar Livva, ¿cuál fue tu primera impresión de la plataforma?
-2. ¿Te resultó fácil entender para qué sirve Livva y qué acciones puedes realizar dentro de ella?
-3. ¿La navegación entre las diferentes secciones te pareció clara y sencilla? ¿Por qué?
-4. ¿La información mostrada sobre seguros te pareció comprensible y suficientemente clara?
-5. ¿Tuviste alguna dificultad al utilizar alguna funcionalidad de la plataforma? ¿Cuál?
-6. ¿Qué funcionalidad de Livva te pareció más útil?
-7. ¿Hubo alguna función que esperabas encontrar y que actualmente no está disponible?
-8. ¿Consideras que el diseño de la plataforma permite identificar fácilmente botones, formularios y opciones de navegación?
-9. ¿Utilizarías una plataforma como Livva para realizar consultas o gestionar tus seguros? ¿Por qué?
-10. ¿Qué cambio o mejora realizarías para que la experiencia con Livva sea mejor?
 
-#### Preguntas para propietarios de vehículos
 
-Las siguientes preguntas permiten evaluar las funcionalidades relacionadas con seguros vehiculares, registro de vehículos, gestión de pólizas y seguimiento de siniestros.
 
-1. ¿Te resultó sencillo encontrar las opciones relacionadas con seguros vehiculares?
-2. ¿La información presentada te ayudaría a tomar una decisión al momento de solicitar un seguro para tu vehículo?
-3. ¿Te resultó comprensible el proceso para registrar o consultar información relacionada con tu vehículo?
-4. ¿Consideras útil poder visualizar y gestionar tus pólizas desde una misma plataforma?
-5. ¿Te resultaría útil poder registrar y consultar el estado de un siniestro vehicular desde Livva?
 
-#### Preguntas para personas interesadas en seguros de vida
 
-Estas preguntas están orientadas a evaluar la comprensión de los productos de seguros de vida, el proceso de solicitud y la administración de beneficiarios.
 
-1. ¿Te resultó sencillo encontrar las opciones relacionadas con seguros de vida?
-2. ¿La información mostrada sobre los seguros de vida te pareció suficiente para comprender las alternativas disponibles?
-3. ¿El proceso para realizar una solicitud de seguro de vida te pareció fácil de entender?
-4. ¿Consideras útil poder registrar y gestionar información de beneficiarios dentro de la plataforma?
-5. ¿Qué información adicional necesitarías antes de decidir solicitar un seguro de vida mediante Livva?
 
-#### Procedimiento de validación
 
-El proceso de validación contempla la participación de entre tres y cinco representantes de cada segmento objetivo. Durante las sesiones, los participantes interactuarán con las funcionalidades disponibles en la plataforma y posteriormente responderán las preguntas generales y específicas correspondientes a su segmento.
 
-Las entrevistas serán registradas en video, permitiendo documentar las principales opiniones, dificultades y recomendaciones identificadas durante la interacción.
 
-La información recopilada servirá como base para el análisis de resultados y la elaboración de las evaluaciones heurísticas de usabilidad, arquitectura de información y diseño inclusivo.
 
-Los registros y resultados obtenidos serán presentados en las secciones 5.3.2. Registro de Entrevistas y 5.3.3. Evaluaciones según heurísticas.
 
 
 
-### 5.3.2. Registro de Entrevistas
 
-Durante el Sprint 3, Livva Care contempla la realización de entrevistas de validación dirigidas a los segmentos objetivo de la plataforma, con el propósito de recopilar opiniones y observaciones sobre la experiencia de usuario de la Landing Page y la Web Application.
 
-Estas entrevistas permitirán evaluar aspectos relacionados con la facilidad de navegación, claridad de la información, comprensión de los formularios y utilidad de las funcionalidades disponibles. Asimismo, permitirán identificar posibles dificultades y oportunidades de mejora para las siguientes etapas de desarrollo.
 
-El proceso considera la participación de entre tres y cinco representantes de cada segmento objetivo, quienes interactuarán con Livva antes de responder las preguntas establecidas en la sección 5.3.1.
 
-Las entrevistas serán registradas en video y sus resultados se documentarán mediante fichas individuales, capturas representativas y resúmenes de las principales observaciones realizadas por los participantes.
 
-#### Segmento 1: Propietarios de vehículos
 
-Este segmento comprende personas que poseen vehículos particulares y tienen interés en consultar, contratar o administrar seguros vehiculares.
 
-Las entrevistas estarán orientadas a evaluar la experiencia de los usuarios al explorar los productos de seguros, registrar vehículos, consultar pólizas y utilizar las funcionalidades relacionadas con la gestión de seguros vehiculares.
 
 
-##### Entrevista de Validación N.º 1
 
-| Campo | Información |
-|---|---|
-| Nombre | Carlos |
-| Segmento objetivo | Propietarios de vehículos |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:03:55 |
-| Duración | 00:05:39 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
-**Resumen de la entrevista:**
 
-Durante la entrevista, el participante destacó que Livva Care presenta una interfaz moderna, limpia e intuitiva, con información organizada y un lenguaje comprensible. Señaló que la plataforma facilita la consulta, cotización y gestión de seguros desde un mismo entorno digital, evitando depender constantemente de asesores o de documentos dispersos.
 
-En relación con los seguros vehiculares, consideró que las opciones se encuentran ubicadas de manera accesible y que la información sobre coberturas permite evaluar alternativas según las necesidades del conductor. También destacó la sencillez del registro de vehículos mediante datos como placa, marca, modelo y año. Asimismo, valoró la posibilidad de consultar pólizas desde un solo lugar, especialmente ante situaciones de emergencia.
 
-Una de las funcionalidades que consideró más relevantes fue el registro y seguimiento de siniestros vehiculares, debido a que permitiría reportar incidentes, adjuntar evidencias y consultar el estado de atención. Como oportunidades de mejora, propuso incorporar un chat de soporte o asistente virtual, una calculadora rápida de precios, recordatorios automáticos de renovaciones y pagos, y una guía interactiva para nuevos usuarios. También sugirió facilitar el retorno al panel principal y la ubicación de consultas anteriores.
 
-En general, manifestó una valoración favorable de Livva Care y expresó su disposición a utilizarla por la autonomía, rapidez y centralización de información que ofrece.
 
 
 
-##### Entrevista de Validación N.º 2
 
-| Campo | Información |
-|---|---|
-| Nombre | Gabriel |
-| Segmento objetivo | Propietarios de vehículos |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:09:43 |
-| Duración | 00:05:59 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
-**Resumen de la entrevista:**
 
-Durante la entrevista, el participante expresó una impresión positiva de Livva Care, describiéndola como una plataforma moderna, ordenada y con opciones claramente organizadas. Destacó que la navegación resulta intuitiva y que es posible encontrar las principales funcionalidades sin mayores dificultades. Asimismo, valoró la centralización de información sobre seguros, ya que evita consultar diferentes páginas o documentos.
 
-Respecto a la experiencia de usuario, consideró que los formularios y las opciones principales son comprensibles, aunque recomendó mejorar la visibilidad de algunos botones e incorporar explicaciones adicionales en determinados campos. También señaló que sería conveniente aclarar ciertos términos relacionados con las coberturas y condiciones de los seguros.
 
-En cuanto a los seguros vehiculares, indicó que pudo localizar fácilmente las opciones disponibles y comprender el proceso de registro y consulta de vehículos. Consideró especialmente útil la posibilidad de administrar pólizas desde una misma plataforma, consultar sus condiciones y fechas de vencimiento, así como realizar el seguimiento de siniestros sin recurrir constantemente a otros canales de atención.
 
-Como principales recomendaciones, propuso incorporar notificaciones sobre vencimientos y renovaciones, además de ofrecer una comparación más detallada de coberturas y exclusiones. En general, manifestó disposición a utilizar Livva Care por la facilidad de consulta, la organización de la información y las posibilidades de seguimiento que ofrece.
 
 
-##### Entrevista de Validación N.º 3
 
-| Campo | Información |
-|---|---|
-| Nombre y apellidos | |
-| Edad | |
-| Distrito | |
-| Segmento objetivo | Propietarios de vehículos |
-| Fecha de entrevista | |
-| Inicio en el video | |
-| Duración | |
-| URL del video | |
 
-**Resumen de la entrevista:**
 
-En el escenario planteado, el participante destacó el diseño moderno y la organización de las secciones de Livva Care, considerando que la navegación resulta sencilla y permite identificar rápidamente las funcionalidades relacionadas con los seguros vehiculares.
 
-Respecto a la gestión de seguros, valoró positivamente la posibilidad de comparar diferentes productos sin necesidad de consultar individualmente las páginas de las aseguradoras. Asimismo, consideró comprensible el formulario de registro de vehículos y útil la centralización de las pólizas y el seguimiento de siniestros dentro de una misma plataforma.
 
-Como oportunidades de mejora, sugirió incorporar recordatorios sobre el vencimiento de las pólizas y complementar la información de las coberturas mediante ejemplos de situaciones concretas. En general, expresó interés en utilizar Livva Care para facilitar la gestión de sus seguros vehiculares.
 
 
 
-#### Segmento 2: Personas interesadas en seguros de vida
 
-Este segmento comprende personas interesadas en conocer, solicitar o gestionar seguros de vida, considerando aspectos relacionados con la protección financiera personal y familiar.
 
-Las entrevistas estarán enfocadas en evaluar la comprensión de los productos disponibles, la facilidad del proceso de solicitud, la gestión de beneficiarios y la claridad de la información presentada por Livva.
 
 
-##### Entrevista de Validación N.º 4
 
-| Campo | Información |
-|---|---|
-| Nombre y apellidos | Azul Delgado Sánchez |
-| Segmento objetivo | Personas interesadas en seguros de vida |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:00:02 |
-| Duración | 00:03:43 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
 
-**Resumen de la entrevista:**
-
-Durante la entrevista, el participante manifestó una impresión positiva de Livva Care, destacando su diseño agradable, la organización de las secciones y la facilidad para comprender las principales funcionalidades. Consideró que la plataforma permite consultar información y realizar gestiones relacionadas con seguros de manera práctica, aunque señaló que algunas opciones podrían ser más fáciles de localizar.
-
-Respecto a los seguros de vida, indicó que pudo identificar las alternativas disponibles y comprender el proceso de solicitud sin mayores dificultades. Asimismo, valoró positivamente la posibilidad de registrar y administrar beneficiarios, ya que facilita mantener organizada y actualizada su información.
-
-Como oportunidades de mejora, recomendó incorporar una funcionalidad para comparar seguros y ampliar la información presentada sobre los beneficios de cada alternativa. También señaló la importancia de mostrar claramente los precios, las coberturas y las condiciones antes de solicitar un seguro de vida. En general, expresó disposición a utilizar Livva Care por la facilidad de acceso a la información y el ahorro de tiempo que podría ofrecer.
-
-
-
-##### Entrevista de Validación N.º 5
-
-| Campo | Información |
-|---|---|
-| Nombre y apellidos | Fernando Sanchez |
-| Edad | 34 años |
-| Distrito | Lima Independencia |
-| Segmento objetivo | Personas interesadas en seguros de vida |
-| Fecha de entrevista | 25-11-2026 |
-| Inicio en el video | 00:15:42 |
-| Duración | 00:06:40 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
-
-**Resumen de la entrevista:**
-
-En el escenario de validación planteado, el participante presenta interés en adquirir un seguro de vida debido a su preocupación por la estabilidad económica y la protección de su familia. Su percepción de Livva Care es favorable, destacando la organización de las secciones, la claridad del diseño y la facilidad para encontrar los productos de seguros disponibles.
-
-Respecto a las funcionalidades, valora positivamente la posibilidad de comparar diferentes seguros de vida, realizar solicitudes y gestionar la información de los beneficiarios desde una misma plataforma. Asimismo, considera que los formularios presentan una estructura ordenada y que el proceso de solicitud resulta sencillo de comprender.
-
-Como oportunidades de mejora, sugiere incorporar explicaciones más sencillas sobre los términos de los seguros, ejemplos de situaciones cubiertas e información detallada sobre los costos mensuales, las restricciones y las condiciones de contratación. También recomienda proporcionar indicaciones sobre los pasos posteriores al registro de una solicitud.
-
-En general, el perfil planteado refleja interés en utilizar Livva Care debido al ahorro de tiempo, la centralización de información y la posibilidad de comparar diferentes alternativas antes de tomar una decisión. Además, resalta la importancia de mantener la información actualizada y transmitir confianza respecto al tratamiento de los datos personales.
-
-
-
-##### Entrevista de Validación N.º 6
-
-| Campo | Información |
-|---|---|
-| Nombre y apellidos | |
-| Edad | |
-| Distrito | |
-| Segmento objetivo | Personas interesadas en seguros de vida |
-| Fecha de entrevista | |
-| Inicio en el video | |
-| Duración | |
-| URL del video | |
-
-**Resumen de la entrevista:**
-
-En el escenario planteado, el participante consideró que Livva Care ofrece una experiencia práctica para consultar y gestionar seguros de vida. Destacó la organización de las funcionalidades y la claridad de la información presentada, aunque indicó que inicialmente necesitó explorar el menú para familiarizarse con las diferentes opciones.
-
-Respecto a las funcionalidades de la plataforma, valoró la posibilidad de administrar beneficiarios, consultar pólizas y realizar el seguimiento de las solicitudes de indemnización. Consideró que estas herramientas permiten mantener organizada la información y conocer el estado de los trámites realizados.
-
-Como oportunidades de mejora, señaló la necesidad de incorporar instrucciones adicionales en los formularios de indemnización y una sección de preguntas frecuentes que permita resolver dudas sobre coberturas, requisitos y documentación. En general, consideró que Livva Care podría facilitar la gestión de seguros de vida, especialmente para personas con poca experiencia en su contratación.
 
 
 
