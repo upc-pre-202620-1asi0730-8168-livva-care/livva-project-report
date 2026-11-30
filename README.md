@@ -4483,7 +4483,7 @@ Asimismo, conocer la facilidad de navegación, comprensión de la información y
 - **Segmento 1 – Propietarios de vehículos:** personas que cuentan con un vehículo y tienen interés en consultar o gestionar seguros vehiculares.
 - **Segmento 2 – Personas interesadas en seguros de vida:** personas que cuentan con un seguro de vida o que han considerado adquirir uno.
 
-
+**Modalidad.** Se realizaron entrevistas individuales en las que los participantes interactuaron con la plataforma Livva Care, mientras un integrante del equipo formuló las preguntas y registró sus respuestas. Las sesiones fueron grabadas para documentar sus experiencias y comentarios.
 
 
 
