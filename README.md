@@ -4543,8 +4543,9 @@ Se consideran las siguientes diez preguntas para conocer la experiencia general 
 
 Al finalizar cada entrevista, se agradeció la participación del entrevistado y se recogieron sus comentarios finales sobre la experiencia de uso de Livva Care. La información obtenida permitió identificar aspectos positivos, dificultades y oportunidades de mejora para la plataforma.
 
+## 5.3.2. Registro de Entrevistas
 
-
+Se realizaron seis entrevistas individuales para conocer las opiniones y experiencias de los participantes durante la interacción con Livva Care. A continuación, se presentan los datos de cada participante y la evidencia correspondiente.
 
 
 
