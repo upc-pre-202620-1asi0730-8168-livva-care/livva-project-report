@@ -4547,8 +4547,21 @@ Al finalizar cada entrevista, se agradeció la participación del entrevistado y
 
 Se realizaron seis entrevistas individuales para conocer las opiniones y experiencias de los participantes durante la interacción con Livva Care. A continuación, se presentan los datos de cada participante y la evidencia correspondiente.
 
+### Segmento 1: Propietarios de vehículos
 
+#### Entrevista 1: Rivaldo Muñoz
 
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Rivaldo Muñoz |
+| Edad | 25 años |
+| Distrito | Ate |
+| Ocupación | Practicante de redes |
+| Timing de inicio | 00:00 |
+| Duración | 06:04 |
+| URL | |
+| Screenshot | ![Entrevista Rivaldo](assets/md-images-interviews/Rivaldo.PNG) |
+| **Resumen** | **Lo más valorado:** La organización de la plataforma, la facilidad de navegación y la posibilidad de consultar información de seguros desde un mismo lugar. **Lo menos valorado:** Algunos términos sobre coberturas y condiciones necesitan explicaciones adicionales. **Comentarios sobre la experiencia:** Sugirió incorporar notificaciones sobre vencimientos y renovaciones de pólizas, así como una comparación más detallada de las coberturas. |
 
 
 
