@@ -4670,7 +4670,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Centralización de información | Se reconoció la utilidad de reunir información relacionada con seguros, pólizas y gestiones en un solo lugar. |
 | Orientación al usuario | Se identificó la oportunidad de incorporar instrucciones, explicaciones adicionales y una sección de ayuda para facilitar el uso de determinadas funcionalidades. |
 
-
+**Conclusiones**
 
 
 
