@@ -4648,7 +4648,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Consulta y comparación de seguros | Se valoró la posibilidad de consultar alternativas desde una misma plataforma. También se señaló la importancia de mostrar información más detallada sobre precios, coberturas y condiciones. | Rivaldo, Marco y Carlos |
 | Registro y gestión de vehículos | Se identificó una experiencia sencilla al revisar o registrar información relacionada con el vehículo. | Carlos |
 | Pólizas y siniestros | Se consideró útil mantener las pólizas centralizadas y poder consultar el estado de los siniestros. | Rivaldo y Carlos |
-
+| Oportunidades de mejora | Se sugirió incorporar explicaciones adicionales, notificaciones de vencimiento y mayor detalle sobre las coberturas y precios. | Rivaldo, Marco y Carlos |
 
 
 
