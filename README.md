@@ -4495,7 +4495,13 @@ Asimismo, conocer la facilidad de navegación, comprensión de la información y
 | Preguntas | Preguntas generales y específicas sobre la experiencia de uso. |
 | Cierre | Agradecimiento y recopilación de comentarios finales. |
 
+**Escenarios por segmento.**
 
+| Segmento | Escenario | Funcionalidades evaluadas |
+|---|---|---|
+| Propietarios de vehículos | Explorar la plataforma y consultar alternativas de seguros. | Landing Page, catálogo y comparador de seguros vehiculares. |
+| Propietarios de vehículos | Registrar un vehículo y consultar su información. | Registro y gestión de vehículos. |
+| Propietarios de vehículos | Revisar pólizas y opciones relacionadas con siniestros. | Gestión de pólizas y siniestros. |
 
 
 
