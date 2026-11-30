@@ -4563,7 +4563,19 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Screenshot | ![Entrevista Rivaldo](assets/md-images-interviews/Rivaldo.PNG) |
 | **Resumen** | **Lo más valorado:** La organización de la plataforma, la facilidad de navegación y la posibilidad de consultar información de seguros desde un mismo lugar. **Lo menos valorado:** Algunos términos sobre coberturas y condiciones necesitan explicaciones adicionales. **Comentarios sobre la experiencia:** Sugirió incorporar notificaciones sobre vencimientos y renovaciones de pólizas, así como una comparación más detallada de las coberturas. |
 
+#### Entrevista 2: Marco Lazo
 
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Marco Lazo |
+| Edad | 23 años |
+| Distrito | Surquillo |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 06:04 |
+| Duración | 06:25 |
+| URL | |
+| Screenshot | ![Entrevista Marco](assets/md-images-interviews/Marco.PNG) |
+| **Resumen** | **Lo más valorado:** La facilidad para encontrar las opciones disponibles y consultar información desde una misma plataforma. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse con palabras más sencillas. **Comentarios sobre la experiencia:** Consideró que el proceso de consulta y solicitud es directo y que sería útil visualizar los precios, coberturas y restricciones de cada alternativa. |
 
 
 
