@@ -4744,11 +4744,11 @@ Asimismo, cada integrante comparte su testimonio ante cámara, explicando las ac
 
 | Sección | Contenido | Timing de inicio |
 |---|---|---|
-| Presentación del equipo | Presentación de los integrantes de la startup. | [hh:mm:ss] |
-| Proceso de trabajo | Evidencias de las sesiones de trabajo y colaboración del equipo. | [hh:mm:ss] |
-| Testimonios de los integrantes | Testimonios individuales sobre las actividades realizadas durante el proyecto. | [hh:mm:ss] |
-| Student Outcome | Explicación de los logros y competencias desarrolladas por los integrantes. | [hh:mm:ss] |
-| Cierre | Reflexión final del equipo sobre el trabajo realizado. | [hh:mm:ss] |
+| Presentación del equipo | Presentación de los integrantes de la startup. | 00:00:00 |
+| Proceso de trabajo | Evidencias de las sesiones de trabajo y colaboración del equipo. | 00:00:35 |
+| Testimonios de los integrantes | Testimonios individuales sobre las actividades realizadas durante el proyecto. | 00:01:20 |
+| Student Outcome | Explicación de los logros y competencias desarrolladas por los integrantes. | 00:04:45 |
+| Cierre | Reflexión final del equipo sobre el trabajo realizado. | 00:05:15 |
 
 **Cuadro representativo del video:**
 
@@ -4760,8 +4760,6 @@ Asimismo, cada integrante comparte su testimonio ante cámara, explicando las ac
 - **YouTube:** [Ver video About-the-Team](https://youtu.be/sYFy6cERWR8)
 
 **Duración:** 00:05:39 (5 minutos y 39 segundos).
-
-
 
 
 ## Conclusiones
