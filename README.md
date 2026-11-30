@@ -4539,8 +4539,9 @@ Se consideran las siguientes diez preguntas para conocer la experiencia general 
 4. ¿Qué tan fácil te resulta comprender las condiciones de una póliza de seguro de vida?
 5. ¿Cómo te gustaría consultar el estado de una solicitud o gestionar a tus beneficiarios?
 
+**Cierre de las entrevistas**
 
-
+Al finalizar cada entrevista, se agradeció la participación del entrevistado y se recogieron sus comentarios finales sobre la experiencia de uso de Livva Care. La información obtenida permitió identificar aspectos positivos, dificultades y oportunidades de mejora para la plataforma.
 
 
 
