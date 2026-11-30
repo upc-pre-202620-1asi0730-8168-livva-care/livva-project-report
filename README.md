@@ -4521,6 +4521,15 @@ Se consideran las siguientes diez preguntas para conocer la experiencia general 
 9. ¿Utilizarías una plataforma como Livva para realizar consultas o gestionar tus seguros? ¿Por qué?
 10. ¿Qué cambio o mejora realizarías para que la experiencia con Livva sea mejor?
 
+**Preguntas específicas por segmento**
+
+**Segmento 1 – Propietarios de vehículos**
+
+1. ¿Te resultó sencillo encontrar las opciones relacionadas con seguros vehiculares?
+2. ¿La información presentada te ayudaría a tomar una decisión al momento de solicitar un seguro para tu vehículo?
+3. ¿Te resultó comprensible el proceso para registrar o consultar información relacionada con tu vehículo?
+4. ¿Consideras útil poder visualizar y gestionar tus pólizas desde una misma plataforma?
+5. ¿Te resultaría útil poder registrar y consultar el estado de un siniestro vehicular desde Livva?
 
 
 
