@@ -4515,8 +4515,11 @@ Se consideran las siguientes diez preguntas para conocer la experiencia general 
 3. ¿La navegación entre las diferentes secciones te pareció clara y sencilla? ¿Por qué?
 4. ¿La información mostrada sobre seguros te pareció comprensible y suficientemente clara?
 5. ¿Tuviste alguna dificultad al utilizar alguna funcionalidad de la plataforma? ¿Cuál?
-
-
+6. ¿Qué funcionalidad de Livva te pareció más útil?
+7. ¿Hubo alguna función que esperabas encontrar y que actualmente no está disponible?
+8. ¿Consideras que el diseño de la plataforma permite identificar fácilmente botones, formularios y opciones de navegación?
+9. ¿Utilizarías una plataforma como Livva para realizar consultas o gestionar tus seguros? ¿Por qué?
+10. ¿Qué cambio o mejora realizarías para que la experiencia con Livva sea mejor?
 
 
 
