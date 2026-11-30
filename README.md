@@ -4672,7 +4672,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 
 **Conclusiones**
 
-
+1. Las entrevistas permitieron identificar una percepción favorable sobre la organización y navegación de Livva Care, especialmente por la posibilidad de consultar información de seguros desde una misma plataforma.
 
 
 
