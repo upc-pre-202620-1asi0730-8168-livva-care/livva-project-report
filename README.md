@@ -4660,7 +4660,10 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Pólizas e indemnizaciones | Se destacó la utilidad de consultar pólizas y revisar el estado de las indemnizaciones. | Ricardo |
 | Oportunidades de mejora | Se propuso agregar explicaciones en las secciones más complejas, instrucciones en los formularios y una sección de ayuda con preguntas frecuentes. | Fernando y Ricardo |
 
+**Características comunes identificadas en las entrevistas**
 
+| Característica identificada | Hallazgo |
+|---|---|
 
 
 
