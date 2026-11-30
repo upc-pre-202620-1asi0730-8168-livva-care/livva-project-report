@@ -4485,6 +4485,15 @@ Asimismo, conocer la facilidad de navegación, comprensión de la información y
 
 **Modalidad.** Se realizaron entrevistas individuales en las que los participantes interactuaron con la plataforma Livva Care, mientras un integrante del equipo formuló las preguntas y registró sus respuestas. Las sesiones fueron grabadas para documentar sus experiencias y comentarios.
 
+**Estructura de las entrevistas.**
+
+| Bloque | Contenido |
+|---|---|
+| Presentación | Presentación del equipo, explicación del propósito de la entrevista y solicitud de autorización para grabar. |
+| Perfil | Registro de nombres, edad, distrito, ocupación y relación del participante con el segmento objetivo. |
+| Interacción | Exploración de las funcionalidades de Livva correspondientes al segmento. |
+| Preguntas | Preguntas generales y específicas sobre la experiencia de uso. |
+| Cierre | Agradecimiento y recopilación de comentarios finales. |
 
 
 
