@@ -4531,6 +4531,13 @@ Se consideran las siguientes diez preguntas para conocer la experiencia general 
 4. ¿Consideras útil poder visualizar y gestionar tus pólizas desde una misma plataforma?
 5. ¿Te resultaría útil poder registrar y consultar el estado de un siniestro vehicular desde Livva?
 
+**Segmento 2 – Personas interesadas en seguros de vida**
+
+1. ¿Cómo buscarías un seguro de vida que se adapte a tus necesidades?
+2. ¿Qué información considerarías más importante al momento de elegir un seguro de vida?
+3. ¿Qué tan útil te resulta conocer las coberturas y beneficios antes de contratarlo?
+4. ¿Qué tan fácil te resulta comprender las condiciones de una póliza de seguro de vida?
+5. ¿Cómo te gustaría consultar el estado de una solicitud o gestionar a tus beneficiarios?
 
 
 
