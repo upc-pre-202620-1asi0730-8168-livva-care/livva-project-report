@@ -4506,8 +4506,15 @@ Asimismo, conocer la facilidad de navegación, comprensión de la información y
 | Personas interesadas en seguros de vida | Revisar el proceso de solicitud y la información de beneficiarios. | Solicitudes y gestión de beneficiarios. |
 | Personas interesadas en seguros de vida | Consultar pólizas y opciones de indemnizaciones. | Gestión de pólizas e indemnizaciones. |
 
+**Preguntas generales sobre el producto**
 
+Se consideran las siguientes diez preguntas para conocer la experiencia general de los participantes:
 
+1. Luego de utilizar Livva, ¿cuál fue tu primera impresión de la plataforma?
+2. ¿Te resultó fácil entender para qué sirve Livva y qué acciones puedes realizar dentro de ella?
+3. ¿La navegación entre las diferentes secciones te pareció clara y sencilla? ¿Por qué?
+4. ¿La información mostrada sobre seguros te pareció comprensible y suficientemente clara?
+5. ¿Tuviste alguna dificultad al utilizar alguna funcionalidad de la plataforma? ¿Cuál?
 
 
 
