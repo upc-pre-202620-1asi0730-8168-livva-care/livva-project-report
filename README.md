@@ -4666,6 +4666,20 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 |---|---|
 | Facilidad de navegación | Se destacó la organización de las opciones y la posibilidad de encontrar las principales secciones de la plataforma. |
 | Información de seguros | Se identificó la necesidad de explicar con mayor detalle los precios, las coberturas, las condiciones y las restricciones. |
+| Comparación de alternativas | Se valoró poder consultar diferentes opciones de seguros desde una misma plataforma. |
+| Centralización de información | Se reconoció la utilidad de reunir información relacionada con seguros, pólizas y gestiones en un solo lugar. |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
