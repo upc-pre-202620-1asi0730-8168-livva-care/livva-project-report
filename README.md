@@ -4577,7 +4577,19 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Screenshot | ![Entrevista Marco](assets/md-images-interviews/Marco.PNG) |
 | **Resumen** | **Lo más valorado:** La facilidad para encontrar las opciones disponibles y consultar información desde una misma plataforma. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse con palabras más sencillas. **Comentarios sobre la experiencia:** Consideró que el proceso de consulta y solicitud es directo y que sería útil visualizar los precios, coberturas y restricciones de cada alternativa. |
 
+#### Entrevista 3: Carlos Mendoza
 
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Carlos Mendoza |
+| Edad | 52 años |
+| Distrito | San Juan de Lurigancho |
+| Ocupación | Taxista |
+| Timing de inicio | 12:29 |
+| Duración | 05:49 |
+| URL | |
+| Screenshot | ![Entrevista Carlos](assets/md-images-interviews/Carlos.PNG) |
+| **Resumen** | **Lo más valorado:** La posibilidad de comparar seguros, consultar información del vehículo y mantener las pólizas centralizadas. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre precios y coberturas. **Comentarios sobre la experiencia:** Indicó que el registro del vehículo le pareció sencillo y que sería útil realizar el seguimiento de los siniestros desde la plataforma. |
 
 
 
