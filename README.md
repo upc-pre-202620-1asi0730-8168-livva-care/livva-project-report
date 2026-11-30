@@ -4656,7 +4656,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 |---|---|---|
 | Navegación y diseño | Los participantes encontraron las opciones principales y destacaron la organización de la plataforma. Sin embargo, se mencionó la necesidad de familiarizarse con algunas secciones. | Fernando, Ricardo y Azul |
 | Consulta de seguros de vida | Se valoró la posibilidad de revisar distintas alternativas. También se señaló la importancia de contar con información más detallada sobre precios, coberturas y restricciones. | Fernando y Azul |
-
+| Solicitudes y beneficiarios | Se consideró útil gestionar la información de beneficiarios y se describió el proceso de solicitud como sencillo de comprender. | Fernando y Azul |
 
 
 
