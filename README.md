@@ -102,7 +102,6 @@ Las contribuciones al informe se registran mediante commits en el repositorio `l
 |---|---|---:|---:|---:|---:|
 | Paredes Chavez, Carlos Augusto | CarlossUPC | 61 | 10 | 6 | 10 |
 | Torres Diaz, Rolando Andre | ROLO194 | 8 | 0 | 2 | 0 |
-| Contreras Panuera, Fernando Fabrizio | FernSkibidi69 | 5 | 5 | 12 | 0 |
 | Cespedes Lezcano, Carlos Gabriel | Leikop | 9 | 0 | 8 | 3 |
 | Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | 0 | 0 | 0 | 0 |
 
@@ -291,7 +290,6 @@ Convertir a Livva Care en una plataforma digital referente en el Perú para la i
 | :--------: |:--------------------------------| :----------------------------------------------------------------- |:-----------------------------------------------------------------------:| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | U202321613 | Paredes Chavez, Carlos Augusto | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/carlos-paredes.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software y tengo experiencia en el desarrollo de aplicaciones web, principalmente utilizando HTML, CSS, JavaScript, TypeScript y frameworks modernos. También cuento con conocimientos en bases de datos, control de versiones con Git y GitHub, y desarrollo tanto frontend como backend. Me interesa especialmente crear soluciones digitales funcionales, bien estructuradas y con una buena experiencia de usuario. Me considero una persona constante, responsable y con facilidad para aprender nuevas tecnologías. Busco seguir fortaleciendo mis conocimientos mediante proyectos prácticos que me permitan mejorar mis habilidades técnicas y prepararme para desenvolverme profesionalmente en el área de desarrollo de software. |
 | U202323369 | Torres Diaz, Rolando Andre | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/rolando-torres.PNG" width="150px" /> | Soy Rolando Andre Torres Diaz, estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). A lo largo de la carrera he ido adquiriendo conocimientos en programación, desarrollo de software, bases de datos, diseño de aplicaciones y tecnologías web. Dentro del desarrollo de Livva participaré en distintas etapas del proyecto, como el análisis de requerimientos, el diseño de la solución, el desarrollo de funcionalidades, la gestión de la base de datos y la elaboración de la documentación. |           
-| U202418623 | Contreras Panuera, Fernando Fabrizio | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/fernando-contreras.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software y tengo conocimientos en el desarrollo de aplicaciones web, principalmente utilizando HTML, CSS, JavaScript y C++. También cuento con conocimientos en bases de datos, control de versiones con Git y GitHub, y desarrollo tanto frontend como backend. Me interesa especialmente crear soluciones digitales funcionales, bien estructuradas y que puedan brindar una buena experiencia de usuario. Me considero una persona constante, responsable y con facilidad para aprender nuevas tecnologías. Me gusta desarrollar proyectos prácticos que me permitan poner en práctica lo aprendido y mejorar progresivamente mis habilidades. Busco seguir fortaleciendo mis conocimientos durante mi formación universitaria y adquirir nuevas experiencias que me ayuden a crecer en el área del desarrollo de software. |
 | U202416147 | Céspedes Lezcano, Carlos Gabriel | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/carlos-cespedes.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software con experiencia en el desarrollo de aplicaciones web mediante HTML, CSS y JavaScript, además del manejo de bases de datos y control de versiones con Git. Me enfoco en construir soluciones digitales funcionales, bien estructuradas y orientadas a ofrecer una gran experiencia de usuario. Destaco por mi constancia, responsabilidad y capacidad para adaptarme rápidamente a nuevas tecnologías. Busco seguir consolidando mis competencias mediante el desarrollo de proyectos prácticos que me impulsen a crecer técnicamente y prepararme para el entorno profesional del software. |
 | U20241f577 | Rivera Aguilar, Scarlet Josefina | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/scarlet-rivera.PNG" width="150px" /> | Actualmente me encuentro en el quinto ciclo de mi carrera y tengo un gran interés por el análisis de datos. Me considero una persona organizada, constante y con una fuerte motivación por aprender. Disfruto comprender el funcionamiento de las cosas, identificar fallas y plantear soluciones de mejora. Me desempeño adecuadamente en trabajo en equipo, incluso bajo presión, y valoro compartir mis conocimientos con los demás. |
 
@@ -4679,11 +4677,6 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 
 
 
-
-
-
-
-
 ### 5.3.3. Evaluaciones según heurísticas
 
 Para complementar las entrevistas de validación, se realizó una evaluación de la experiencia de usuario de Livva utilizando heurísticas de usabilidad basadas en los principios de Nielsen. Esta evaluación permite identificar posibles problemas relacionados con la interfaz, navegación, claridad de la información, prevención de errores y facilidad de interacción dentro de los principales flujos de la plataforma.
@@ -4725,14 +4718,51 @@ En general, los hallazgos identificados presentan niveles de severidad bajos y m
 
 ## 5.4. Video About-the-Product
 
-[About The Product](https://www.youtube.com/watch?v=L4VcMQOwVsE)
+El video About-the-Product presenta la propuesta de valor de Livva Care, explicando el modelo de negocio, las principales características y los beneficios que ofrece la plataforma. Está dirigido a los visitantes del Landing Page y a los usuarios de las aplicaciones, permitiéndoles conocer las funcionalidades disponibles y cómo estas facilitan la consulta, comparación y gestión de seguros vehiculares y de vida.
 
-> **Pendiente para el equipo:** reemplazar el enlace por la versión final del video About-the-Product del TB2 (con testimonio de usuario), agregar un screenshot del video y su URL de Microsoft Stream.
+El contenido tiene una orientación promocional y muestra algunas interacciones con los productos digitales, destacando su utilidad para los dos segmentos objetivo. Asimismo, incorpora opiniones de usuarios pertenecientes a ambos segmentos, quienes comparten sus impresiones sobre la experiencia con Livva Care.
+
+**Evidencia del video**
+
+![About the Product](assets/md-images-product-design/product.png).
+
+**Enlaces del video:**
+
+- **Microsoft Stream:** https://acortar.link/i9W57N
+- **YouTube:** https://youtu.be/OZzq8wRVZSo
+
+**Duración:** 00:02:36 (2 minutos y 36 segundos).
+
+
 ## Video About-the-Team
 
-[About The Team](https://youtu.be/JtCnvOS_e-k)
+El video About-the-Team presenta el proceso de trabajo realizado por el equipo durante el desarrollo de Livva Care. Se muestran escenas e imágenes de las sesiones de trabajo, evidenciando la colaboración, organización y participación de los integrantes en las diferentes actividades del proyecto.
 
-> **Pendiente para el equipo:** reemplazar el enlace por la versión final del video About-the-Team del TB2, agregar un screenshot del video y su URL de Microsoft Stream.
+Asimismo, cada integrante comparte su testimonio ante cámara, explicando las actividades que realizó, los logros relacionados con el Student Outcome y las competencias desarrolladas durante el proyecto.
+
+**Pauta de secuencias del video:**
+
+| Sección | Contenido | Timing de inicio |
+|---|---|---|
+| Presentación del equipo | Presentación de los integrantes de la startup. | [hh:mm:ss] |
+| Proceso de trabajo | Evidencias de las sesiones de trabajo y colaboración del equipo. | [hh:mm:ss] |
+| Testimonios de los integrantes | Testimonios individuales sobre las actividades realizadas durante el proyecto. | [hh:mm:ss] |
+| Student Outcome | Explicación de los logros y competencias desarrolladas por los integrantes. | [hh:mm:ss] |
+| Cierre | Reflexión final del equipo sobre el trabajo realizado. | [hh:mm:ss] |
+
+**Cuadro representativo del video:**
+
+![Video About the Team](assets/md-images-product-design/team.png)
+
+**Enlaces del video:**
+
+- **Microsoft Stream:** [Ver video About-the-Team](https://acortar.link/fctn4R)
+- **YouTube:** [Ver video About-the-Team](https://youtu.be/sYFy6cERWR8)
+
+**Duración:** 00:05:39 (5 minutos y 39 segundos).
+
+
+
 
 ## Conclusiones
 
