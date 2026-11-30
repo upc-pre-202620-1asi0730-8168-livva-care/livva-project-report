@@ -4668,7 +4668,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Información de seguros | Se identificó la necesidad de explicar con mayor detalle los precios, las coberturas, las condiciones y las restricciones. |
 | Comparación de alternativas | Se valoró poder consultar diferentes opciones de seguros desde una misma plataforma. |
 | Centralización de información | Se reconoció la utilidad de reunir información relacionada con seguros, pólizas y gestiones en un solo lugar. |
-
+| Orientación al usuario | Se identificó la oportunidad de incorporar instrucciones, explicaciones adicionales y una sección de ayuda para facilitar el uso de determinadas funcionalidades. |
 
 
 
