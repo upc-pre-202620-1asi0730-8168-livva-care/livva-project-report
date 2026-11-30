@@ -4658,7 +4658,7 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Consulta de seguros de vida | Se valoró la posibilidad de revisar distintas alternativas. También se señaló la importancia de contar con información más detallada sobre precios, coberturas y restricciones. | Fernando y Azul |
 | Solicitudes y beneficiarios | Se consideró útil gestionar la información de beneficiarios y se describió el proceso de solicitud como sencillo de comprender. | Fernando y Azul |
 | Pólizas e indemnizaciones | Se destacó la utilidad de consultar pólizas y revisar el estado de las indemnizaciones. | Ricardo |
-
+| Oportunidades de mejora | Se propuso agregar explicaciones en las secciones más complejas, instrucciones en los formularios y una sección de ayuda con preguntas frecuentes. | Fernando y Ricardo |
 
 
 
