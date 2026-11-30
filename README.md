@@ -4640,6 +4640,11 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 
 El análisis se realizó agrupando las respuestas de los participantes de los dos segmentos objetivo de Livva Care. Se identificaron aspectos relacionados con la navegación, la comprensión de la información, la utilidad de las funcionalidades y las oportunidades de mejora señaladas durante las entrevistas.
 
+**Segmento 1: Propietarios de vehículos**
+
+| Aspecto evaluado | Hallazgos | Entrevistas que lo mencionan |
+|---|---|---|
+| Navegación y diseño | Los participantes destacaron la organización de las secciones y la facilidad para identificar las opciones principales. | Rivaldo, Marco y Carlos |
 
 
 
