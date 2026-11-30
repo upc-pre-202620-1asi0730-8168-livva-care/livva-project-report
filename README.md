@@ -4650,8 +4650,11 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 | Pólizas y siniestros | Se consideró útil mantener las pólizas centralizadas y poder consultar el estado de los siniestros. | Rivaldo y Carlos |
 | Oportunidades de mejora | Se sugirió incorporar explicaciones adicionales, notificaciones de vencimiento y mayor detalle sobre las coberturas y precios. | Rivaldo, Marco y Carlos |
 
+**Segmento 2: Personas interesadas en seguros de vida**
 
-
+| Aspecto evaluado | Hallazgos | Entrevistas que lo mencionan |
+|---|---|---|
+| Navegación y diseño | Los participantes encontraron las opciones principales y destacaron la organización de la plataforma. Sin embargo, se mencionó la necesidad de familiarizarse con algunas secciones. | Fernando, Ricardo y Azul |
 
 
 
