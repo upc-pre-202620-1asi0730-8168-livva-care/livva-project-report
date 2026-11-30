@@ -4636,8 +4636,9 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Screenshot | ![Entrevista Azul](assets/md-images-interviews/Azul.PNG) |
 | **Resumen** | **Lo más valorado:** El diseño ordenado, la facilidad de navegación y la posibilidad de comparar diferentes seguros de vida. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre las alternativas disponibles. **Comentarios sobre la experiencia:** Indicó que el proceso de solicitud le pareció sencillo y que sería útil conocer los precios, las coberturas y los beneficios de cada seguro antes de tomar una decisión. |
 
+## 5.3.3. Análisis de entrevistas
 
-
+El análisis se realizó agrupando las respuestas de los participantes de los dos segmentos objetivo de Livva Care. Se identificaron aspectos relacionados con la navegación, la comprensión de la información, la utilidad de las funcionalidades y las oportunidades de mejora señaladas durante las entrevistas.
 
 
 
