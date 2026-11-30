@@ -4664,7 +4664,8 @@ El análisis se realizó agrupando las respuestas de los participantes de los do
 
 | Característica identificada | Hallazgo |
 |---|---|
-
+| Facilidad de navegación | Se destacó la organización de las opciones y la posibilidad de encontrar las principales secciones de la plataforma. |
+| Información de seguros | Se identificó la necesidad de explicar con mayor detalle los precios, las coberturas, las condiciones y las restricciones. |
 
 
 
