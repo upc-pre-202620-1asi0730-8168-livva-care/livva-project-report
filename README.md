@@ -3962,9 +3962,6 @@ Los tokens se obtienen mediante el endpoint de inicio de sesión y permiten aute
 
 #### Evidencias de documentación de servicios
 
-Se incorporarán capturas de Scalar que permitan demostrar la disponibilidad de la documentación y los contratos de los endpoints desarrollados.
-
-
 **Figura 1. Documentación OpenAPI de Livva mediante Scalar.**
 
 <img src="assets/Sprint3-Services-Documentation/Sprint3-Scalar-API-Documentation.png" width="900px" />
@@ -3991,16 +3988,12 @@ Se incorporarán capturas de Scalar que permitan demostrar la disponibilidad de 
 | Elemento | Información |
 |---|---|
 | Repositorio | https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services |
-| Documento OpenAPI local | http://localhost:5033/openapi/v1.json |
-| Documentación Scalar local | http://localhost:5033/scalar |
 | Documentación pública | https://livva-web-services-production.up.railway.app/scalar/#description/introduction |
 | Commits relacionados | `46d37fe` (configuración de OpenAPI, Scalar), `b389cfe` (esquema de seguridad JWT en OpenAPI) |
 
 La documentación de los Web Services facilita la comprensión de los contratos de comunicación y constituye una referencia técnica para el desarrollo, mantenimiento e integración de la API con la Web Application de Livva.
 
 Las capturas de solicitudes ejecutadas y sus resultados se presentarán en la sección de Execution Evidence, mientras que las evidencias de la publicación cloud se incorporarán en Software Deployment Evidence.
-
-
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -4384,7 +4377,45 @@ Además, todas las respuestas de error de la API usan el formato ProblemDetails 
 
 La documentación interactiva está disponible en Scalar: https://livva-web-services-production.up.railway.app/scalar
 
-> **Pendiente para el equipo:** agregar capturas de Scalar en producción de los endpoints `/api/v1/indemnity-requests` y `/api/v1/insurance-applications/{applicationId}`.
+
+##### Indemnity Requests
+
+Se documentaron mediante OpenAPI y Scalar los servicios RESTful correspondientes a la gestión de solicitudes de indemnización de seguros de vida. Estos servicios permiten consultar las solicitudes registradas, crear nuevas solicitudes, acceder a su información detallada y actualizar sus estados, incluyendo el historial de cambios.
+
+**GET /api/v1/indemnity-requests**
+
+Permite consultar las solicitudes de indemnización mediante los parámetros de filtrado correspondientes a la póliza o al beneficiario.
+
+![Get Indemnity Requests](assets/Sprint4-Services-Evidence/Sprint4-Scalar-GetIndemnityRequests.png)
+
+**POST /api/v1/indemnity-requests**
+
+Permite registrar una nueva solicitud de indemnización asociada a una póliza de seguro de vida y a un beneficiario.
+
+![Create Indemnity Request](assets/Sprint4-Services-Evidence/Sprint4-Scalar-CreateIndemnityRequest.png)
+
+**GET /api/v1/indemnity-requests/{requestId}**
+
+Permite consultar la información detallada de una solicitud de indemnización, incluyendo su estado actual y el historial de cambios.
+
+![Get Indemnity Request](assets/Sprint4-Services-Evidence/Sprint4-Scalar-GetIndemnityRequest.png)
+
+**PATCH /api/v1/indemnity-requests/{requestId}**
+
+Permite actualizar el estado de una solicitud de indemnización e incorporar un comentario asociado al cambio realizado.
+
+![Change Indemnity Request Status](assets/Sprint4-Services-Evidence/Sprint4-Scalar-ChangeIndemnityStatus.png)
+
+##### Insurance Application Status Management
+
+Se documentó el servicio RESTful encargado de actualizar el estado de las solicitudes de seguros, especificando los parámetros requeridos, la estructura del cuerpo de la solicitud y los códigos de respuesta asociados a las reglas de negocio.
+
+**PATCH /api/v1/insurance-applications/{applicationId}**
+
+Permite actualizar el estado de una solicitud de seguro mediante su identificador, considerando las validaciones y transiciones de estado establecidas por el dominio de negocio.
+
+![Change Insurance Application Status](assets/Sprint4-Services-Evidence/Sprint4-Scalar-ChangeInsuranceApplicationStatus.png)
+
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
@@ -4395,28 +4426,6 @@ La solución de Livva Care se mantiene desplegada en tres entornos:
 | Landing Page | GitHub Pages | https://upc-pre-202620-1asi0730-8168-livva-care.github.io/livva-landing-page/ | 3.0.1 |
 | Web Application | Firebase Hosting | https://livva-web-application.web.app | 2.0.1 (pendiente la publicación de 2.1.0) |
 | Web Services | Railway | https://livva-web-services-production.up.railway.app | 1.0.4 |
-
-##### Web Services
-
-Railway despliega automáticamente cada push a la rama `main` del repositorio `livva-web-services`. Al integrar la rama `hotfix/1.0.4` en `main`, Railway construyó la imagen a partir del `Dockerfile` y publicó la versión 1.0.4 en producción. El despliegue se verifica en el check de GitHub del commit `f5cda1d`.
-
-##### Web Application
-
-Las funcionalidades del Sprint 4 se encuentran integradas en la rama `develop`. Su publicación consiste en crear la rama `release/2.1.0`, integrarla en `main` con el tag `v2.1.0` y desplegar el build de producción en Firebase Hosting:
-
-```bash
-npm install
-npm run build
-firebase deploy --only hosting
-```
-
-> **Pendiente para el equipo:** agregar la captura del tag `v2.1.0` en GitHub y del despliegue en la consola de Firebase Hosting.
-
-##### Landing Page
-
-GitHub Pages publica automáticamente la rama `main` del repositorio `livva-landing-page`. La versión final incorporará los videos About-the-Product y About-the-Team del TB2.
-
-> **Pendiente para el equipo:** agregar la captura de la Landing Page publicada con los videos finales y su tag de versión.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
