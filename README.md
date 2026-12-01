@@ -4422,18 +4422,12 @@ GitHub Pages publica automáticamente la rama `main` del repositorio `livva-land
 
 Durante el Sprint 4, el equipo trabajó sobre los repositorios de la organización en GitHub siguiendo GitFlow y Conventional Commits. Las responsabilidades se distribuyeron según la matriz Leadership-and-Collaboration presentada en la sección 5.2.4.2.
 
-| Repository | Team Member | GitHub Username | Commits en el Sprint 4 | Principales aportes |
-|---|---|---|---:|---|
-| livva-web-application | Cespedes Lezcano, Carlos Gabriel | Leikop | 17 | Catálogo y comparador, indemnizaciones, modo demostración, sesión expirada, manejo de errores, accesibilidad, internacionalización, enlaces legales y corrección de beneficiarios. |
-| livva-web-services | Cespedes Lezcano, Carlos Gabriel | Leikop | 3 | Hotfix 1.0.4 de validación de decimales, prueba de regresión y CHANGELOG. |
-| livva-project-report | Paredes Chavez, Carlos Augusto | CarlossUPC | 10 | Sprint Planning 4, matriz LACX, Sprint Backlog 4 y entrevistas de validación. |
-| livva-project-report | Cespedes Lezcano, Carlos Gabriel | Leikop | 3 | Evidencias del Sprint 4, Student Outcome TB2, conclusiones, recomendaciones y anexo de videos. |
-
-> **Pendiente para el equipo:** agregar a la tabla los aportes de Torres Diaz, Rolando Andre y Rivera Aguilar, Scarlet Josefina, y las capturas de GitHub Insights (Contributors y Network) de cada repositorio.
-
-El uso de ramas por funcionalidad permitió desarrollar los cambios de forma aislada y revisarlos antes de integrarlos en `develop`. El hotfix de los Web Services se publicó directamente desde `main` sin afectar el trabajo en curso, y luego se integró en `develop` para mantener ambas ramas sincronizadas.
-
-
+| Team Member | GitHub Username | Actividades y responsabilidades |
+|---|---|---|
+| Paredes Chavez, Carlos Augusto | CarlossUPC | Planificación y organización de las actividades del Sprint 4. Elaboración y consolidación de las evidencias del Project Report. Organización y registro de las entrevistas de validación. Revisión final del informe. Preparación de la presentación final del proyecto. Despliegue de los componentes. |
+| Torres Diaz, Rolando Andre | ROLO194 | Corrección de errores de validación decimal según la configuración regional. Revisión de los mecanismos de autenticación y autorización. Verificación de la integración entre Web Services, Web Application y MySQL. Actualización de la documentación de servicios mediante OpenAPI y Scalar. Gestión de versiones, CHANGELOG y despliegue en Railway. |
+| Cespedes Lezcano, Carlos Gabriel | Leikop | Implementación del catálogo y comparador de productos de seguros. Implementación del módulo de indemnizaciones de seguros de vida. Implementación del flujo de aprobación de solicitudes en modo demostración. Integración de solicitudes, pólizas y notificaciones. Corrección de errores en el módulo de beneficiarios. Mejoras de internacionalización, accesibilidad y gestión de sesiones. Integración y despliegue de la versión final de la Web Application. |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | Elaboración y edición del video About-the-Product. Elaboración y edición del video About-the-Team. Publicación e integración de los videos en la Landing Page. Ejecución de pruebas funcionales y de experiencia de usuario. |
 
 # 5.3. Validation Interviews
 
