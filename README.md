@@ -26,39 +26,34 @@
 <div align="center">
   <h3>Integrantes</h3>
 
-  <table>
-    <thead>
-      <tr>
-        <th>Código</th>
-        <th>Apellidos y Nombres</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>U202321613</td>
-        <td>Paredes Chavez, Carlos Augusto</td>
-      </tr>
-      <tr>
-        <td>U202323369</td>
-        <td>Torres Diaz, Rolando Andre</td>
-      </tr>
-      <tr>
-        <td>U202418623</td>
-        <td>Contreras Panuera, Fernando Fabrizio</td>
-      </tr>
-	<tr>
-        <td>U202416147</td>
-        <td>Cespedes Lezcano, Carlos Gabriel</td>
-      </tr>
-	<tr>
-        <td>U20241f577</td>
-        <td>Rivera Aguilar, Scarlet Josefina</td>
-      </tr>
-    </tbody>
-  </table>
+
+<p align="center">
+
+<span style="display:inline-block; width:120px; text-align:left;"><strong>Código</strong></span>
+<span style="display:inline-block; width:300px; text-align:left;"><strong>Apellidos y Nombres</strong></span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202321613</span>
+<span style="display:inline-block; width:300px; text-align:left;">Paredes Chavez, Carlos Augusto</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202416147</span>
+<span style="display:inline-block; width:300px; text-align:left;">Cespedes Lezcano, Carlos Gabriel</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202323369</span>
+<span style="display:inline-block; width:300px; text-align:left;">Torres Diaz, Rolando Andre</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U20241f577</span>
+<span style="display:inline-block; width:300px; text-align:left;">Rivera Aguilar, Scarlet Josefina</span>
+<br>
+	
+</p>
+
   <br>
 
-  <p><b>Noviembre, 2026</b></p>
+  <p><b>Diciembre, 2026</b></p>
 
 </div>
 
