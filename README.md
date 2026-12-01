@@ -4403,7 +4403,6 @@ La solución de Livva Care se mantiene desplegada en tres entornos:
 | Landing Page | GitHub Pages | https://upc-pre-202620-1asi0730-8168-livva-care.github.io/livva-landing-page/ | 3.0.1 |
 | Web Application | Firebase Hosting | https://livva-web-application.web.app | 2.0.1 (pendiente la publicación de 2.1.0) |
 | Web Services | Railway | https://livva-web-services-production.up.railway.app | 1.0.4 |
-| Base de datos | MySQL en Railway | — | — |
 
 ##### Web Services
 
@@ -4534,7 +4533,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 00:00 |
 | Duración | 06:04 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Rivaldo](assets/md-images-interviews/Rivaldo.PNG) |
+| Screenshot | ![Entrevista Rivaldo](assets/md-images-interviews/Rivaldo.png) |
 | **Resumen** | **Lo más valorado:** La organización de la plataforma, la facilidad de navegación y la posibilidad de consultar información de seguros desde un mismo lugar. **Lo menos valorado:** Algunos términos sobre coberturas y condiciones necesitan explicaciones adicionales. **Comentarios sobre la experiencia:** Sugirió incorporar notificaciones sobre vencimientos y renovaciones de pólizas, así como una comparación más detallada de las coberturas. |
 
 #### Entrevista 2: Marco Lazo
@@ -4548,7 +4547,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 06:04 |
 | Duración | 06:25 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Marco](assets/md-images-interviews/Marco.PNG) |
+| Screenshot | ![Entrevista Marco](assets/md-images-interviews/Marco.png) |
 | **Resumen** | **Lo más valorado:** La facilidad para encontrar las opciones disponibles y consultar información desde una misma plataforma. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse con palabras más sencillas. **Comentarios sobre la experiencia:** Consideró que el proceso de consulta y solicitud es directo y que sería útil visualizar los precios, coberturas y restricciones de cada alternativa. |
 
 #### Entrevista 3: Carlos Mendoza
@@ -4562,7 +4561,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 12:29 |
 | Duración | 05:49 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Carlos](assets/md-images-interviews/Carlos.PNG) |
+| Screenshot | ![Entrevista Carlos](assets/md-images-interviews/Carlos.png) |
 | **Resumen** | **Lo más valorado:** La posibilidad de comparar seguros, consultar información del vehículo y mantener las pólizas centralizadas. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre precios y coberturas. **Comentarios sobre la experiencia:** Indicó que el registro del vehículo le pareció sencillo y que sería útil realizar el seguimiento de los siniestros desde la plataforma. |
 
 ### Segmento 2: Personas interesadas en seguros de vida
@@ -4578,7 +4577,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 18:18 |
 | Duración | 07:11 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Fernando](assets/md-images-interviews/Fernando.PNG) |
+| Screenshot | ![Entrevista Fernando](assets/md-images-interviews/Fernando.png) |
 | **Resumen** | **Lo más valorado:** La facilidad para encontrar seguros de vida, revisar alternativas y gestionar información de beneficiarios. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse de manera más sencilla. **Comentarios sobre la experiencia:** Consideró que el proceso de solicitud es directo y señaló que necesitaría conocer los precios mensuales, las coberturas y las restricciones antes de elegir un seguro. |
 
 #### Entrevista 2: Ricardo Salazar
@@ -4592,7 +4591,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 25:29 |
 | Duración | 05:29 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Ricardo](assets/md-images-interviews/Ricardo.PNG) |
+| Screenshot | ![Entrevista Ricardo](assets/md-images-interviews/Ricardo.png) |
 | **Resumen** | **Lo más valorado:** La consulta de pólizas y la posibilidad de revisar el estado de las indemnizaciones. **Lo menos valorado:** Al inicio necesitó explorar el menú para familiarizarse con las opciones y tuvo dudas sobre la información que debía ingresar en una solicitud de indemnización. **Comentarios sobre la experiencia:** Sugirió incorporar instrucciones en los formularios y una sección de ayuda con respuestas a preguntas frecuentes. |
 
 
@@ -4607,7 +4606,7 @@ Se realizaron seis entrevistas individuales para conocer las opiniones y experie
 | Timing de inicio | 30:58 |
 | Duración | 03:50 |
 | URL | https://acortar.link/KhMC1l |
-| Screenshot | ![Entrevista Azul](assets/md-images-interviews/Azul.PNG) |
+| Screenshot | ![Entrevista Azul](assets/md-images-interviews/Azul.png) |
 | **Resumen** | **Lo más valorado:** El diseño ordenado, la facilidad de navegación y la posibilidad de comparar diferentes seguros de vida. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre las alternativas disponibles. **Comentarios sobre la experiencia:** Indicó que el proceso de solicitud le pareció sencillo y que sería útil conocer los precios, las coberturas y los beneficios de cada seguro antes de tomar una decisión. |
 
 ## 5.3.3. Análisis de entrevistas
