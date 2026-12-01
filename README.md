@@ -4386,25 +4386,25 @@ Se documentaron mediante OpenAPI y Scalar los servicios RESTful correspondientes
 
 Permite consultar las solicitudes de indemnización mediante los parámetros de filtrado correspondientes a la póliza o al beneficiario.
 
-![Get Indemnity Requests](assets/Sprint4-Services-Evidence/Sprint4-Scalar-GetIndemnityRequests.png)
+![Get Indemnity Requests](assets/Sprint4-Execution-Evidence/sprint4-scalar-GetIndemnityRequests.jpeg)
 
 **POST /api/v1/indemnity-requests**
 
 Permite registrar una nueva solicitud de indemnización asociada a una póliza de seguro de vida y a un beneficiario.
 
-![Create Indemnity Request](assets/Sprint4-Services-Evidence/Sprint4-Scalar-CreateIndemnityRequest.png)
+![Create Indemnity Request](assets/Sprint4-Execution-Evidence/sprint4-scalar-CreateIndemnityRequest.jpeg)
 
 **GET /api/v1/indemnity-requests/{requestId}**
 
 Permite consultar la información detallada de una solicitud de indemnización, incluyendo su estado actual y el historial de cambios.
 
-![Get Indemnity Request](assets/Sprint4-Services-Evidence/Sprint4-Scalar-GetIndemnityRequest.png)
+![Get Indemnity Request](assets/Sprint4-Execution-Evidence/sprint4-scalar-GetIndemnityRequest.jpeg)
 
 **PATCH /api/v1/indemnity-requests/{requestId}**
 
 Permite actualizar el estado de una solicitud de indemnización e incorporar un comentario asociado al cambio realizado.
 
-![Change Indemnity Request Status](assets/Sprint4-Services-Evidence/Sprint4-Scalar-ChangeIndemnityStatus.png)
+![Change Indemnity Request Status](assets/Sprint4-Execution-Evidence/sprint4-scalar-ChangeIndemnityStatus.jpeg)
 
 ##### Insurance Application Status Management
 
@@ -4414,7 +4414,7 @@ Se documentó el servicio RESTful encargado de actualizar el estado de las solic
 
 Permite actualizar el estado de una solicitud de seguro mediante su identificador, considerando las validaciones y transiciones de estado establecidas por el dominio de negocio.
 
-![Change Insurance Application Status](assets/Sprint4-Services-Evidence/Sprint4-Scalar-ChangeInsuranceApplicationStatus.png)
+![Change Insurance Application Status](assets/Sprint4-Execution-Evidence/sprint4-scalar-ChangeInsuranceApplicationStatus.jpeg)
 
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
