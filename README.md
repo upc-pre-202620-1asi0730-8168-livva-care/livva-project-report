@@ -4204,11 +4204,11 @@ Asimismo, se consideraron actividades de pruebas, actualización de la Landing P
 **Sprint 4 Board**
 
 - **Tool:** Trello.
-- **Board URL:** [Pendiente: agregar la URL del tablero de Trello del Sprint 4]
+- **Board URL:** [Livva Care - Sprint 4](https://trello.com/b/f6Y6IxGL)
 
 **Figura: Tablero de actividades del Sprint 4.**
 
-> **Pendiente para el equipo:** agregar la captura del tablero de Trello del Sprint 4.
+<img src="assets/SprintBoard4-Trello-Livva.jpeg" width="900px" />
 
 | Sprint # | Sprint 4 |
 |---|---|
