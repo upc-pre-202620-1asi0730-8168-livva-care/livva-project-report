@@ -1269,9 +1269,6 @@ Personas mayores de edad que tengan actualmente un seguro de vida, hayan conside
 | Entrevista | Nombres y apellidos | Edad | Distrito | Ocupación / cargo | Situación relacionada | Screenshot | Timing | Duración |
 |---|---|---:|---|---|---|---|---|---|
 | E04 | Azul Delgado Sanchez | 23 | Santiago de Surco | Estudiante universitario | Persona interesada en contratar un seguro de vida | ![Azul Delgado](assets/md-images-interviews/ss_AzulDelgado.png) | 00:13:21 - 00:19:36 | 06:15 |
-<!-- | E05 | [Completar] | [Completar] | [Completar] | [Completar] | Persona interesada en contratar un seguro de vida | [Insertar imagen] | [Completar] | [mm:ss] |
-| E06 | [Completar] | [Completar] | [Completar] | [Completar] | Persona interesada en contratar un seguro de vida | [Insertar imagen] | [Completar] | [mm:ss] |
--->
 
 [Video de las entrevisas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQDQawos-xc4RYxiC7U-FhUTARuGivS7Xwl13O9kQM_d4cY?e=rKwrYC)
 
@@ -3192,9 +3189,6 @@ Las evidencias deben corresponder a cambios reales en la estructura HTML, los es
 
 **Repositorio del Landing Page:** [Repositorio](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-landing-page/tree/develop).
 
-#### 5.2.1.5. Execution Evidence for Sprint Review
-
-<!-- [EQUIPO] Completar con capturas de las principales vistas del Landing Page en ejecución (inicio, beneficios, seguros vehiculares y de vida, planes, cambio de idioma y vista responsive) y el enlace al video de ejecución del Sprint 1. -->
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -4240,8 +4234,6 @@ Asimismo, se consideraron actividades de pruebas, actualización de la Landing P
 
 
 
-
-
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 Durante el Sprint 4, el equipo de Livva Care se enfocó en ampliar la Web Application con las funcionalidades priorizadas a partir de las entrevistas de validación y la evaluación heurística del Sprint 3, y en corregir los errores detectados en los Web Services durante las pruebas sobre la solución integrada.
@@ -4440,7 +4432,6 @@ Durante el Sprint 4, el equipo trabajó sobre los repositorios de la organizaci�
 > **Pendiente para el equipo:** agregar a la tabla los aportes de Torres Diaz, Rolando Andre y Rivera Aguilar, Scarlet Josefina, y las capturas de GitHub Insights (Contributors y Network) de cada repositorio.
 
 El uso de ramas por funcionalidad permitió desarrollar los cambios de forma aislada y revisarlos antes de integrarlos en `develop`. El hotfix de los Web Services se publicó directamente desde `main` sin afectar el trabajo en curso, y luego se integró en `develop` para mantener ambas ramas sincronizadas.
-
 
 
 
@@ -4749,8 +4740,6 @@ A lo largo de las cuatro entregas, el equipo aplicó un enfoque ágil e iterativ
 
 ## Recomendaciones
 
-- Implementar el portal de aseguradoras (US-26, US-27 y US-28) para que las aseguradoras registren sus productos y evalúen las solicitudes, reemplazando el modo de demostración que actualmente aprueba las solicitudes de forma automática.
-
 - Reforzar la autorización de los Web Services para que cada usuario solo pueda consultar o modificar sus propios recursos, aplicando roles diferenciados para clientes y aseguradoras.
 
 - Exponer un endpoint de comparación de productos en los Web Services para que la comparación no dependa del procesamiento en la Web Application.
@@ -4781,9 +4770,8 @@ Seguros Falabella. (s.f.-c). *Seguros de vida*. https://www.segurosfalabella.com
 
 | Entrega | Video de exposición | URL en Microsoft Stream |
 |---|---|---|
-| AV1 | [Pendiente: enlace] | [Pendiente: enlace] |
-| TB1 | [Pendiente: enlace] | [Pendiente: enlace] |
-| AV2 | [Pendiente: enlace] | [Pendiente: enlace] |
-| TB2 | [Pendiente: enlace] | [Pendiente: enlace] |
+| AV1 | upc-pre-202620-1asi0730-8168-Livva-Care-expo-av1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBpAyBfroWOSa0UfZRb4bsdAdsaRTudTB41jZCLYJb7JPc?e=jXl64M) |
+| TB1 | upc-pre-202620-1asi0730-8168-livva-care-expo-tb1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBGTYngNaJuQqieuhw4qEeuAXejiOPg5u9tgivD-6m6Hrc?e=xASazY) |
+| AV2 | upc-pre-202620-1asi0730-8168-livva-care-expo-av2 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBdDIqK085rR43FLKHHOxIyAXsT7hkRpPkqo62mHBIBRX0?e=rtzeXx) |
+| TB2 | [Pendiente] | [Enlace]() |
 
-> **Pendiente para el equipo:** completar los enlaces de los videos de exposición de cada entrega. El enunciado exige el URL privado de Microsoft Stream y, además, entregar el archivo .mp4 del TB2.
