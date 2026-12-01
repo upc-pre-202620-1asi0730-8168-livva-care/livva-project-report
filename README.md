@@ -91,21 +91,6 @@ A continuación, se presenta el repositorio utilizado para la elaboración colab
 
 - https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services.git
 
-Las contribuciones al informe se registran mediante commits en el repositorio `livva-project-report`. La siguiente tabla resume la cantidad de commits (sin contar merges) de cada integrante por entrega, tomando como referencia los tags de versión del repositorio.
-
-| Integrante | GitHub Username | AV1 (v1.0.0) | TB1 (v1.1.0) | AV2 (v1.1.1) | TB2 (v1.2.0) |
-|---|---|---:|---:|---:|---:|
-| Paredes Chavez, Carlos Augusto | CarlossUPC | 61 | 10 | 6 | 10 |
-| Torres Diaz, Rolando Andre | ROLO194 | 8 | 0 | 2 | 0 |
-| Cespedes Lezcano, Carlos Gabriel | Leikop | 9 | 0 | 8 | 3 |
-| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | 0 | 0 | 0 | 0 |
-
-### Entrega TB2
-
-Durante el TB2, el informe se trabajó en la rama `feature/sprint-4`. Carlos Paredes elaboró el Sprint Planning 4, la matriz Leadership-and-Collaboration, el Sprint Backlog 4 y el registro de nuevas entrevistas de validación. Carlos Céspedes documentó las evidencias de desarrollo, ejecución, servicios, despliegue y colaboración del Sprint 4, y actualizó el Student Outcome, las conclusiones y los anexos.
-
-> **Pendiente para el equipo:** actualizar la tabla con los commits finales de TB2 antes de la entrega y agregar las capturas de GitHub Insights (Contributors y Commits) del repositorio del informe.
-
 
 <div style="page-break-after: always;"></div>
 
@@ -4318,8 +4303,6 @@ decimal EstimatedValue
 | livva-web-services | main | f5cda1d | Merge branch 'hotfix/1.0.4' into main | Publicación de la versión 1.0.4 (tag `v1.0.4`). | 2026-11-25 |
 | livva-web-services | develop | d732fc9 | Merge branch 'hotfix/1.0.4' into develop | Integración del hotfix 1.0.4 en `develop`. | 2026-11-25 |
 
-> **Pendiente para el equipo:** agregar a la tabla los commits de la Landing Page y de las tareas T4-10, T4-13, T4-18, T4-21 y T4-22 cuando se integren.
-
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 En esta sección se presentan las capturas de las funcionalidades implementadas durante el Sprint 4, ejecutadas sobre la versión de la Web Application integrada en la rama `develop`.
@@ -4385,8 +4368,6 @@ La vista de beneficiarios muestra un guion cuando un beneficiario no tiene fecha
 ##### Términos y privacidad
 
 <img src="assets/Sprint4-Execution-Evidence/Sprint4-Footer-Legal.png" width="900px" />
-
-> **Pendiente para el equipo:** agregar capturas de la Web Application desplegada en Firebase (versión 2.1.0) y de la Landing Page con los videos finales.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
