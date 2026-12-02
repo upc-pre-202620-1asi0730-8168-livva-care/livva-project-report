@@ -26,39 +26,34 @@
 <div align="center">
   <h3>Integrantes</h3>
 
-  <table>
-    <thead>
-      <tr>
-        <th>Código</th>
-        <th>Apellidos y Nombres</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>U202321613</td>
-        <td>Paredes Chavez, Carlos Augusto</td>
-      </tr>
-      <tr>
-        <td>U202323369</td>
-        <td>Torres Diaz, Rolando Andre</td>
-      </tr>
-      <tr>
-        <td>U202418623</td>
-        <td>Contreras Panuera, Fernando Fabrizio</td>
-      </tr>
-	<tr>
-        <td>U202416147</td>
-        <td>Cespedes Lezcano, Carlos Gabriel</td>
-      </tr>
-	<tr>
-        <td>U20241f577</td>
-        <td>Rivera Aguilar, Scarlet Josefina</td>
-      </tr>
-    </tbody>
-  </table>
+
+<p align="center">
+
+<span style="display:inline-block; width:120px; text-align:left;"><strong>Código</strong></span>
+<span style="display:inline-block; width:300px; text-align:left;"><strong>Apellidos y Nombres</strong></span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202321613</span>
+<span style="display:inline-block; width:300px; text-align:left;">Paredes Chavez, Carlos Augusto</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202416147</span>
+<span style="display:inline-block; width:300px; text-align:left;">Cespedes Lezcano, Carlos Gabriel</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U202323369</span>
+<span style="display:inline-block; width:300px; text-align:left;">Torres Diaz, Rolando Andre</span>
+<br>
+
+<span style="display:inline-block; width:120px; text-align:left;">U20241f577</span>
+<span style="display:inline-block; width:300px; text-align:left;">Rivera Aguilar, Scarlet Josefina</span>
+<br>
+	
+</p>
+
   <br>
 
-  <p><b>Septiembre, 2026</b></p>
+  <p><b>Diciembre, 2026</b></p>
 
 </div>
 
@@ -72,6 +67,7 @@
 | 1.0.0 | 2026-09-18 | Livva Care Team | Primera versión del Project Report correspondiente al AV1. Incluye los capítulos I al V, la implementación del Landing Page y las evidencias del Sprint 1. |
 | 1.1.0 | 2026-10-07 | Livva Care Team | Actualización del informe para TB1: corrección de artefactos, documentación del Sprint 2, primera versión desplegada de la Frontend Web Application. |
 | 1.1.1 | 2026.11.11 | Livva Care Team | Actualización del informe para AV2: corrección de errores detectados en la revisión del equipo (tipo de seguro, índice, nombres de secciones), incorporación de herramientas y convenciones de la Frontend Web Application y de los Web Services, registro del repositorio de los Web Services y documentación del Sprint 3. |
+| 1.2.0 | 2026-11-29 | Livva Care Team | Actualización del informe para TB2: documentación del Sprint 4 (planning, backlog, evidencias de desarrollo, ejecución, servicios, despliegue y colaboración) y nuevas entrevistas de validación. |
 <div style="page-break-after: always;"></div>
 
 
@@ -95,11 +91,6 @@ A continuación, se presenta el repositorio utilizado para la elaboración colab
 
 - https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services.git
 
-### Entrega AV1:
-
-#### Participación por integrante:
-
-##### Commits en el Project Report:
 
 <div style="page-break-after: always;"></div>
 
@@ -185,7 +176,6 @@ A continuación, se presenta el repositorio utilizado para la elaboración colab
             - [5.2.1.2. Aspect Leaders and Collaborators](#5212-aspect-leaders-and-collaborators)
             - [5.2.1.3. Sprint Backlog 1](#5213-sprint-backlog-1)
             - [5.2.1.4. Development Evidence for Sprint Review](#5214-development-evidence-for-sprint-review)
-            - [5.2.1.5. Execution Evidence for Sprint Review](#5215-execution-evidence-for-sprint-review)
             - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5216-services-documentation-evidence-for-sprint-review)
             - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5217-software-deployment-evidence-for-sprint-review)
             - [5.2.1.8. Team Collaboration Insights during Sprint](#5218-team-collaboration-insights-during-sprint)
@@ -207,6 +197,15 @@ A continuación, se presenta el repositorio utilizado para la elaboración colab
             - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
             - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
             - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4](#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+            - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+            - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -216,6 +215,8 @@ A continuación, se presenta el repositorio utilizado para la elaboración colab
 - [Conclusiones](#conclusiones)
 - [Recomendaciones](#recomendaciones)
 - [Bibliografía](#bibliografía)
+- [Anexos](#anexos)
+    - [Videos de Exposiciones](#videos-de-exposiciones)
 
 <div style="page-break-after: always;"></div>
 
@@ -228,15 +229,14 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 **Criterio:** La capacidad de funcionar efectivamente en un equipo cuyos miembros juntos proporcionan liderazgo, crean un entorno de colaboración e inclusivo, establecen objetivos, planifican tareas y cumplen objetivos.
 
-En el siguiente cuadro se describen las acciones realizadas y los enunciados de conclusiones por parte del grupo, que permiten sustentar el cumplimiento del ABET – EAC - Student Outcome 5 durante las entregas AV1, TB1 y AV2 del proyecto.
+En el siguiente cuadro se describen las acciones realizadas y los enunciados de conclusiones por parte del grupo, que permiten sustentar el cumplimiento del ABET – EAC - Student Outcome 5 durante las entregas AV1, TB1, AV2 y TB2 del proyecto.
 
-### AV1 y TB1
+### AV1, TB1, AV2 y TB2
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| **5.c1. Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Paredes Chavez, Carlos Augusto**<br>**AV1:** Participó en el refinamiento de la orientación general de Livva, contribuyendo a mantener consistencia entre la problemática, los segmentos objetivo y el alcance de la solución. Asimismo, desarrolló y refinó artefactos de análisis del dominio como el Big Picture EventStorming y el Ubiquitous Language, identificando eventos de negocio, actores, sistemas externos y conceptos relevantes. También colaboró en la definición del enfoque de las entrevistas y en la revisión de los artefactos desarrollados previamente para mantener trazabilidad entre las distintas secciones del proyecto.<br><br>**TB1:** Participó como co-líder de la gestión del Sprint 2 y del Sprint Backlog 2. Organizó las tareas del sprint, definió estimaciones, responsables y estados de avance en Trello y verificó la aplicación de GitFlow, Conventional Commits y Semantic Versioning. También apoyó en las pruebas funcionales de la Landing Page y la Frontend Web Application.<br><br>**AV2:** Participó en la planificación y seguimiento del Sprint 3, colaborando en la organización de actividades, revisión de avances y consolidación de evidencias para la entrega. También apoyó en la coordinación entre las tareas de documentación, implementación y validación, procurando que los aportes de los integrantes mantuvieran relación con los objetivos establecidos para el sprint. Su participación favoreció la toma conjunta de decisiones y el seguimiento de responsabilidades dentro del equipo.<br><br>**Torres Diaz, Rolando Andre**<br>**AV1:** Participó principalmente en el desarrollo del Capítulo IV, contribuyendo a la elaboración de los diferentes diagramas utilizados para representar la estructura y navegación de la propuesta. Su trabajo permitió transformar los requisitos y decisiones previamente definidas en representaciones visuales que facilitaron la comprensión de la experiencia planteada para Livva.<br><br>**TB1:** Ejerció el co-liderazgo de la planificación y documentación del Sprint 2. Participó en la definición del Sprint Goal, la estimación de Story Points, la elaboración del Sprint Backlog 2 y la actualización de las Technical Stories. Además, refinó los criterios de aceptación utilizando la estructura Gherkin y aseguró la relación entre los requisitos especificados y las funcionalidades desarrolladas.<br><br>**AV2:** Participó en el desarrollo y revisión de funcionalidades correspondientes a la oferta de seguros, solicitudes y gestión de información asociada al dominio de Livva. Coordinó sus avances con los demás integrantes para mantener consistencia entre requisitos, comportamiento esperado e implementación. Asimismo, colaboró en la revisión de evidencias del Sprint 3 y en la resolución de observaciones, contribuyendo al liderazgo compartido mediante una comunicación constante con el equipo.<br><br>**Contreras Panuera, Fernando Fabrizio**<br>**AV1:** Participó en el desarrollo de los artefactos relacionados con la especificación de requisitos y definición de usuarios. Contribuyó en la elaboración de User Personas, Epics y User Stories, así como en diferentes elementos correspondientes al Capítulo III, procurando mantener relación entre las necesidades identificadas durante la investigación y las funcionalidades propuestas para Livva.<br><br>**TB1:** Lideró las mejoras relacionadas con la arquitectura de software y el diseño técnico del proyecto. Refinó el Design-Level EventStorming, actualizó los diagramas C4, perfeccionó los diagramas de clases UML y revisó los diagramas de base de datos de los Bounded Contexts. También coordinó la correspondencia entre el modelo de datos y la Fake API implementada con JSON Server.<br><br>**AV2:** Participó en la implementación y revisión de funcionalidades del backend correspondientes a los Web Services de Livva, así como en la preparación de aspectos técnicos relacionados con su despliegue. Coordinó con los demás integrantes la resolución de configuraciones e incidencias necesarias para integrar los servicios con la infraestructura del proyecto. Su participación implicó asumir responsabilidad sobre tareas técnicas específicas y comunicar avances y dificultades para evitar bloqueos en el trabajo del equipo.<br><br>**Céspedes Lezcano, Carlos Gabriel**<br>**AV1:** Participó en la planificación y documentación del Sprint correspondiente a la primera entrega, así como en el desarrollo de la primera versión del Landing Page de Livva. Adicionalmente, colaboró en la elaboración de artefactos de diseño como Wireframes y Wireflows, relacionando la implementación inicial del producto con la experiencia de usuario definida por el equipo.<br><br>**TB1:** Lideró la implementación de la Frontend Web Application utilizando Vue y PrimeVue. Desarrolló los módulos de gestión de vehículos, consulta de pólizas, solicitudes de seguros vehiculares y de vida, y registro de beneficiarios. También configuró la internacionalización, la Fake API y el despliegue de la Landing Page, la aplicación web y el servicio de datos.<br><br>**AV2:** Participó en la integración de la Frontend Web Application con los Web Services desarrollados durante el Sprint 3, revisando flujos de autenticación, consumo de endpoints y funcionamiento de los principales módulos de Livva. También colaboró en pruebas y evidencias de ejecución. La coordinación con los responsables del backend fue constante, especialmente para comunicar incidencias y adaptar la implementación frente a cambios en contratos o respuestas de los servicios.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Participó principalmente en el desarrollo visual de la propuesta de Livva mediante la elaboración y refinamiento de Wireframes, Mock-ups y Wireflows. Su trabajo permitió representar gráficamente las principales interfaces y recorridos del usuario, manteniendo coherencia visual entre los segmentos objetivo, las funcionalidades propuestas y la futura Web Application.<br><br>**TB1:** Lideró las mejoras relacionadas con Lean UX, Needfinding, arquitectura de información y diseño UX/UI. Refinó los artefactos de los capítulos I, II y IV, incluyendo User Personas, User Journey Maps, Empathy Maps, Wireframes, Wireflows, Mock-ups, User Flows y prototipos. Además, apoyó la validación de la consistencia visual entre la Landing Page y la Frontend Web Application.<br><br>**AV2:** Participó en la revisión de la experiencia de usuario y de la coherencia visual entre los artefactos de diseño, la Landing Page y la Frontend Web Application. Asimismo, colaboró en la preparación de actividades de validación y en la revisión de evidencias correspondientes al Sprint 3. Su participación permitió mantener una perspectiva centrada en el usuario y facilitó la comunicación entre las decisiones de diseño y las posibilidades de implementación técnica. | **AV1:** Durante AV1, el equipo aplicó un esquema de liderazgo compartido en el que cada integrante asumió responsabilidad sobre diferentes componentes del proyecto. Las responsabilidades abarcaron investigación y modelado del dominio, especificación de requisitos, diseño UX/UI, diagramación, planificación del Sprint e implementación inicial del Landing Page. La revisión e integración de estos aportes permitió mantener coherencia entre las distintas etapas del desarrollo de Livva y avanzar hacia los objetivos definidos para la primera entrega.<br><br>**TB1:** Durante esta entrega, el equipo aplicó un liderazgo compartido basado en la especialización de responsabilidades. Cada integrante lideró un componente relevante del proyecto: planificación y gestión del sprint, especificación de requisitos, arquitectura, desarrollo de la Frontend Web Application, despliegue y diseño UX/UI. La coordinación entre estas responsabilidades permitió integrar los artefactos de análisis, diseño, implementación y documentación en un incremento funcional de Livva.<br><br>**AV2:** Durante esta entrega, el equipo fortaleció el liderazgo compartido mediante la distribución de responsabilidades entre planificación, desarrollo backend, integración frontend, despliegue, validación y documentación. Cada integrante asumió responsabilidad sobre distintos componentes del Sprint 3 y colaboró en la revisión e integración del trabajo de los demás. La comunicación continua, la disposición para resolver observaciones y la coordinación entre tareas dependientes permitieron avanzar de manera conjunta hacia el cumplimiento de los objetivos establecidos para AV2. |
-| **5.c2. Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Paredes Chavez, Carlos Augusto**<br>**AV1:** Coordinó sus actividades de análisis y documentación con los artefactos previamente desarrollados por el equipo, realizando ajustes en la definición del producto, Big Picture EventStorming y Ubiquitous Language cuando fue necesario mantener coherencia con el alcance acordado. Sus aportes fueron desarrollados mediante feature branches, commits y Pull Requests, permitiendo su revisión antes de ser incorporados a la rama `develop`.<br><br>**TB1:** Organizó el seguimiento de las tareas del Sprint 2 mediante Trello, registrando responsables, estimaciones y estados como To-Do, In-Process, To-Review y Done. También actualizó las secciones de Software Configuration Management, Services Documentation Evidence y Team Collaboration Insights, y apoyó en la validación de los flujos principales de la solución.<br><br>**AV2:** Colaboró en la organización y seguimiento del Sprint 3, apoyando la revisión del estado de las tareas y la actualización de la documentación correspondiente a la entrega. Coordinó información proveniente de diferentes áreas del proyecto y participó en la consolidación de evidencias, contribuyendo a que el equipo mantuviera metas comunes, responsabilidades claras y un seguimiento continuo del trabajo realizado.<br><br>**Torres Diaz, Rolando Andre**<br>**AV1:** Organizó el desarrollo de los diagramas del Capítulo IV considerando como entrada los requisitos, flujos y decisiones de diseño elaborados por otros integrantes. Coordinó estos artefactos con el resto del equipo para que las representaciones visuales fueran consistentes con la estructura y comportamiento planteados para el producto.<br><br>**TB1:** Coordinó la documentación del Sprint 2 con los demás integrantes, relacionando el Sprint Goal, el Sprint Backlog, las Technical Stories y las evidencias de desarrollo. También recopiló evidencias de commits, ejecución y despliegue, asegurando la trazabilidad entre los requisitos, las tareas y las funcionalidades construidas.<br><br>**AV2:** Coordinó sus actividades de desarrollo con los requisitos y funcionalidades trabajadas por otros integrantes, participando en revisiones y ajustes cuando se identificaron inconsistencias durante la integración. Esta dinámica requirió mantener una comunicación constante con el equipo y adaptar sus tareas cuando fue necesario, contribuyendo a que el avance individual permaneciera alineado con los objetivos generales del Sprint 3.<br><br>**Contreras Panuera, Fernando Fabrizio**<br>**AV1:** Desarrolló los artefactos correspondientes a User Personas, Epics, User Stories y otros elementos del Capítulo III, coordinando sus decisiones con los resultados obtenidos previamente durante Lean UX y UX Research. Esta relación permitió establecer requisitos que respondieran a las necesidades identificadas para los segmentos objetivo de Livva.<br><br>**TB1:** Coordinó las decisiones de arquitectura y modelado de datos con el desarrollo de la Frontend Web Application y la Fake API. Asimismo, actualizó el Registro de Versiones del Informe y el Project Report Collaboration Insights con información sobre los aportes realizados por los integrantes y las actividades desarrolladas en el repositorio.<br><br>**AV2:** Coordinó actividades relacionadas con el backend y el despliegue de los Web Services, colaborando con los demás integrantes para resolver problemas de configuración, integración e infraestructura. Comunicó avances y dificultades técnicas para facilitar la toma de decisiones y reducir bloqueos en las tareas dependientes, contribuyendo a un entorno de trabajo colaborativo orientado al cumplimiento del Sprint Goal.<br><br>**Céspedes Lezcano, Carlos Gabriel**<br>**AV1:** Participó en la organización de las actividades correspondientes al Sprint y en la implementación del Landing Page, coordinando este desarrollo con los Wireframes y Wireflows definidos para la experiencia inicial. Su trabajo contribuyó a materializar parte de la propuesta planteada durante las etapas anteriores del proyecto y al cumplimiento de los objetivos establecidos para AV1.<br><br>**TB1:** Desarrolló e integró las funcionalidades de la Frontend Web Application mediante ramas `feature/*`, commits y Pull Requests. Coordinó el despliegue de la Landing Page, la Frontend Web Application y la Fake API, verificando que los productos quedaran disponibles en entornos públicos y sincronizados con la rama `develop`.<br><br>**AV2:** Coordinó la integración de la aplicación web con los servicios desarrollados durante el Sprint 3, comunicando incidencias y necesidades de ajuste cuando los contratos o respuestas del backend afectaban los flujos del frontend. También participó en pruebas de funcionamiento y revisión de evidencias. Su capacidad para coordinar dependencias entre componentes contribuyó al avance progresivo hacia una solución integrada y al cumplimiento de los objetivos funcionales de AV2.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Desarrolló y refinó Wireframes, Mock-ups y Wireflows considerando los requisitos y recorridos definidos por el equipo. Coordinó las decisiones gráficas con los demás integrantes para mantener consistencia entre las diferentes vistas y facilitar posteriormente su implementación en el Landing Page y la Web Application.<br><br>**TB1:** Coordinó las decisiones de experiencia de usuario con el desarrollo técnico, revisando la consistencia visual, la internacionalización y los criterios básicos de accesibilidad. También participó en la actualización del Student Outcome, las conclusiones y recomendaciones, procurando que la documentación reflejara el trabajo realizado por todo el equipo.<br><br>**AV2:** Colaboró con los integrantes responsables de diseño, frontend y documentación para revisar la consistencia de la experiencia de usuario y preparar las actividades de validación de la solución. Participó en la revisión de artefactos y evidencias, aportando observaciones orientadas a mejorar claridad y coherencia visual. Su participación favoreció una dinámica inclusiva en la que las decisiones de diseño fueron contrastadas con las necesidades del usuario y discutidas de manera conjunta con el equipo. | **AV1:** Durante la primera entrega, el equipo organizó el trabajo mediante la distribución de responsabilidades y la dependencia controlada entre los distintos artefactos. La investigación y definición del dominio sirvieron como entrada para la especificación de requisitos; estos requisitos orientaron los diagramas, Wireframes, Mock-ups y Wireflows; y dichos artefactos apoyaron posteriormente la planificación del Sprint y la implementación inicial del Landing Page. El uso de GitFlow, feature branches, Conventional Commits y Pull Requests permitió mantener trazabilidad de los aportes y facilitar su revisión e integración progresiva en el repositorio común.<br><br>**TB1:** El equipo mantuvo un entorno colaborativo mediante la distribución de responsabilidades, la planificación del Sprint 2 y el seguimiento continuo de las tareas en Trello y GitHub. El uso de ramas de trabajo, commits, Pull Requests y revisiones permitió integrar progresivamente los aportes de los integrantes. La coordinación entre requisitos, arquitectura, diseño, implementación, pruebas y despliegue contribuyó al cumplimiento de los objetivos establecidos para TB1.<br><br>**AV2:** Durante AV2, el equipo mantuvo un entorno colaborativo mediante la planificación del Sprint 3, la distribución de responsabilidades y la coordinación continua entre desarrollo, diseño, integración, despliegue, validación y documentación. Las dependencias entre las diferentes áreas exigieron comunicación constante, capacidad de adaptación y revisión entre pares. La disposición de los integrantes para compartir avances, resolver dificultades y ajustar sus actividades permitió cumplir los objetivos del sprint y fortalecer habilidades de comunicación, responsabilidad, cooperación, organización y toma conjunta de decisiones. |
-<div style="page-break-after: always;"></div>
+| **5.c1. Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Paredes Chavez, Carlos Augusto**<br>**AV1:** Participó en el refinamiento de la orientación general de Livva, contribuyendo a mantener consistencia entre la problemática, los segmentos objetivo y el alcance de la solución. Asimismo, desarrolló y refinó artefactos de análisis del dominio como el Big Picture EventStorming y el Ubiquitous Language, identificando eventos de negocio, actores, sistemas externos y conceptos relevantes. También colaboró en la definición del enfoque de las entrevistas y en la revisión de los artefactos desarrollados previamente para mantener trazabilidad entre las distintas secciones del proyecto.<br><br>**TB1:** Participó como co-líder de la gestión del Sprint 2 y del Sprint Backlog 2. Organizó las tareas del sprint, definió estimaciones, responsables y estados de avance en Trello y verificó la aplicación de GitFlow, Conventional Commits y Semantic Versioning. También apoyó en las pruebas funcionales de la Landing Page y la Frontend Web Application.<br><br>**AV2:** Participó en la planificación y seguimiento del Sprint 3, colaborando en la organización de actividades, revisión de avances y consolidación de evidencias para la entrega. También apoyó en la coordinación entre las tareas de documentación, implementación y validación, procurando que los aportes de los integrantes mantuvieran relación con los objetivos establecidos para el sprint. Su participación favoreció la toma conjunta de decisiones y el seguimiento de responsabilidades dentro del equipo.<br><br>**TB2:** Participó en la coordinación y consolidación de la entrega final de Livva, organizando la documentación del Sprint 4, las evidencias de desarrollo, ejecución y despliegue, y los resultados de las entrevistas de validación. Asimismo, colaboró en la revisión de los productos desplegados y en la preparación del informe y Keynote final, promoviendo la integración de los aportes de los integrantes.<br><br>**Torres Diaz, Rolando Andre**<br>**AV1:** Participó principalmente en el desarrollo del Capítulo IV, contribuyendo a la elaboración de los diferentes diagramas utilizados para representar la estructura y navegación de la propuesta. Su trabajo permitió transformar los requisitos y decisiones previamente definidas en representaciones visuales que facilitaron la comprensión de la experiencia planteada para Livva.<br><br>**TB1:** Ejerció el co-liderazgo de la planificación y documentación del Sprint 2. Participó en la definición del Sprint Goal, la estimación de Story Points, la elaboración del Sprint Backlog 2 y la actualización de las Technical Stories. Además, refinó los criterios de aceptación utilizando la estructura Gherkin y aseguró la relación entre los requisitos especificados y las funcionalidades desarrolladas.<br><br>**AV2:** Asumió la responsabilidad de las tareas de pruebas unitarias y de integración del backend (S3-T24), así como de la preparación de escenarios de validación de la plataforma (S3-T25). Estas actividades se coordinaron con el desarrollo de los servicios para definir los endpoints y flujos que debían verificarse, identificar posibles errores funcionales y organizar la validación de Livva. En el Sprint Backlog 3, ambas tareas figuran como To Do, por lo que se documenta su responsabilidad sin atribuir pruebas concluidas.<br><br>**TB2:** Creó y configuró el tablero de Trello del Sprint 4 para habilitar un espacio de seguimiento del trabajo del equipo. Organizó la estructura inicial con las listas Sprint Backlog, To Do, In Progress, To Review y Done, facilitando la futura organización y visualización del avance de las tareas.<br><br>**Céspedes Lezcano, Carlos Gabriel**<br>**AV1:** Participó en la planificación y documentación del Sprint correspondiente a la primera entrega, así como en el desarrollo de la primera versión del Landing Page de Livva. Adicionalmente, colaboró en la elaboración de artefactos de diseño como Wireframes y Wireflows, relacionando la implementación inicial del producto con la experiencia de usuario definida por el equipo.<br><br>**TB1:** Lideró la implementación de la Frontend Web Application utilizando Vue y PrimeVue. Desarrolló los módulos de gestión de vehículos, consulta de pólizas, solicitudes de seguros vehiculares y de vida, y registro de beneficiarios. También configuró la internacionalización, la Fake API y el despliegue de la Landing Page, la aplicación web y el servicio de datos.<br><br>**AV2:** Participó en la integración de la Frontend Web Application con los Web Services desarrollados durante el Sprint 3, revisando flujos de autenticación, consumo de endpoints y funcionamiento de los principales módulos de Livva. También colaboró en pruebas y evidencias de ejecución. La coordinación con los responsables del backend fue constante, especialmente para comunicar incidencias y adaptar la implementación frente a cambios en contratos o respuestas de los servicios.<br><br>**TB2:** Participó en la ampliación y consolidación de la Web Application, colaborando en las funcionalidades de catálogo y comparación de seguros, gestión de indemnizaciones y seguimiento de solicitudes. Asimismo, coordinó las actividades de integración con los Web Services y las mejoras relacionadas con la experiencia de usuario, internacionalización y accesibilidad.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Participó principalmente en el desarrollo visual de la propuesta de Livva mediante la elaboración y refinamiento de Wireframes, Mock-ups y Wireflows. Su trabajo permitió representar gráficamente las principales interfaces y recorridos del usuario, manteniendo coherencia visual entre los segmentos objetivo, las funcionalidades propuestas y la futura Web Application.<br><br>**TB1:** Lideró las mejoras relacionadas con Lean UX, Needfinding, arquitectura de información y diseño UX/UI. Refinó los artefactos de los capítulos I, II y IV, incluyendo User Personas, User Journey Maps, Empathy Maps, Wireframes, Wireflows, Mock-ups, User Flows y prototipos. Además, apoyó la validación de la consistencia visual entre la Landing Page y la Frontend Web Application.<br><br>**AV2:** Asumió responsabilidad sobre el bounded context Claims & Indemnities, implementando los agregados y las operaciones de comandos y consultas para siniestros vehiculares y solicitudes de indemnización (S3-T13 y S3-T14). También desarrolló la trazabilidad de los cambios mediante auditorías e historiales de estados. Su aporte fortaleció el liderazgo compartido al hacerse cargo de un módulo específico del backend y mantenerlo alineado con los objetivos del Sprint 3.<br><br>**TB2:** Colaboró en la revisión de las funcionalidades relacionadas con siniestros e indemnizaciones, considerando su integración con la Web Application y los servicios RESTful. Asimismo, apoyó en la revisión de la experiencia de usuario y en la preparación de evidencias para la presentación final del producto. | **AV1:** Durante AV1, el equipo aplicó un esquema de liderazgo compartido en el que cada integrante asumió responsabilidad sobre diferentes componentes del proyecto. Las responsabilidades abarcaron investigación y modelado del dominio, especificación de requisitos, diseño UX/UI, diagramación, planificación del Sprint e implementación inicial del Landing Page. La revisión e integración de estos aportes permitió mantener coherencia entre las distintas etapas del desarrollo de Livva y avanzar hacia los objetivos definidos para la primera entrega.<br><br>**TB1:** Durante esta entrega, el equipo aplicó un liderazgo compartido basado en la especialización de responsabilidades. Cada integrante lideró un componente relevante del proyecto: planificación y gestión del sprint, especificación de requisitos, arquitectura, desarrollo de la Frontend Web Application, despliegue y diseño UX/UI. La coordinación entre estas responsabilidades permitió integrar los artefactos de análisis, diseño, implementación y documentación en un incremento funcional de Livva.<br><br>**AV2:** Durante esta entrega, el equipo fortaleció el liderazgo compartido mediante la distribución de responsabilidades entre planificación, desarrollo backend, integración frontend, despliegue, validación y documentación. Cada integrante asumió responsabilidad sobre distintos componentes del Sprint 3 y colaboró en la revisión e integración del trabajo de los demás. La comunicación continua, la disposición para resolver observaciones y la coordinación entre tareas dependientes permitieron avanzar de manera conjunta hacia el cumplimiento de los objetivos establecidos para AV2.<br><br>**TB2:** Durante esta entrega, el equipo consolidó el liderazgo compartido mediante la distribución de responsabilidades relacionadas con el desarrollo, integración, validación, documentación y despliegue final de Livva. La coordinación entre los integrantes permitió abordar incidencias técnicas, incorporar nuevas funcionalidades y consolidar los diferentes componentes de la solución, fortaleciendo la responsabilidad individual y la toma conjunta de decisiones. |
+| **5.c2. Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos** | **Paredes Chavez, Carlos Augusto**<br>**AV1:** Coordinó sus actividades de análisis y documentación con los artefactos previamente desarrollados por el equipo, realizando ajustes en la definición del producto, Big Picture EventStorming y Ubiquitous Language cuando fue necesario mantener coherencia con el alcance acordado. Sus aportes fueron desarrollados mediante feature branches, commits y Pull Requests, permitiendo su revisión antes de ser incorporados a la rama `develop`.<br><br>**TB1:** Organizó el seguimiento de las tareas del Sprint 2 mediante Trello, registrando responsables, estimaciones y estados como To-Do, In-Process, To-Review y Done. También actualizó las secciones de Software Configuration Management, Services Documentation Evidence y Team Collaboration Insights, y apoyó en la validación de los flujos principales de la solución.<br><br>**AV2:** Colaboró en la organización y seguimiento del Sprint 3, apoyando la revisión del estado de las tareas y la actualización de la documentación correspondiente a la entrega. Coordinó información proveniente de diferentes áreas del proyecto y participó en la consolidación de evidencias, contribuyendo a que el equipo mantuviera metas comunes, responsabilidades claras y un seguimiento continuo del trabajo realizado.<br><br>**TB2:** Colaboró en la organización y seguimiento de las actividades del Sprint 4, consolidando las evidencias de desarrollo, ejecución, documentación de servicios y despliegue. También participó en la organización de las entrevistas de validación, la actualización del Project Report y la preparación de los recursos audiovisuales y materiales de presentación final.<br><br>**Torres Diaz, Rolando Andre**<br>**AV1:** Organizó el desarrollo de los diagramas del Capítulo IV considerando como entrada los requisitos, flujos y decisiones de diseño elaborados por otros integrantes. Coordinó estos artefactos con el resto del equipo para que las representaciones visuales fueran consistentes con la estructura y comportamiento planteados para el producto.<br><br>**TB1:** Coordinó la documentación del Sprint 2 con los demás integrantes, relacionando el Sprint Goal, el Sprint Backlog, las Technical Stories y las evidencias de desarrollo. También recopiló evidencias de commits, ejecución y despliegue, asegurando la trazabilidad entre los requisitos, las tareas y las funcionalidades construidas.<br><br>**AV2:** Coordinó la preparación de las actividades de verificación asignadas (S3-T24 y S3-T25) con los avances de desarrollo del equipo. La planificación de pruebas y escenarios de validación permitió relacionar los objetivos del Sprint 3 con criterios de comprobación para los endpoints y los principales flujos de Livva. Según el Sprint Backlog 3, estas tareas permanecen en estado To Do, por lo que su ejecución deberá respaldarse con las evidencias correspondientes.<br><br>**TB2:** Preparó el tablero compartido de Trello del Sprint 4 como apoyo para la coordinación y colaboración del equipo. La estructura incluye las listas Sprint Backlog, To Do, In Progress, To Review y Done, que permitirán ordenar las tareas y visualizar su estado conforme se incorporen las actividades planificadas.<br><br>**Céspedes Lezcano, Carlos Gabriel**<br>**AV1:** Participó en la organización de las actividades correspondientes al Sprint y en la implementación del Landing Page, coordinando este desarrollo con los Wireframes y Wireflows definidos para la experiencia inicial. Su trabajo contribuyó a materializar parte de la propuesta planteada durante las etapas anteriores del proyecto y al cumplimiento de los objetivos establecidos para AV1.<br><br>**TB1:** Desarrolló e integró las funcionalidades de la Frontend Web Application mediante ramas `feature/*`, commits y Pull Requests. Coordinó el despliegue de la Landing Page, la Frontend Web Application y la Fake API, verificando que los productos quedaran disponibles en entornos públicos y sincronizados con la rama `develop`.<br><br>**AV2:** Coordinó la integración de la aplicación web con los servicios desarrollados durante el Sprint 3, comunicando incidencias y necesidades de ajuste cuando los contratos o respuestas del backend afectaban los flujos del frontend. También participó en pruebas de funcionamiento y revisión de evidencias. Su capacidad para coordinar dependencias entre componentes contribuyó al avance progresivo hacia una solución integrada y al cumplimiento de los objetivos funcionales de AV2.<br><br>**TB2:** Colaboró en la integración de las funcionalidades correspondientes al Sprint 4 mediante el uso de GitHub, feature branches, commits y Pull Requests. Participó en la revisión de los flujos de comparación de seguros, indemnizaciones, solicitudes y notificaciones, así como en las mejoras de accesibilidad, internacionalización y gestión de errores de la Web Application.<br><br>**Rivera Aguilar, Scarlet Josefina**<br>**AV1:** Desarrolló y refinó Wireframes, Mock-ups y Wireflows considerando los requisitos y recorridos definidos por el equipo. Coordinó las decisiones gráficas con los demás integrantes para mantener consistencia entre las diferentes vistas y facilitar posteriormente su implementación en el Landing Page y la Web Application.<br><br>**TB1:** Coordinó las decisiones de experiencia de usuario con el desarrollo técnico, revisando la consistencia visual, la internacionalización y los criterios básicos de accesibilidad. También participó en la actualización del Student Outcome, las conclusiones y recomendaciones, procurando que la documentación reflejara el trabajo realizado por todo el equipo.<br><br>**AV2:** Desarrolló las tareas S3-T13 y S3-T14 del bounded context Claims & Indemnities a partir de las historias TS-21 a TS-26, implementando los elementos del dominio y los servicios de comandos y consultas. La actividad de implementación de endpoints REST del módulo se encuentra separada en la tarea S3-T15, que figura como To Do en el Sprint Backlog 3. Esta organización permitió identificar el trabajo realizado y delimitar la siguiente actividad de integración.<br><br>**TB2:** Colaboró en la revisión de los flujos funcionales y visuales relacionados con la gestión de seguros e indemnizaciones, considerando las necesidades de los usuarios y los objetivos del Sprint 4. Asimismo, apoyó en la organización de evidencias y en la preparación de los materiales correspondientes al cierre del proyecto. | **AV1:** Durante la primera entrega, el equipo organizó el trabajo mediante la distribución de responsabilidades y la dependencia controlada entre los distintos artefactos. La investigación y definición del dominio sirvieron como entrada para la especificación de requisitos; estos requisitos orientaron los diagramas, Wireframes, Mock-ups y Wireflows; y dichos artefactos apoyaron posteriormente la planificación del Sprint y la implementación inicial del Landing Page. El uso de GitFlow, feature branches, Conventional Commits y Pull Requests permitió mantener trazabilidad de los aportes y facilitar su revisión e integración progresiva en el repositorio común.<br><br>**TB1:** El equipo mantuvo un entorno colaborativo mediante la distribución de responsabilidades, la planificación del Sprint 2 y el seguimiento continuo de las tareas en Trello y GitHub. El uso de ramas de trabajo, commits, Pull Requests y revisiones permitió integrar progresivamente los aportes de los integrantes. La coordinación entre requisitos, arquitectura, diseño, implementación, pruebas y despliegue contribuyó al cumplimiento de los objetivos establecidos para TB1.<br><br>**AV2:** Durante AV2, el equipo mantuvo un entorno colaborativo mediante la planificación del Sprint 3, la distribución de responsabilidades y la coordinación continua entre desarrollo, diseño, integración, despliegue, validación y documentación. Las dependencias entre las diferentes áreas exigieron comunicación constante, capacidad de adaptación y revisión entre pares. La disposición de los integrantes para compartir avances, resolver dificultades y ajustar sus actividades permitió cumplir los objetivos del sprint y fortalecer habilidades de comunicación, responsabilidad, cooperación, organización y toma conjunta de decisiones.<br><br>**TB2:** Durante el Sprint 4, el equipo fortaleció su entorno colaborativo mediante la planificación de actividades en Trello, la gestión de versiones en GitHub y la coordinación entre las áreas de desarrollo, diseño, validación y documentación. La integración de los componentes, la incorporación de nuevas funcionalidades y la preparación de los productos finales permitieron avanzar hacia los objetivos establecidos, fortaleciendo las competencias de comunicación, cooperación, organización y responsabilidad compartida. |
 
 # Capítulo I: Introducción
 
@@ -268,7 +268,6 @@ Convertir a Livva Care en una plataforma digital referente en el Perú para la i
 | :--------: |:--------------------------------| :----------------------------------------------------------------- |:-----------------------------------------------------------------------:| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | U202321613 | Paredes Chavez, Carlos Augusto | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/carlos-paredes.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software y tengo experiencia en el desarrollo de aplicaciones web, principalmente utilizando HTML, CSS, JavaScript, TypeScript y frameworks modernos. También cuento con conocimientos en bases de datos, control de versiones con Git y GitHub, y desarrollo tanto frontend como backend. Me interesa especialmente crear soluciones digitales funcionales, bien estructuradas y con una buena experiencia de usuario. Me considero una persona constante, responsable y con facilidad para aprender nuevas tecnologías. Busco seguir fortaleciendo mis conocimientos mediante proyectos prácticos que me permitan mejorar mis habilidades técnicas y prepararme para desenvolverme profesionalmente en el área de desarrollo de software. |
 | U202323369 | Torres Diaz, Rolando Andre | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/rolando-torres.PNG" width="150px" /> | Soy Rolando Andre Torres Diaz, estudiante de la carrera de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). A lo largo de la carrera he ido adquiriendo conocimientos en programación, desarrollo de software, bases de datos, diseño de aplicaciones y tecnologías web. Dentro del desarrollo de Livva participaré en distintas etapas del proyecto, como el análisis de requerimientos, el diseño de la solución, el desarrollo de funcionalidades, la gestión de la base de datos y la elaboración de la documentación. |           
-| U202418623 | Contreras Panuera, Fernando Fabrizio | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/fernando-contreras.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software y tengo conocimientos en el desarrollo de aplicaciones web, principalmente utilizando HTML, CSS, JavaScript y C++. También cuento con conocimientos en bases de datos, control de versiones con Git y GitHub, y desarrollo tanto frontend como backend. Me interesa especialmente crear soluciones digitales funcionales, bien estructuradas y que puedan brindar una buena experiencia de usuario. Me considero una persona constante, responsable y con facilidad para aprender nuevas tecnologías. Me gusta desarrollar proyectos prácticos que me permitan poner en práctica lo aprendido y mejorar progresivamente mis habilidades. Busco seguir fortaleciendo mis conocimientos durante mi formación universitaria y adquirir nuevas experiencias que me ayuden a crecer en el área del desarrollo de software. |
 | U202416147 | Céspedes Lezcano, Carlos Gabriel | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/carlos-cespedes.PNG" width="150px" /> | Soy estudiante de Ingeniería de Software con experiencia en el desarrollo de aplicaciones web mediante HTML, CSS y JavaScript, además del manejo de bases de datos y control de versiones con Git. Me enfoco en construir soluciones digitales funcionales, bien estructuradas y orientadas a ofrecer una gran experiencia de usuario. Destaco por mi constancia, responsabilidad y capacidad para adaptarme rápidamente a nuevas tecnologías. Busco seguir consolidando mis competencias mediante el desarrollo de proyectos prácticos que me impulsen a crecer técnicamente y prepararme para el entorno profesional del software. |
 | U20241f577 | Rivera Aguilar, Scarlet Josefina | Ingeniería de Software - Universidad Peruana de Ciencias Aplicadas | <img src="assets/md-images-members/scarlet-rivera.PNG" width="150px" /> | Actualmente me encuentro en el quinto ciclo de mi carrera y tengo un gran interés por el análisis de datos. Me considero una persona organizada, constante y con una fuerte motivación por aprender. Disfruto comprender el funcionamiento de las cosas, identificar fallas y plantear soluciones de mejora. Me desempeño adecuadamente en trabajo en equipo, incluso bajo presión, y valoro compartir mis conocimientos con los demás. |
 
@@ -1268,9 +1267,6 @@ Personas mayores de edad que tengan actualmente un seguro de vida, hayan conside
 | Entrevista | Nombres y apellidos | Edad | Distrito | Ocupación / cargo | Situación relacionada | Screenshot | Timing | Duración |
 |---|---|---:|---|---|---|---|---|---|
 | E04 | Azul Delgado Sanchez | 23 | Santiago de Surco | Estudiante universitario | Persona interesada en contratar un seguro de vida | ![Azul Delgado](assets/md-images-interviews/ss_AzulDelgado.png) | 00:13:21 - 00:19:36 | 06:15 |
-<!-- | E05 | [Completar] | [Completar] | [Completar] | [Completar] | Persona interesada en contratar un seguro de vida | [Insertar imagen] | [Completar] | [mm:ss] |
-| E06 | [Completar] | [Completar] | [Completar] | [Completar] | Persona interesada en contratar un seguro de vida | [Insertar imagen] | [Completar] | [mm:ss] |
--->
 
 [Video de las entrevisas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQDQawos-xc4RYxiC7U-FhUTARuGivS7Xwl13O9kQM_d4cY?e=rKwrYC)
 
@@ -3101,6 +3097,9 @@ Una vez realizado el despliegue, se verificará el funcionamiento de los endpoin
 
 Las evidencias del procedimiento, capturas de configuración y resultados de verificación se incorporarán en la sección **5.2.3.7. Software Deployment Evidence for Sprint Review**, correspondiente al Sprint 3.
 
+
+Para el TB2, la solución se mantiene publicada en tres entornos. La Landing Page se publica en GitHub Pages desde la rama `main` de `livva-landing-page`. Los Web Services se despliegan automáticamente en Railway con cada push a la rama `main` de `livva-web-services`. La Web Application se publica en Firebase Hosting a partir del build de producción (`npm run build` y `firebase deploy --only hosting`), con la variable `VITE_API_BASE_URL` apuntando a los Web Services desplegados.
+
 ## 5.2. Landing Page, Services & Applications Implementation
 En esta sección se documenta el proceso de implementación de los productos digitales de Livva durante los diferentes sprints del proyecto.
 
@@ -3188,9 +3187,6 @@ Las evidencias deben corresponder a cambios reales en la estructura HTML, los es
 
 **Repositorio del Landing Page:** [Repositorio](https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-landing-page/tree/develop).
 
-#### 5.2.1.5. Execution Evidence for Sprint Review
-
-<!-- [EQUIPO] Completar con capturas de las principales vistas del Landing Page en ejecución (inicio, beneficios, seguros vehiculares y de vida, planes, cambio de idioma y vista responsive) y el enlace al video de ejecución del Sprint 1. -->
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -3964,9 +3960,6 @@ Los tokens se obtienen mediante el endpoint de inicio de sesión y permiten aute
 
 #### Evidencias de documentación de servicios
 
-Se incorporarán capturas de Scalar que permitan demostrar la disponibilidad de la documentación y los contratos de los endpoints desarrollados.
-
-
 **Figura 1. Documentación OpenAPI de Livva mediante Scalar.**
 
 <img src="assets/Sprint3-Services-Documentation/Sprint3-Scalar-API-Documentation.png" width="900px" />
@@ -3993,16 +3986,12 @@ Se incorporarán capturas de Scalar que permitan demostrar la disponibilidad de 
 | Elemento | Información |
 |---|---|
 | Repositorio | https://github.com/upc-pre-202620-1asi0730-8168-livva-care/livva-web-services |
-| Documento OpenAPI local | http://localhost:5033/openapi/v1.json |
-| Documentación Scalar local | http://localhost:5033/scalar |
 | Documentación pública | https://livva-web-services-production.up.railway.app/scalar/#description/introduction |
 | Commits relacionados | `46d37fe` (configuración de OpenAPI, Scalar), `b389cfe` (esquema de seguridad JWT en OpenAPI) |
 
 La documentación de los Web Services facilita la comprensión de los contratos de comunicación y constituye una referencia técnica para el desarrollo, mantenimiento e integración de la API con la Web Application de Livva.
 
 Las capturas de solicitudes ejecutadas y sus resultados se presentarán en la sección de Execution Evidence, mientras que las evidencias de la publicación cloud se incorporarán en Software Deployment Evidence.
-
-
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
@@ -4138,10 +4127,10 @@ En las capturas del repositorio se observan integraciones de los módulos Identi
 | Team Member | GitHub Username | Actividades y responsabilidades |
 |---|---|---|
 | Paredes Chavez, Carlos Augusto | CarlossUPC | Responsable de la integración entre la Web Application y los Web Services, incluyendo la configuración de solicitudes HTTP mediante Axios, autenticación JWT, conexión de los módulos de seguros, vehículos y pólizas, así como mejoras de navegación y actualización del Landing Page. |
-| Torres Diaz, Rolando Andre | ROLO194 | Encargado de las pruebas unitarias y de integración del backend, verificación de endpoints RESTful, identificación de errores funcionales y preparación de escenarios para las entrevistas de validación de la plataforma. |
+| Torres Diaz, Rolando Andre | ROLO194 | Responsable de S3-T24 y S3-T25: preparación de pruebas unitarias y de integración del backend, verificación de endpoints RESTful y organización de escenarios de validación de la plataforma. Ambas tareas figuran como To Do en el Sprint Backlog 3; la ejecución y sus evidencias deberán actualizarse cuando se completen. |
 | Contreras Panuera, Fernando Fabrizio | FernSkibidi69 | Documentación de la configuración de despliegue y preparación de las evidencias técnicas correspondientes al Sprint 3. |
 | Cespedes Lezcano, Carlos Gabriel | Leikop | Configuración inicial del proyecto e implementación de Identity & Profile Management, Insurance Offering & Applications, Policy Management, Subscription Management y Notification Management. |
-| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | Desarrollo de Claims & Indemnities, incluyendo agregados, comandos, consultas, auditorías e historiales de estados. |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | Implementó S3-T13 y S3-T14 del bounded context Claims & Indemnities: agregados, comandos y consultas para siniestros e indemnizaciones, además de auditorías e historiales de estados. La implementación de endpoints REST del módulo corresponde a S3-T15, registrada como To Do en el Sprint Backlog 3. |
 
 #### Project Collaboration Insights
 
@@ -4158,21 +4147,333 @@ La distribución de responsabilidades y la utilización de herramientas de contr
 Las evidencias de colaboración recopiladas permiten relacionar las actividades desarrolladas con los objetivos establecidos para el Sprint 3 y con el Student Outcome ABET 5, enfocado en liderazgo compartido, trabajo colaborativo, planificación y cumplimiento de objetivos.
 
 
-## 5.3. Validation Interviews
 
-### 5.3.1. Diseño de Entrevistas
 
-Durante el Sprint 3, el equipo de Livva Care plantea la realización de entrevistas de validación dirigidas a los segmentos objetivo de la plataforma, con la finalidad de evaluar la experiencia de usuario, identificar dificultades de interacción y recopilar opiniones sobre las funcionalidades implementadas.
+### 5.2.4. Sprint 4
 
-El diseño de las entrevistas se enfoca en analizar aspectos relacionados con la usabilidad, navegación, claridad de la información, accesibilidad y utilidad de las funcionalidades disponibles en la Landing Page y la Web Application.
+El Sprint 4 corresponde a la etapa final del desarrollo de Livva Care, enfocada en consolidar las funcionalidades implementadas durante los sprints anteriores y garantizar el correcto funcionamiento de los productos digitales que conforman la solución. Durante este sprint, el equipo priorizó la integración entre la Landing Page, la Web Application y los Web Services, la corrección de problemas identificados durante las entrevistas de validación y la mejora de la experiencia de usuario.
 
-Para desarrollar este proceso, se consideran dos segmentos objetivo: propietarios de vehículos y personas interesadas en adquirir seguros de vida. Cada participante deberá interactuar previamente con las funcionalidades disponibles de Livva para posteriormente responder las preguntas correspondientes.
+#### 5.2.4.1. Sprint Planning 4
 
-Las entrevistas estarán organizadas en dos grupos de preguntas: generales sobre la experiencia con la plataforma y específicas relacionadas con las necesidades de cada segmento.
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | [2026-11-25] |
+| Time | [8:00 PM] |
+| Location | Meet Via Discord |
+| Prepared By | Livva Care Team |
+| Attendees | Paredes Chavez, Carlos Augusto / Torres Diaz, Rolando Andre / Cespedes Lezcano, Carlos Gabriel / Rivera Aguilar, Scarlet Josefina |
+| Sprint 3 Review Summary | Durante el Sprint 3, el equipo avanzó en la implementación de los Web Services y su integración con la Web Application. Se desarrollaron funcionalidades relacionadas con la gestión de seguros, se documentaron los endpoints mediante OpenAPI y Scalar, y se realizaron entrevistas de validación que permitieron identificar oportunidades de mejora en la experiencia de usuario. |
+| Sprint 3 Retrospective Summary | El equipo identificó como principales fortalezas la colaboración mediante GitHub, el desarrollo progresivo de las funcionalidades y la integración de los componentes de la solución. Como oportunidades de mejora, se estableció reforzar la coordinación entre frontend y backend, realizar pruebas continuas y mejorar la distribución de responsabilidades para asegurar el cumplimiento de los objetivos del siguiente sprint. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Consolidar la gestión de seguros vehiculares y de vida mediante la integración de los servicios REST, permitiendo a los usuarios gestionar sus solicitudes, pólizas, beneficiarios y siniestros desde una plataforma desplegada y funcional. |
+| Sprint 4 Velocity | 76 Story Points. |
+| Sum of Story Points | 76 Story Points. |
 
-#### Preguntas generales sobre el producto
+#### 5.2.4.2. Aspect Leaders and Collaborators
 
-Estas preguntas están dirigidas a todos los participantes y buscan conocer su percepción general después de interactuar con Livva.
+Durante el Sprint 4, el equipo distribuyó sus responsabilidades considerando los principales aspectos funcionales y técnicos relacionados con la ampliación y consolidación de Livva Care. Esta organización permitió establecer responsables para cada área de trabajo y facilitar la colaboración entre los integrantes.
+
+| Team Member (Last Name, First Name) | GitHub Username | Insurance Catalog and Comparison | Life Insurance and Compensation Management | Insurance Application and Policy Lifecycle | Security and Session Management | Internationalization and Inclusive Design | RESTful API Reliability and Integration | Landing Page Content and Product Communication | Software Testing and Quality Assurance | Release and Deployment Management |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Paredes Chavez, Carlos Augusto | CarlossUPC | L | C | C | C | C | L | C | L | L |
+| Torres Diaz, Rolando Andre | ROLO194 | C | C | C | L | C | C | C | L | C |
+| Cespedes Lezcano, Carlos Gabriel | Leikop | C | L | L | C | C | C | L | C | C |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | C | C | C | C | L | C | L | C | C |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 comprende las actividades relacionadas con la ampliación y consolidación de las funcionalidades de Livva Care. Durante esta iteración, se priorizó la comparación de productos de seguros, la gestión de indemnizaciones, la integración de los servicios REST y las mejoras de seguridad, accesibilidad e internacionalización.
+Asimismo, se consideraron actividades de pruebas, actualización de la Landing Page y despliegue de los productos digitales, con el propósito de garantizar una experiencia consistente y funcional para los usuarios.
+
+**Sprint 4 Board**
+
+- **Tool:** Trello.
+- **Board URL:** [Livva Care - Sprint 4](https://trello.com/b/f6Y6IxGL)
+
+**Figura: Tablero de actividades del Sprint 4.**
+
+<img src="assets/SprintBoard4-Trello-Livva.jpeg" width="900px" />
+
+| Sprint # | Sprint 4 |
+|---|---|
+
+| User Story ID | User Story Title | Task ID | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| US-35 | Comparar seguros | T4-01 | Insurance Product Catalog | Implementar un catálogo de productos de seguros vehiculares y de vida, mostrando precios, coberturas y características principales. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| US-35 | Comparar seguros | T4-02 | Insurance Product Comparison | Implementar la selección y comparación simultánea de hasta tres productos de seguros. | 5 | Cespedes Lezcano, Carlos Gabriel | Done |
+| US-35 | Comparar seguros | T4-03 | Direct Insurance Application | Integrar la generación de solicitudes de seguros directamente desde el catálogo de productos. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar indemnizaciones | T4-04 | Compensation Management Interface | Implementar las vistas del módulo de indemnizaciones dentro de la sección de seguros de vida. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar indemnizaciones | T4-05 | Compensation Request Registration | Implementar el formulario de registro de solicitudes de indemnización y su integración con los servicios REST. | 4 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Consultar estado de indemnizaciones | T4-06 | Compensation Status History | Implementar la consulta del historial de estados de las solicitudes de indemnización. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar beneficiarios | T4-07 | Beneficiary Navigation Fix | Corregir el error de navegación del módulo de beneficiarios asociado al procesamiento de fechas vacías. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar solicitudes de seguros | T4-08 | Insurance Application Lifecycle | Integrar el procesamiento de solicitudes vehiculares y de vida con la generación de pólizas y notificaciones, utilizando un modo controlado de demostración. | 5 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Gestionar sesión de usuario | T4-09 | Session Expiration Handling | Implementar el cierre de sesión y la redirección al inicio de sesión cuando expire la autenticación del usuario. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-10 | User Resource Authorization | Implementar controles de autorización para restringir el acceso a los recursos pertenecientes a otros usuarios. | 5 | | Done |
+| — | Technical Story | T4-11 | API Error Handling | Mejorar el tratamiento de errores de los servicios REST y presentar mensajes descriptivos mediante notificaciones visuales. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-12 | Vehicle Registration Hotfix | Corregir el procesamiento de valores decimales durante el registro de vehículos bajo configuraciones regionales en español. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-13 | Anti-Corruption Layer Review | Revisar y consolidar la separación entre los modelos internos del dominio y los contratos de servicios externos mediante mecanismos de adaptación. | 4 | | Done |
+| — | Cambiar idioma de la plataforma | T4-14 | Application Internationalization | Actualizar las traducciones de las funcionalidades, normalizar los archivos de idiomas y transmitir la configuración regional a los servicios REST. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-15 | Inclusive Design Improvements | Incorporar enlaces de navegación directa al contenido, indicadores de foco visible y atributos ARIA traducidos. | 3 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Consultar términos y privacidad | T4-16 | Legal Information Integration | Incorporar enlaces a los términos de servicio y políticas de privacidad desde la Web Application y verificar su disponibilidad en la Landing Page. | 2 | Cespedes Lezcano, Carlos Gabriel | Done |
+| — | Technical Story | T4-17 | Payment Service Integration Validation | Verificar la integración con Mercado Pago y la consistencia de los estados de órdenes de pago y suscripciones. | 3 | | Done |
+| — | Conocer Livva Care | T4-18 | Landing Page Content Update | Actualizar los contenidos de la Landing Page e integrar los recursos audiovisuales correspondientes a la versión final del producto. | 3 | | Done |
+| — | Technical Story | T4-19 | Functional and Regression Testing | Ejecutar pruebas funcionales y de regresión sobre los principales módulos de la Web Application y los Web Services. | 5 | | Done |
+| — | Technical Story | T4-20 | RESTful API Documentation | Actualizar y verificar la documentación de los servicios REST mediante OpenAPI y Scalar, incluyendo ejemplos de solicitudes y respuestas. | 3 | | Done |
+| — | Technical Story | T4-21 | Production Environment Configuration | Consolidar la configuración de los entornos de producción, la comunicación entre servicios y las variables necesarias para el despliegue. | 3 | | Done |
+| — | Technical Story | T4-22 | Release and Deployment Management | Integrar los cambios mediante Pull Requests, generar las versiones correspondientes y desplegar los productos digitales en sus entornos de producción. | 4 | | Done |
+
+
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4, el equipo de Livva Care se enfocó en ampliar la Web Application con las funcionalidades priorizadas a partir de las entrevistas de validación y la evaluación heurística del Sprint 3, y en corregir los errores detectados en los Web Services durante las pruebas sobre la solución integrada.
+
+El trabajo se organizó mediante GitFlow. Cada funcionalidad se desarrolló en una rama `feature/*` o `bugfix/*` creada desde `develop` y se integró nuevamente en `develop` mediante un merge sin fast-forward, lo que permite identificar en el historial el inicio y el cierre de cada cambio. La corrección de los Web Services se publicó mediante una rama `hotfix/1.0.4`, integrada en `main` y en `develop`, y etiquetada como `v1.0.4`. Todos los commits siguen la especificación Conventional Commits.
+
+##### Web Application Development
+
+Los principales avances de la Web Application fueron los siguientes:
+
+| Funcionalidad | User Story / Task | Descripción de la implementación |
+|---|---|---|
+| Catálogo y comparador de seguros | US-35 / T4-01, T4-02, T4-03 | Nueva vista `/insurance-products` en el bounded context Insurance Offering. Muestra los productos activos de seguro vehicular y de vida, permite comparar hasta tres productos del mismo tipo en una tabla (prima, cobertura, cobertura por sol de prima y aseguradora), incluye un glosario de términos y abre el formulario de solicitud con el producto ya seleccionado. |
+| Indemnizaciones de seguro de vida | US-29, US-30 / T4-04, T4-05, T4-06 | Nuevo bounded context `claims-and-indemnities` en el frontend (entidades, assembler, servicio API, store de Pinia y vistas). El usuario registra una solicitud de indemnización para un beneficiario de una póliza de vida activa y consulta el historial de estados devuelto por la API. |
+| Ciclo de vida de la solicitud en modo demostración | T4-08 | Servicio `demo-insurer-review.service.js`. Cinco segundos después de enviar una solicitud vehicular o de vida, la Web Application la pasa a revisión, la aprueba, emite la póliza activa y registra una notificación mediante los endpoints existentes. Permite mostrar el flujo completo mientras el portal de aseguradoras queda en el roadmap. Se desactiva con `VITE_DEMO_AUTO_APPROVAL=false`. |
+| Corrección de navegación en beneficiarios | T4-07 | Un beneficiario sin fecha de nacimiento generaba un `RangeError` al renderizar la vista y dejaba bloqueada la navegación. Se creó el helper compartido `formatDisplayDate`, que muestra un guion para fechas vacías o inválidas. |
+| Expiración de sesión | T4-09 | Interceptor en `base-api.js` que, ante una respuesta HTTP 401, cierra la sesión, conserva la ruta solicitada y redirige al inicio de sesión con un mensaje de sesión expirada. |
+| Manejo de errores de la API | T4-11 | La Web Application envía el idioma seleccionado en el encabezado `Accept-Language` y, cuando la API rechaza un cambio con una respuesta ProblemDetails (400, 404, 409 o 422), muestra el motivo traducido en una notificación visual. |
+| Internacionalización | T4-14 | Normalización del formato de los archivos `en.json` y `es.json` y traducción de todas las nuevas vistas, mensajes y etiquetas. |
+| Diseño inclusivo | T4-15 | Enlace para saltar al contenido principal, indicadores de foco visibles para navegación con teclado y etiquetas ARIA traducidas para estados de carga, selector de idioma y enlace de inicio. |
+| Términos y privacidad | T4-16 | El footer de la Web Application enlaza los Términos y Condiciones y la Política de Privacidad publicados en la Landing Page. |
+
+##### Web Services Development
+
+Durante las pruebas de la solución integrada se detectó que el registro de vehículos fallaba con un error HTTP 500 cuando la API se ejecutaba con una configuración regional en español. El atributo `[Range(typeof(decimal), "0.01", ...)]` interpretaba el límite `0.01` con la cultura de la solicitud, que usa la coma como separador decimal.
+
+La corrección (T4-12) agregó `ParseLimitsInInvariantCulture = true` y `ConvertValueInInvariantCulture = true` a los diez atributos de rango decimal de nueve resources, e incorporó la prueba de regresión `DecimalRangeValidationTests`, que valida el registro de un vehículo con las culturas `es-PE`, `es-419` y `en-US`. El cambio se documentó en el `CHANGELOG.md` y se publicó como la versión `1.0.4`.
+
+```csharp
+[Range(typeof(decimal), "0.01", "9999999999.99",
+    ParseLimitsInInvariantCulture = true,
+    ConvertValueInInvariantCulture = true,
+    ErrorMessage = "InvalidEstimatedValue")]
+decimal EstimatedValue
+```
+
+##### Registro de commits del Sprint 4
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| livva-web-application | develop | e2524e9 | style(i18n): normalize locale files formatting | Normalización del formato de los archivos de idiomas. | 2026-11-25 |
+| livva-web-application | feature/legal-links | 4d80691 | feat(shared): add terms and privacy links to the application footer | Enlaces a Términos y Condiciones y Política de Privacidad desde el footer. | 2026-11-25 |
+| livva-web-application | develop | 39d3e24 | Merge branch 'feature/legal-links' into develop | Integración de los enlaces legales. | 2026-11-25 |
+| livva-web-application | feature/life-indemnities | a006f43 | feat(claims-indemnities): add life insurance indemnity requests | Registro de indemnizaciones de seguro de vida y consulta de su historial de estados (US-29, US-30). | 2026-11-25 |
+| livva-web-application | develop | be00ab7 | Merge branch 'feature/life-indemnities' into develop | Integración del módulo de indemnizaciones. | 2026-11-25 |
+| livva-web-application | feature/insurance-comparison | 2947d27 | feat(insurance-offering): add insurance catalog with product comparison | Catálogo de seguros, comparación de hasta tres productos, glosario y solicitud directa (US-35). | 2026-11-25 |
+| livva-web-application | develop | c172492 | Merge branch 'feature/insurance-comparison' into develop | Integración del catálogo y comparador de seguros. | 2026-11-25 |
+| livva-web-application | feature/session-error-handling | f6238db | feat(shared): close expired sessions and explain why on the sign-in page | Cierre de sesión ante respuestas 401 y mensaje de sesión expirada. | 2026-11-25 |
+| livva-web-application | develop | 859b067 | Merge branch 'feature/session-error-handling' into develop | Integración del manejo de sesiones expiradas. | 2026-11-25 |
+| livva-web-application | feature/accessibility-improvements | 41d078b | feat(shared): improve keyboard and screen reader accessibility | Enlace para saltar al contenido, foco visible y etiquetas ARIA traducidas. | 2026-11-25 |
+| livva-web-application | develop | 54b2e28 | Merge branch 'feature/accessibility-improvements' into develop | Integración de las mejoras de accesibilidad. | 2026-11-25 |
+| livva-web-application | feature/api-error-details | 7e2feeb | feat(shared): show the reason returned by the API when a change is rejected | Envío de `Accept-Language` y notificación con el motivo devuelto por la API. | 2026-11-25 |
+| livva-web-application | develop | 1af4805 | Merge branch 'feature/api-error-details' into develop | Integración del manejo de errores de la API. | 2026-11-25 |
+| livva-web-application | bugfix/optional-dates | d352d30 | fix: show a dash for missing dates instead of breaking navigation | Corrección de la navegación bloqueada en la vista de beneficiarios. | 2026-11-25 |
+| livva-web-application | develop | f3556c2 | Merge branch 'bugfix/optional-dates' into develop | Integración de la corrección de fechas opcionales. | 2026-11-25 |
+| livva-web-application | feature/demo-insurer-review | 87f304f | feat(insurance-offering): simulate the insurer review in demonstration mode | Aprobación automática de solicitudes, emisión de póliza y notificación en modo demostración. | 2026-11-25 |
+| livva-web-application | develop | 79a0e93 | Merge branch 'feature/demo-insurer-review' into develop | Integración del modo demostración. | 2026-11-25 |
+| livva-web-services | hotfix/1.0.4 | 0286fd3 | fix: parse decimal range limits with the invariant culture | Corrección del error 500 al registrar vehículos con cultura en español, prueba de regresión y CHANGELOG. | 2026-11-25 |
+| livva-web-services | main | f5cda1d | Merge branch 'hotfix/1.0.4' into main | Publicación de la versión 1.0.4 (tag `v1.0.4`). | 2026-11-25 |
+| livva-web-services | develop | d732fc9 | Merge branch 'hotfix/1.0.4' into develop | Integración del hotfix 1.0.4 en `develop`. | 2026-11-25 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se presentan las capturas de las funcionalidades implementadas durante el Sprint 4, ejecutadas sobre la versión de la Web Application integrada en la rama `develop`.
+
+##### Catálogo y comparación de seguros (US-35)
+
+El catálogo muestra los productos activos de seguro vehicular y de vida, con su aseguradora, prima y cobertura.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-Vehicle.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-Life.png" width="900px" />
+
+El usuario selecciona hasta tres productos del mismo tipo y los compara en una tabla. Las etiquetas destacan la prima más baja, la mayor cobertura y la mejor relación entre cobertura y prima.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Compare-Selection.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Compare-Dialog.png" width="900px" />
+
+##### Solicitud de seguro, aprobación y póliza
+
+Desde el catálogo se abre el formulario de solicitud con el producto ya seleccionado.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Application-From-Catalog.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Application-Sent.png" width="900px" />
+
+En modo demostración, cinco segundos después la solicitud se aprueba, se emite la póliza activa y el usuario recibe una notificación.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Demo-Approved.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Notification-Approved.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Policies.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Life-Applications.png" width="900px" />
+
+##### Indemnizaciones de seguro de vida (US-29, US-30)
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-List.png" width="900px" />
+
+El formulario valida la póliza, el beneficiario, la fecha y el motivo antes de enviar la solicitud.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-Form.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-History.png" width="900px" />
+
+##### Beneficiarios
+
+La vista de beneficiarios muestra un guion cuando un beneficiario no tiene fecha de nacimiento y la navegación hacia otras vistas funciona con normalidad.
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Beneficiaries.png" width="900px" />
+
+##### Sesión expirada
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Session-Expired.png" width="900px" />
+
+##### Internacionalización
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Catalog-En.png" width="900px" />
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Indemnity-List-En.png" width="900px" />
+
+##### Términos y privacidad
+
+<img src="assets/Sprint4-Execution-Evidence/Sprint4-Footer-Legal.png" width="900px" />
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 no se agregaron nuevos endpoints a los Web Services. Las nuevas funcionalidades de la Web Application consumen los endpoints implementados en el Sprint 3, documentados con OpenAPI y Scalar. La siguiente tabla resume los endpoints utilizados por las funcionalidades del Sprint 4.
+
+| Endpoint | Método | Funcionalidad del Sprint 4 | Parámetros / cuerpo | Respuestas |
+|---|---|---|---|---|
+| `/api/v1/insurance-products` | GET | Catálogo y comparador de seguros | — | 200 |
+| `/api/v1/insurers` | GET | Nombre de la aseguradora en el catálogo y la comparación | — | 200 |
+| `/api/v1/insurance-applications` | POST | Registro de la solicitud desde el catálogo | `userId`, `productId`, `requestedCoverage` | 201, 400 |
+| `/api/v1/vehicle-insurance-applications` | POST | Detalle de la solicitud vehicular (vehículo asegurado) | `applicationId`, `vehicleId` | 201, 400 |
+| `/api/v1/life-insurance-applications` | POST | Detalle de la solicitud de seguro de vida | `applicationId` | 201, 400 |
+| `/api/v1/insurance-applications/{applicationId}` | PATCH | Cambio de estado a `under_review` y `approved` en modo demostración | `status` | 200, 400, 404, 409 |
+| `/api/v1/policies` | POST | Emisión de la póliza de la solicitud aprobada | `userId`, `applicationId`, `policyNumber`, `insuranceType`, `startDate`, `expirationDate`, `premiumAmount`, `coverageAmount` | 201, 400 |
+| `/api/v1/notifications` | POST | Notificación de solicitud aprobada | `userId`, `type`, `policyId`, `policyNumber` | 201, 400 |
+| `/api/v1/indemnity-requests` | POST | Registro de una solicitud de indemnización | `policyId`, `beneficiaryId`, `requestDate`, `description`, `requestedAmount` | 201, 400 |
+| `/api/v1/indemnity-requests` | GET | Listado de indemnizaciones | `policyId` o `beneficiaryId` | 200 |
+| `/api/v1/indemnity-requests/{requestId}` | GET | Detalle e historial de estados de una indemnización | `requestId` | 200, 404 |
+| `/api/v1/vehicles` | POST | Registro de vehículos (corrección 1.0.4) | `userId`, `licensePlate`, `brand`, `model`, `manufactureYear`, `estimatedValue` | 201, 400 |
+
+Además, todas las respuestas de error de la API usan el formato ProblemDetails y se traducen según el encabezado `Accept-Language` que ahora envía la Web Application. Esto permite mostrar al usuario el motivo exacto del rechazo en su idioma.
+
+La documentación interactiva está disponible en Scalar: https://livva-web-services-production.up.railway.app/scalar
+
+
+##### Indemnity Requests
+
+Se documentaron mediante OpenAPI y Scalar los servicios RESTful correspondientes a la gestión de solicitudes de indemnización de seguros de vida. Estos servicios permiten consultar las solicitudes registradas, crear nuevas solicitudes, acceder a su información detallada y actualizar sus estados, incluyendo el historial de cambios.
+
+**GET /api/v1/indemnity-requests**
+
+Permite consultar las solicitudes de indemnización mediante los parámetros de filtrado correspondientes a la póliza o al beneficiario.
+
+![Get Indemnity Requests](assets/Sprint4-Execution-Evidence/sprint4-scalar-GetIndemnityRequests.jpeg)
+
+**POST /api/v1/indemnity-requests**
+
+Permite registrar una nueva solicitud de indemnización asociada a una póliza de seguro de vida y a un beneficiario.
+
+![Create Indemnity Request](assets/Sprint4-Execution-Evidence/sprint4-scalar-CreateIndemnityRequest.jpeg)
+
+**GET /api/v1/indemnity-requests/{requestId}**
+
+Permite consultar la información detallada de una solicitud de indemnización, incluyendo su estado actual y el historial de cambios.
+
+![Get Indemnity Request](assets/Sprint4-Execution-Evidence/sprint4-scalar-GetIndemnityRequest.jpeg)
+
+**PATCH /api/v1/indemnity-requests/{requestId}**
+
+Permite actualizar el estado de una solicitud de indemnización e incorporar un comentario asociado al cambio realizado.
+
+![Change Indemnity Request Status](assets/Sprint4-Execution-Evidence/sprint4-scalar-ChangeIndemnityStatus.jpeg)
+
+##### Insurance Application Status Management
+
+Se documentó el servicio RESTful encargado de actualizar el estado de las solicitudes de seguros, especificando los parámetros requeridos, la estructura del cuerpo de la solicitud y los códigos de respuesta asociados a las reglas de negocio.
+
+**PATCH /api/v1/insurance-applications/{applicationId}**
+
+Permite actualizar el estado de una solicitud de seguro mediante su identificador, considerando las validaciones y transiciones de estado establecidas por el dominio de negocio.
+
+![Change Insurance Application Status](assets/Sprint4-Execution-Evidence/sprint4-scalar-ChangeInsuranceApplicationStatus.jpeg)
+
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+La solución de Livva Care se mantiene desplegada en tres entornos:
+
+| Producto | Plataforma | URL | Versión |
+|---|---|---|---|
+| Landing Page | GitHub Pages | https://upc-pre-202620-1asi0730-8168-livva-care.github.io/livva-landing-page/ | 3.0.1 |
+| Web Application | Firebase Hosting | https://livva-web-application.web.app | 2.0.1 (pendiente la publicación de 2.1.0) |
+| Web Services | Railway | https://livva-web-services-production.up.railway.app | 1.0.4 |
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, el equipo trabajó sobre los repositorios de la organización en GitHub siguiendo GitFlow y Conventional Commits. Las responsabilidades se distribuyeron según la matriz Leadership-and-Collaboration presentada en la sección 5.2.4.2.
+
+| Team Member | GitHub Username | Actividades y responsabilidades |
+|---|---|---|
+| Paredes Chavez, Carlos Augusto | CarlossUPC | Planificación y organización de las actividades del Sprint 4. Elaboración y consolidación de las evidencias del Project Report. Organización y registro de las entrevistas de validación. Revisión final del informe. Preparación de la presentación final del proyecto. Despliegue de los componentes. |
+| Torres Diaz, Rolando Andre | ROLO194 | Corrección de errores de validación decimal según la configuración regional. Revisión de los mecanismos de autenticación y autorización. Verificación de la integración entre Web Services, Web Application y MySQL. Actualización de la documentación de servicios mediante OpenAPI y Scalar. Gestión de versiones, CHANGELOG y despliegue en Railway. |
+| Cespedes Lezcano, Carlos Gabriel | Leikop | Implementación del catálogo y comparador de productos de seguros. Implementación del módulo de indemnizaciones de seguros de vida. Implementación del flujo de aprobación de solicitudes en modo demostración. Integración de solicitudes, pólizas y notificaciones. Corrección de errores en el módulo de beneficiarios. Mejoras de internacionalización, accesibilidad y gestión de sesiones. Integración y despliegue de la versión final de la Web Application. |
+| Rivera Aguilar, Scarlet Josefina | scarletriveraaguilar-spec | Elaboración y edición del video About-the-Product. Elaboración y edición del video About-the-Team. Publicación e integración de los videos en la Landing Page. Ejecución de pruebas funcionales y de experiencia de usuario. |
+
+# 5.3. Validation Interviews
+
+## 5.3.1. Diseño de Entrevistas
+
+**Objetivo.** Validar que las funcionalidades implementadas en Livva Care permiten a los usuarios consultar, comparar y gestionar seguros vehiculares y de vida.
+Asimismo, conocer la facilidad de navegación, comprensión de la información y utilidad de las funcionalidades, identificando dificultades y oportunidades de mejora durante la interacción con la plataforma.
+
+**Participantes.** Se consideran dos segmentos objetivo, con tres participantes registrados por cada uno:
+
+- **Segmento 1 – Propietarios de vehículos:** personas que cuentan con un vehículo y tienen interés en consultar o gestionar seguros vehiculares.
+- **Segmento 2 – Personas interesadas en seguros de vida:** personas que cuentan con un seguro de vida o que han considerado adquirir uno.
+
+**Modalidad.** Se realizaron entrevistas individuales en las que los participantes interactuaron con la plataforma Livva Care, mientras un integrante del equipo formuló las preguntas y registró sus respuestas. Las sesiones fueron grabadas para documentar sus experiencias y comentarios.
+
+**Estructura de las entrevistas.**
+
+| Bloque | Contenido |
+|---|---|
+| Presentación | Presentación del equipo, explicación del propósito de la entrevista y solicitud de autorización para grabar. |
+| Perfil | Registro de nombres, edad, distrito, ocupación y relación del participante con el segmento objetivo. |
+| Interacción | Exploración de las funcionalidades de Livva correspondientes al segmento. |
+| Preguntas | Preguntas generales y específicas sobre la experiencia de uso. |
+| Cierre | Agradecimiento y recopilación de comentarios finales. |
+
+**Escenarios por segmento.**
+
+| Segmento | Escenario | Funcionalidades evaluadas |
+|---|---|---|
+| Propietarios de vehículos | Explorar la plataforma y consultar alternativas de seguros. | Landing Page, catálogo y comparador de seguros vehiculares. |
+| Propietarios de vehículos | Registrar un vehículo y consultar su información. | Registro y gestión de vehículos. |
+| Propietarios de vehículos | Revisar pólizas y opciones relacionadas con siniestros. | Gestión de pólizas y siniestros. |
+| Personas interesadas en seguros de vida | Explorar la plataforma y consultar alternativas disponibles. | Landing Page, catálogo y comparador de seguros de vida. |
+| Personas interesadas en seguros de vida | Revisar el proceso de solicitud y la información de beneficiarios. | Solicitudes y gestión de beneficiarios. |
+| Personas interesadas en seguros de vida | Consultar pólizas y opciones de indemnizaciones. | Gestión de pólizas e indemnizaciones. |
+
+**Preguntas generales sobre el producto**
+
+Se consideran las siguientes diez preguntas para conocer la experiencia general de los participantes:
 
 1. Luego de utilizar Livva, ¿cuál fue tu primera impresión de la plataforma?
 2. ¿Te resultó fácil entender para qué sirve Livva y qué acciones puedes realizar dentro de ella?
@@ -4185,9 +4486,9 @@ Estas preguntas están dirigidas a todos los participantes y buscan conocer su p
 9. ¿Utilizarías una plataforma como Livva para realizar consultas o gestionar tus seguros? ¿Por qué?
 10. ¿Qué cambio o mejora realizarías para que la experiencia con Livva sea mejor?
 
-#### Preguntas para propietarios de vehículos
+**Preguntas específicas por segmento**
 
-Las siguientes preguntas permiten evaluar las funcionalidades relacionadas con seguros vehiculares, registro de vehículos, gestión de pólizas y seguimiento de siniestros.
+**Segmento 1 – Propietarios de vehículos**
 
 1. ¿Te resultó sencillo encontrar las opciones relacionadas con seguros vehiculares?
 2. ¿La información presentada te ayudaría a tomar una decisión al momento de solicitar un seguro para tu vehículo?
@@ -4195,120 +4496,152 @@ Las siguientes preguntas permiten evaluar las funcionalidades relacionadas con s
 4. ¿Consideras útil poder visualizar y gestionar tus pólizas desde una misma plataforma?
 5. ¿Te resultaría útil poder registrar y consultar el estado de un siniestro vehicular desde Livva?
 
-#### Preguntas para personas interesadas en seguros de vida
+**Segmento 2 – Personas interesadas en seguros de vida**
 
-Estas preguntas están orientadas a evaluar la comprensión de los productos de seguros de vida, el proceso de solicitud y la administración de beneficiarios.
+1. ¿Cómo buscarías un seguro de vida que se adapte a tus necesidades?
+2. ¿Qué información considerarías más importante al momento de elegir un seguro de vida?
+3. ¿Qué tan útil te resulta conocer las coberturas y beneficios antes de contratarlo?
+4. ¿Qué tan fácil te resulta comprender las condiciones de una póliza de seguro de vida?
+5. ¿Cómo te gustaría consultar el estado de una solicitud o gestionar a tus beneficiarios?
 
-1. ¿Te resultó sencillo encontrar las opciones relacionadas con seguros de vida?
-2. ¿La información mostrada sobre los seguros de vida te pareció suficiente para comprender las alternativas disponibles?
-3. ¿El proceso para realizar una solicitud de seguro de vida te pareció fácil de entender?
-4. ¿Consideras útil poder registrar y gestionar información de beneficiarios dentro de la plataforma?
-5. ¿Qué información adicional necesitarías antes de decidir solicitar un seguro de vida mediante Livva?
+**Cierre de las entrevistas**
 
-#### Procedimiento de validación
+Al finalizar cada entrevista, se agradeció la participación del entrevistado y se recogieron sus comentarios finales sobre la experiencia de uso de Livva Care. La información obtenida permitió identificar aspectos positivos, dificultades y oportunidades de mejora para la plataforma.
 
-El proceso de validación contempla la participación de entre tres y cinco representantes de cada segmento objetivo. Durante las sesiones, los participantes interactuarán con las funcionalidades disponibles en la plataforma y posteriormente responderán las preguntas generales y específicas correspondientes a su segmento.
+## 5.3.2. Registro de Entrevistas
 
-Las entrevistas serán registradas en video, permitiendo documentar las principales opiniones, dificultades y recomendaciones identificadas durante la interacción.
+Se realizaron seis entrevistas individuales para conocer las opiniones y experiencias de los participantes durante la interacción con Livva Care. A continuación, se presentan los datos de cada participante y la evidencia correspondiente.
 
-La información recopilada servirá como base para el análisis de resultados y la elaboración de las evaluaciones heurísticas de usabilidad, arquitectura de información y diseño inclusivo.
+### Segmento 1: Propietarios de vehículos
 
-Los registros y resultados obtenidos serán presentados en las secciones 5.3.2. Registro de Entrevistas y 5.3.3. Evaluaciones según heurísticas.
+#### Entrevista 1: Rivaldo Muñoz
 
-
-
-### 5.3.2. Registro de Entrevistas
-
-Durante el Sprint 3, Livva Care contempla la realización de entrevistas de validación dirigidas a los segmentos objetivo de la plataforma, con el propósito de recopilar opiniones y observaciones sobre la experiencia de usuario de la Landing Page y la Web Application.
-
-Estas entrevistas permitirán evaluar aspectos relacionados con la facilidad de navegación, claridad de la información, comprensión de los formularios y utilidad de las funcionalidades disponibles. Asimismo, permitirán identificar posibles dificultades y oportunidades de mejora para las siguientes etapas de desarrollo.
-
-El proceso considera la participación de entre tres y cinco representantes de cada segmento objetivo, quienes interactuarán con Livva antes de responder las preguntas establecidas en la sección 5.3.1.
-
-Las entrevistas serán registradas en video y sus resultados se documentarán mediante fichas individuales, capturas representativas y resúmenes de las principales observaciones realizadas por los participantes.
-
-#### Segmento 1: Propietarios de vehículos
-
-Este segmento comprende personas que poseen vehículos particulares y tienen interés en consultar, contratar o administrar seguros vehiculares.
-
-Las entrevistas estarán orientadas a evaluar la experiencia de los usuarios al explorar los productos de seguros, registrar vehículos, consultar pólizas y utilizar las funcionalidades relacionadas con la gestión de seguros vehiculares.
-
-
-##### Entrevista de Validación N.º 1
-
-| Campo | Información |
+| Campo | Detalle |
 |---|---|
-| Nombre | Carlos |
-| Segmento objetivo | Propietarios de vehículos |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:03:55 |
-| Duración | 00:05:39 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
+| Nombres y apellidos | Rivaldo Muñoz |
+| Edad | 25 años |
+| Distrito | Ate |
+| Ocupación | Practicante de redes |
+| Timing de inicio | 00:00 |
+| Duración | 06:04 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Rivaldo](assets/md-images-interviews/Rivaldo.png) |
+| **Resumen** | **Lo más valorado:** La organización de la plataforma, la facilidad de navegación y la posibilidad de consultar información de seguros desde un mismo lugar. **Lo menos valorado:** Algunos términos sobre coberturas y condiciones necesitan explicaciones adicionales. **Comentarios sobre la experiencia:** Sugirió incorporar notificaciones sobre vencimientos y renovaciones de pólizas, así como una comparación más detallada de las coberturas. |
 
-**Figura: Entrevista de validación N.º 1.**
+#### Entrevista 2: Marco Lazo
 
-**Resumen de la entrevista:**
-
-Durante la entrevista, el participante destacó que Livva Care presenta una interfaz moderna, limpia e intuitiva, con información organizada y un lenguaje comprensible. Señaló que la plataforma facilita la consulta, cotización y gestión de seguros desde un mismo entorno digital, evitando depender constantemente de asesores o de documentos dispersos.
-
-En relación con los seguros vehiculares, consideró que las opciones se encuentran ubicadas de manera accesible y que la información sobre coberturas permite evaluar alternativas según las necesidades del conductor. También destacó la sencillez del registro de vehículos mediante datos como placa, marca, modelo y año. Asimismo, valoró la posibilidad de consultar pólizas desde un solo lugar, especialmente ante situaciones de emergencia.
-
-Una de las funcionalidades que consideró más relevantes fue el registro y seguimiento de siniestros vehiculares, debido a que permitiría reportar incidentes, adjuntar evidencias y consultar el estado de atención. Como oportunidades de mejora, propuso incorporar un chat de soporte o asistente virtual, una calculadora rápida de precios, recordatorios automáticos de renovaciones y pagos, y una guía interactiva para nuevos usuarios. También sugirió facilitar el retorno al panel principal y la ubicación de consultas anteriores.
-
-En general, manifestó una valoración favorable de Livva Care y expresó su disposición a utilizarla por la autonomía, rapidez y centralización de información que ofrece.
-
-
-
-##### Entrevista de Validación N.º 2
-
-| Campo | Información |
+| Campo | Detalle |
 |---|---|
-| Nombre | Gabriel |
-| Segmento objetivo | Propietarios de vehículos |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:09:43 |
-| Duración | 00:05:59 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
+| Nombres y apellidos | Marco Lazo |
+| Edad | 23 años |
+| Distrito | Surquillo |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 06:04 |
+| Duración | 06:25 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Marco](assets/md-images-interviews/Marco.png) |
+| **Resumen** | **Lo más valorado:** La facilidad para encontrar las opciones disponibles y consultar información desde una misma plataforma. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse con palabras más sencillas. **Comentarios sobre la experiencia:** Consideró que el proceso de consulta y solicitud es directo y que sería útil visualizar los precios, coberturas y restricciones de cada alternativa. |
 
-**Figura: Entrevista de validación N.º 2.**
+#### Entrevista 3: Carlos Mendoza
 
-**Resumen de la entrevista:**
-
-Durante la entrevista, el participante expresó una impresión positiva de Livva Care, describiéndola como una plataforma moderna, ordenada y con opciones claramente organizadas. Destacó que la navegación resulta intuitiva y que es posible encontrar las principales funcionalidades sin mayores dificultades. Asimismo, valoró la centralización de información sobre seguros, ya que evita consultar diferentes páginas o documentos.
-
-Respecto a la experiencia de usuario, consideró que los formularios y las opciones principales son comprensibles, aunque recomendó mejorar la visibilidad de algunos botones e incorporar explicaciones adicionales en determinados campos. También señaló que sería conveniente aclarar ciertos términos relacionados con las coberturas y condiciones de los seguros.
-
-En cuanto a los seguros vehiculares, indicó que pudo localizar fácilmente las opciones disponibles y comprender el proceso de registro y consulta de vehículos. Consideró especialmente útil la posibilidad de administrar pólizas desde una misma plataforma, consultar sus condiciones y fechas de vencimiento, así como realizar el seguimiento de siniestros sin recurrir constantemente a otros canales de atención.
-
-Como principales recomendaciones, propuso incorporar notificaciones sobre vencimientos y renovaciones, además de ofrecer una comparación más detallada de coberturas y exclusiones. En general, manifestó disposición a utilizar Livva Care por la facilidad de consulta, la organización de la información y las posibilidades de seguimiento que ofrece.
-
-#### Segmento 2: Personas interesadas en seguros de vida
-
-Este segmento comprende personas interesadas en conocer, solicitar o gestionar seguros de vida, considerando aspectos relacionados con la protección financiera personal y familiar.
-
-Las entrevistas estarán enfocadas en evaluar la comprensión de los productos disponibles, la facilidad del proceso de solicitud, la gestión de beneficiarios y la claridad de la información presentada por Livva.
-
-
-##### Entrevista de Validación N.º 3
-
-| Campo | Información |
+| Campo | Detalle |
 |---|---|
-| Nombre y apellidos | Azul Delgado Sánchez |
-| Segmento objetivo | Personas interesadas en seguros de vida |
-| Fecha de entrevista | 10/11/2026 |
-| Inicio en el video | 00:00:02 |
-| Duración | 00:03:43 |
-| URL del video | https://www.youtube.com/watch?v=6Dhgr-UBAc0 |
+| Nombres y apellidos | Carlos Mendoza |
+| Edad | 52 años |
+| Distrito | San Juan de Lurigancho |
+| Ocupación | Taxista |
+| Timing de inicio | 12:29 |
+| Duración | 05:49 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Carlos](assets/md-images-interviews/Carlos.png) |
+| **Resumen** | **Lo más valorado:** La posibilidad de comparar seguros, consultar información del vehículo y mantener las pólizas centralizadas. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre precios y coberturas. **Comentarios sobre la experiencia:** Indicó que el registro del vehículo le pareció sencillo y que sería útil realizar el seguimiento de los siniestros desde la plataforma. |
 
-**Figura: Entrevista de validación N.º 1.**
+### Segmento 2: Personas interesadas en seguros de vida
 
-**Resumen de la entrevista:**
+#### Entrevista 1: Fernando Sánchez
 
-Durante la entrevista, el participante manifestó una impresión positiva de Livva Care, destacando su diseño agradable, la organización de las secciones y la facilidad para comprender las principales funcionalidades. Consideró que la plataforma permite consultar información y realizar gestiones relacionadas con seguros de manera práctica, aunque señaló que algunas opciones podrían ser más fáciles de localizar.
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Fernando Sánchez |
+| Edad | 22 años |
+| Distrito | Independencia |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 18:18 |
+| Duración | 07:11 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Fernando](assets/md-images-interviews/Fernando.png) |
+| **Resumen** | **Lo más valorado:** La facilidad para encontrar seguros de vida, revisar alternativas y gestionar información de beneficiarios. **Lo menos valorado:** Algunos términos relacionados con los seguros podrían explicarse de manera más sencilla. **Comentarios sobre la experiencia:** Consideró que el proceso de solicitud es directo y señaló que necesitaría conocer los precios mensuales, las coberturas y las restricciones antes de elegir un seguro. |
 
-Respecto a los seguros de vida, indicó que pudo identificar las alternativas disponibles y comprender el proceso de solicitud sin mayores dificultades. Asimismo, valoró positivamente la posibilidad de registrar y administrar beneficiarios, ya que facilita mantener organizada y actualizada su información.
+#### Entrevista 2: Ricardo Salazar
 
-Como oportunidades de mejora, recomendó incorporar una funcionalidad para comparar seguros y ampliar la información presentada sobre los beneficios de cada alternativa. También señaló la importancia de mostrar claramente los precios, las coberturas y las condiciones antes de solicitar un seguro de vida. En general, expresó disposición a utilizar Livva Care por la facilidad de acceso a la información y el ahorro de tiempo que podría ofrecer.
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Ricardo Salazar |
+| Edad | 23 años |
+| Distrito | Los Olivos |
+| Ocupación | Estudiante universitario |
+| Timing de inicio | 25:29 |
+| Duración | 05:29 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Ricardo](assets/md-images-interviews/Ricardo.png) |
+| **Resumen** | **Lo más valorado:** La consulta de pólizas y la posibilidad de revisar el estado de las indemnizaciones. **Lo menos valorado:** Al inicio necesitó explorar el menú para familiarizarse con las opciones y tuvo dudas sobre la información que debía ingresar en una solicitud de indemnización. **Comentarios sobre la experiencia:** Sugirió incorporar instrucciones en los formularios y una sección de ayuda con respuestas a preguntas frecuentes. |
+
+
+#### Entrevista 3: Azul Delgado
+
+| Campo | Detalle |
+|---|---|
+| Nombres y apellidos | Azul Delgado |
+| Edad | 23 años |
+| Distrito | Santiago de Surco |
+| Ocupación | Estudiante universitaria |
+| Timing de inicio | 30:58 |
+| Duración | 03:50 |
+| URL | https://acortar.link/KhMC1l |
+| Screenshot | ![Entrevista Azul](assets/md-images-interviews/Azul.png) |
+| **Resumen** | **Lo más valorado:** El diseño ordenado, la facilidad de navegación y la posibilidad de comparar diferentes seguros de vida. **Lo menos valorado:** Consideró conveniente contar con información más detallada sobre las alternativas disponibles. **Comentarios sobre la experiencia:** Indicó que el proceso de solicitud le pareció sencillo y que sería útil conocer los precios, las coberturas y los beneficios de cada seguro antes de tomar una decisión. |
+
+## 5.3.3. Análisis de entrevistas
+
+El análisis se realizó agrupando las respuestas de los participantes de los dos segmentos objetivo de Livva Care. Se identificaron aspectos relacionados con la navegación, la comprensión de la información, la utilidad de las funcionalidades y las oportunidades de mejora señaladas durante las entrevistas.
+
+**Segmento 1: Propietarios de vehículos**
+
+| Aspecto evaluado | Hallazgos | Entrevistas que lo mencionan |
+|---|---|---|
+| Navegación y diseño | Los participantes destacaron la organización de las secciones y la facilidad para identificar las opciones principales. | Rivaldo, Marco y Carlos |
+| Consulta y comparación de seguros | Se valoró la posibilidad de consultar alternativas desde una misma plataforma. También se señaló la importancia de mostrar información más detallada sobre precios, coberturas y condiciones. | Rivaldo, Marco y Carlos |
+| Registro y gestión de vehículos | Se identificó una experiencia sencilla al revisar o registrar información relacionada con el vehículo. | Carlos |
+| Pólizas y siniestros | Se consideró útil mantener las pólizas centralizadas y poder consultar el estado de los siniestros. | Rivaldo y Carlos |
+| Oportunidades de mejora | Se sugirió incorporar explicaciones adicionales, notificaciones de vencimiento y mayor detalle sobre las coberturas y precios. | Rivaldo, Marco y Carlos |
+
+**Segmento 2: Personas interesadas en seguros de vida**
+
+| Aspecto evaluado | Hallazgos | Entrevistas que lo mencionan |
+|---|---|---|
+| Navegación y diseño | Los participantes encontraron las opciones principales y destacaron la organización de la plataforma. Sin embargo, se mencionó la necesidad de familiarizarse con algunas secciones. | Fernando, Ricardo y Azul |
+| Consulta de seguros de vida | Se valoró la posibilidad de revisar distintas alternativas. También se señaló la importancia de contar con información más detallada sobre precios, coberturas y restricciones. | Fernando y Azul |
+| Solicitudes y beneficiarios | Se consideró útil gestionar la información de beneficiarios y se describió el proceso de solicitud como sencillo de comprender. | Fernando y Azul |
+| Pólizas e indemnizaciones | Se destacó la utilidad de consultar pólizas y revisar el estado de las indemnizaciones. | Ricardo |
+| Oportunidades de mejora | Se propuso agregar explicaciones en las secciones más complejas, instrucciones en los formularios y una sección de ayuda con preguntas frecuentes. | Fernando y Ricardo |
+
+**Características comunes identificadas en las entrevistas**
+
+| Característica identificada | Hallazgo |
+|---|---|
+| Facilidad de navegación | Se destacó la organización de las opciones y la posibilidad de encontrar las principales secciones de la plataforma. |
+| Información de seguros | Se identificó la necesidad de explicar con mayor detalle los precios, las coberturas, las condiciones y las restricciones. |
+| Comparación de alternativas | Se valoró poder consultar diferentes opciones de seguros desde una misma plataforma. |
+| Centralización de información | Se reconoció la utilidad de reunir información relacionada con seguros, pólizas y gestiones en un solo lugar. |
+| Orientación al usuario | Se identificó la oportunidad de incorporar instrucciones, explicaciones adicionales y una sección de ayuda para facilitar el uso de determinadas funcionalidades. |
+
+**Conclusiones**
+
+1. Las entrevistas permitieron identificar una percepción favorable sobre la organización y navegación de Livva Care, especialmente por la posibilidad de consultar información de seguros desde una misma plataforma.
+2. En el segmento de propietarios de vehículos, se destacó la utilidad de comparar alternativas, consultar información del vehículo y mantener las pólizas centralizadas. También se identificó la oportunidad de mejorar el detalle de las coberturas y agregar notificaciones sobre vencimientos.
+3. En el segmento de personas interesadas en seguros de vida, se valoró la consulta de alternativas y la gestión de información de beneficiarios. Asimismo, se identificó la necesidad de brindar mayor orientación durante las solicitudes y consultas de indemnizaciones.
+4. Como oportunidad de mejora general, se considera conveniente reforzar las explicaciones de los términos relacionados con seguros, presentar información más detallada sobre precios y coberturas e incorporar ayudas dentro de los formularios y secciones de la plataforma.
+
 
 
 ### 5.3.3. Evaluaciones según heurísticas
@@ -4352,42 +4685,71 @@ En general, los hallazgos identificados presentan niveles de severidad bajos y m
 
 ## 5.4. Video About-the-Product
 
-[About The Product](https://www.youtube.com/watch?v=L4VcMQOwVsE)
+El video About-the-Product presenta la propuesta de valor de Livva Care, explicando el modelo de negocio, las principales características y los beneficios que ofrece la plataforma. Está dirigido a los visitantes del Landing Page y a los usuarios de las aplicaciones, permitiéndoles conocer las funcionalidades disponibles y cómo estas facilitan la consulta, comparación y gestión de seguros vehiculares y de vida.
+
+El contenido tiene una orientación promocional y muestra algunas interacciones con los productos digitales, destacando su utilidad para los dos segmentos objetivo. Asimismo, incorpora opiniones de usuarios pertenecientes a ambos segmentos, quienes comparten sus impresiones sobre la experiencia con Livva Care.
+
+**Evidencia del video**
+
+![About the Product](assets/md-images-product-design/product.png).
+
+**Enlaces del video:**
+
+- **Microsoft Stream:** https://acortar.link/i9W57N
+- **YouTube:** https://youtu.be/OZzq8wRVZSo
+
+**Duración:** 00:02:36 (2 minutos y 36 segundos).
+
+
 ## Video About-the-Team
 
-[About The Team](https://youtu.be/JtCnvOS_e-k)
+El video About-the-Team presenta el proceso de trabajo realizado por el equipo durante el desarrollo de Livva Care. Se muestran escenas e imágenes de las sesiones de trabajo, evidenciando la colaboración, organización y participación de los integrantes en las diferentes actividades del proyecto.
+
+Asimismo, cada integrante comparte su testimonio ante cámara, explicando las actividades que realizó, los logros relacionados con el Student Outcome y las competencias desarrolladas durante el proyecto.
+
+**Pauta de secuencias del video:**
+
+| Sección | Contenido | Timing de inicio |
+|---|---|---|
+| Presentación del equipo | Presentación de los integrantes de la startup. | 00:00:00 |
+| Proceso de trabajo | Evidencias de las sesiones de trabajo y colaboración del equipo. | 00:00:35 |
+| Testimonios de los integrantes | Testimonios individuales sobre las actividades realizadas durante el proyecto. | 00:01:20 |
+| Student Outcome | Explicación de los logros y competencias desarrolladas por los integrantes. | 00:04:45 |
+| Cierre | Reflexión final del equipo sobre el trabajo realizado. | 00:05:15 |
+
+**Cuadro representativo del video:**
+
+![Video About the Team](assets/md-images-product-design/team.png)
+
+**Enlaces del video:**
+
+- **Microsoft Stream:** [Ver video About-the-Team](https://acortar.link/fctn4R)
+- **YouTube:** [Ver video About-the-Team](https://youtu.be/sYFy6cERWR8)
+
+**Duración:** 00:05:39 (5 minutos y 39 segundos).
+
 
 ## Conclusiones
 
-Durante la AV2 se consolidó una versión más completa e integrada de Livva, incorporando la Landing Page, la Web Application, los Web Services y una base de datos persistente. La solución permite gestionar usuarios, vehículos, solicitudes de seguros vehiculares y de vida, pólizas, renovaciones, beneficiarios, siniestros, notificaciones y suscripciones dentro de una arquitectura distribuida.
+Livva Care cierra el ciclo de vida del proyecto con una solución integrada y desplegada, compuesta por una Landing Page, una Web Application y unos RESTful Web Services con persistencia en MySQL. La plataforma permite a los usuarios registrar vehículos, comparar y solicitar seguros vehiculares y de vida, consultar sus pólizas, gestionar beneficiarios, reportar siniestros, solicitar indemnizaciones, recibir notificaciones y administrar su suscripción con pagos mediante Mercado Pago.
 
-El desarrollo del Sprint 3 permitió evolucionar desde una solución apoyada en servicios simulados hacia una arquitectura basada en ASP.NET Core, Entity Framework Core y MySQL, manteniendo la separación por responsabilidades y Bounded Contexts. Asimismo, la integración entre frontend y backend permitió validar los principales flujos de negocio mediante servicios REST.
+El Sprint 4 permitió responder directamente a los resultados de las entrevistas de validación y de la evaluación heurística. El catálogo y comparador de seguros (US-35) atiende la necesidad de comparar coberturas y precios en un solo lugar, mientras que la gestión de indemnizaciones completa el flujo de los seguros de vida. Las mejoras en el manejo de errores, la expiración de sesiones, la accesibilidad y la internacionalización elevaron la calidad de la experiencia de usuario.
 
-La documentación de los Web Services mediante OpenAPI y Scalar facilitó la verificación de los endpoints implementados y mejoró la trazabilidad entre los requisitos, las funcionalidades desarrolladas y las evidencias técnicas presentadas durante el Sprint Review.
+Las pruebas sobre la solución integrada permitieron detectar y corregir errores que no aparecían en el entorno de desarrollo, como el fallo en el registro de vehículos bajo una configuración regional en español. Su corrección mediante un hotfix con prueba de regresión demostró la utilidad de GitFlow para publicar cambios urgentes sin afectar el trabajo en curso.
 
-Las pruebas realizadas permitieron comprobar los principales escenarios funcionales, incluyendo autenticación, consulta y registro de información, gestión de pólizas y solicitudes, suscripciones, notificaciones y otros procesos asociados al dominio de Livva. También se reforzó la importancia de controlar el acceso a la información de acuerdo con el usuario autenticado.
-
-Finalmente, la AV2 permitió integrar el trabajo realizado en requisitos, arquitectura, diseño, implementación, validación y despliegue. La coordinación mediante GitFlow, ramas de trabajo, commits convencionales, Pull Requests y revisión entre integrantes contribuyó a mantener la trazabilidad del desarrollo y a cumplir los objetivos planteados para el Sprint 3.
+A lo largo de las cuatro entregas, el equipo aplicó un enfoque ágil e iterativo que integró Lean UX, UX Research, diseño, Domain-Driven Design, implementación, validación y despliegue. El uso de GitFlow, Conventional Commits, Semantic Versioning y la matriz Leadership-and-Collaboration facilitó la trazabilidad entre los requisitos, las tareas y las evidencias presentadas en cada Sprint Review.
 
 ## Recomendaciones
 
-- Continuar reforzando la autorización de los Web Services para garantizar que cada usuario únicamente pueda consultar o modificar los recursos que le corresponden.
+- Reforzar la autorización de los Web Services para que cada usuario solo pueda consultar o modificar sus propios recursos, aplicando roles diferenciados para clientes y aseguradoras.
 
-- Ampliar la cobertura de pruebas automatizadas e incluir escenarios de integración contra MySQL real, además de las pruebas unitarias y de integración existentes.
+- Exponer un endpoint de comparación de productos en los Web Services para que la comparación no dependa del procesamiento en la Web Application.
 
-- Mantener sincronizados los contratos del backend y el consumo realizado desde la Web Application para reducir errores durante futuras integraciones.
+- Ampliar la cobertura de pruebas automatizadas con pruebas de integración contra MySQL y pruebas end-to-end de los flujos principales de la Web Application.
 
-- Continuar validando el comportamiento de las migraciones de Entity Framework Core y la persistencia de información en los entornos desplegados.
+- Automatizar el despliegue de la Web Application en Firebase Hosting mediante GitHub Actions, como ya ocurre con los Web Services en Railway.
 
-- Reforzar la gestión segura de variables de entorno, credenciales, JWT y servicios externos, evitando almacenar información sensible dentro de los repositorios.
-
-- Realizar pruebas adicionales de experiencia de usuario, accesibilidad y responsive design sobre la solución integrada para identificar mejoras antes de la entrega final.
-
-- Continuar estabilizando los flujos relacionados con siniestros, notificaciones, renovaciones y suscripciones, considerando escenarios alternativos y manejo adecuado de errores.
-
-- Mantener actualizadas las evidencias de implementación, pruebas, documentación de servicios y despliegue para asegurar correspondencia entre el informe y el estado real de la solución.
-
-- Utilizar los resultados obtenidos durante las entrevistas de validación y la evaluación heurística como entrada para priorizar las mejoras correspondientes a la siguiente etapa del proyecto.
+- Continuar las entrevistas de validación con más participantes de cada segmento para priorizar las siguientes mejoras de la plataforma.
 
 # Bibliografía
 
@@ -4402,4 +4764,15 @@ Seguros Falabella. (s.f.-a). *Acceso clientes*. https://clientes.segurosfalabell
 Seguros Falabella. (s.f.-b). *Seguro vehicular full cobertura*. https://auto.segurosfalabella.com.pe/
 
 Seguros Falabella. (s.f.-c). *Seguros de vida*. https://www.segurosfalabella.com.pe/seguros-de-vida
+
+# Anexos
+
+## Videos de Exposiciones
+
+| Entrega | Video de exposición | URL en Microsoft Stream |
+|---|---|---|
+| AV1 | upc-pre-202620-1asi0730-8168-Livva-Care-expo-av1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBpAyBfroWOSa0UfZRb4bsdAdsaRTudTB41jZCLYJb7JPc?e=jXl64M) |
+| TB1 | upc-pre-202620-1asi0730-8168-livva-care-expo-tb1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBGTYngNaJuQqieuhw4qEeuAXejiOPg5u9tgivD-6m6Hrc?e=xASazY) |
+| AV2 | upc-pre-202620-1asi0730-8168-livva-care-expo-av2 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBdDIqK085rR43FLKHHOxIyAXsT7hkRpPkqo62mHBIBRX0?e=rtzeXx) |
+| TB2 | [Pendiente] | [Enlace]() |
 
