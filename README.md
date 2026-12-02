@@ -4057,13 +4057,7 @@ El procedimiento previsto para la publicación del backend comprende las siguien
 
 #### Evidencias del despliegue
 
-
-
-
 <img src="assets/Sprint3-Services-Documentation/Sprint3-Scalar-API-Documentation.png" width="900px" />
-
-
-
 
 #### URLs de los productos desplegados
 
@@ -4774,5 +4768,5 @@ Seguros Falabella. (s.f.-c). *Seguros de vida*. https://www.segurosfalabella.com
 | AV1 | upc-pre-202620-1asi0730-8168-Livva-Care-expo-av1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBpAyBfroWOSa0UfZRb4bsdAdsaRTudTB41jZCLYJb7JPc?e=jXl64M) |
 | TB1 | upc-pre-202620-1asi0730-8168-livva-care-expo-tb1 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBGTYngNaJuQqieuhw4qEeuAXejiOPg5u9tgivD-6m6Hrc?e=xASazY) |
 | AV2 | upc-pre-202620-1asi0730-8168-livva-care-expo-av2 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBdDIqK085rR43FLKHHOxIyAXsT7hkRpPkqo62mHBIBRX0?e=rtzeXx) |
-| TB2 | [Pendiente] | [Enlace]() |
+| TB2 | upc-pre-202620-1asi0730-8168-livva-care-expo-tb2 | [Enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321613_upc_edu_pe/IQBQjeolyatcQo7ZuDn7osakAdyDw9Ey9JE_3Jia24vc1Ig?e=gxrelk) |
 
